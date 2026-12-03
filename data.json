@@ -1,1 +1,213 @@
-{"day":1,"members":43,"supportPoints":1900,"stage":"クラブ設立","players":[{"name":"Yu","position":"GK","role":""},{"name":"yone","position":"GK","role":""},{"name":"圭汰","position":"GK","role":""},{"name":"りく","position":"DF","role":""},{"name":"K","position":"DF","role":""},{"name":"平井友之","position":"DF","role":""},{"name":"かに","position":"DF","role":""},{"name":"三森祥生","position":"DF","role":""},{"name":"海渡","position":"DF","role":""},{"name":"hinata","position":"DF","role":""},{"name":"百田晴信","position":"DF","role":""},{"name":"fjwr","position":"MF","role":""},{"name":"いちごください","position":"MF","role":""},{"name":"Kazuto5番","position":"MF","role":""},{"name":"なかまん","position":"MF","role":""},{"name":"Rumi","position":"MF","role":""},{"name":"海登","position":"MF","role":""},{"name":"じん","position":"MF","role":""},{"name":"かず","position":"MF","role":""},{"name":"ibu","position":"MF","role":""},{"name":"Asha Syokudou","position":"FW","role":""},{"name":"高橋佑介","position":"FW","role":""},{"name":"hirotonsuke","position":"FW","role":""},{"name":"tatsuru10:)13","position":"FW","role":""},{"name":"タクミ","position":"FW","role":""},{"name":"io8","position":"FW","role":""},{"name":"Redblueboy14","position":"FW","role":""},{"name":"アスル","position":"FW","role":""},{"name":"ポコ","position":"FW","role":""},{"name":"損得クエスト","position":"DF","role":""},{"name":"うおりく","position":"DF","role":""},{"name":"るい🏐","position":"DF","role":""},{"name":"柴犬","position":"DF","role":""},{"name":"Tsubasa","position":"MF","role":""},{"name":"たーけー","position":"MF","role":""},{"name":"S.R","position":"MF","role":""},{"name":"MR515","position":"MF","role":""},{"name":"杉本翔","position":"MF","role":""},{"name":"もっちだよー","position":"FW","role":""},{"name":"えいちゃくちゃく","position":"FW","role":""},{"name":"sayomi","position":"FW","role":""}]}
+{
+  "day": 1,
+  "members": 43,
+  "supportPoints": 19000000,
+  "stage": "クラブ設立",
+  "players": [
+    {
+      "name": "Yu",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "yone",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "圭汰",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "りく",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "K",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "平井友之",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "かに",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "三森祥生",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "海渡",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "hinata",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "百田晴信",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "fjwr",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "いちごください",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "Kazuto5番",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "なかまん",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "Rumi",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "海登",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "じん",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "かず",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "ibu",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "Asha Syokudou",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "高橋佑介",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "hirotonsuke",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "tatsuru10:)13",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "タクミ",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "io8",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "Redblueboy14",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "アスル",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "ポコ",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "損得クエスト",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "うおりく",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "るい🏐",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "柴犬",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "Tsubasa",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "たーけー",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "S.R",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "MR515",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "杉本翔",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "もっちだよー",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "えいちゃくちゃく",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "sayomi",
+      "position": "FW",
+      "role": ""
+    }
+  ]
+}
