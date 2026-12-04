@@ -1,7 +1,7 @@
 {
   "day": 2,
-  "members": 121,
-  "supportPoints": 81000000,
+  "members": 123,
+  "supportPoints": 84000000,
   "stage": "クラブ設立",
   "players": [
     {"name": "Yu", "position": "GK", "role": ""},
@@ -131,6 +131,8 @@
     {"name": "まさはる", "position": "DF", "role": ""},
     {"name": "航大", "position": "MF", "role": ""},
     {"name": "Yuuki", "position": "FW", "role": ""},
-    {"name": "mkmk", "position": "DF", "role": ""}
+    {"name": "mkmk", "position": "DF", "role": ""},
+    {"name": "タケヤ", "position": "MF", "role": ""},
+    {"name": "森﨑", "position": "DF", "role": ""}
   ]
 }
