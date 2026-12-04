@@ -1,7 +1,7 @@
 {
   "day": 1,
-  "members": 43,
-  "supportPoints": 19000000,
+  "members": 68,
+  "supportPoints": 28000000,
   "stage": "クラブ設立",
   "players": [
     {
@@ -206,6 +206,191 @@
     },
     {
       "name": "sayomi",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "いぶきぃー",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "hiroto",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "shota",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "さな",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "ジョニー",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "Kou",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "Tomoki",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "Kou",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "shu.basketball3",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "HAYATO",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "mofu_2013",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "Kouki",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "そうた",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "しまうまゆい",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "亜弥",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "草開清久",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "masatomasato",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "3年3組そら",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "貝沼壱",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "momo0129moka0129",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "たんこぶ",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "あっきー",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "よしあき",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "tatsu",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "イヌ科のワラビ",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "Mitsu",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "shu____097",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "津田珀",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "そうだい",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "龍使いSAR",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "_n_n_121518",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "前田　海翔",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "ひなた",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "aoi20150912",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "こたパパ",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "Busakawachan",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "わたなべしょーた",
       "position": "FW",
       "role": ""
     }
