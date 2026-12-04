@@ -1,6 +1,6 @@
 {
   "day": 1,
-  "members": 75,
+  "members": 81,
   "supportPoints": 32000000,
   "stage": "クラブ設立",
   "players": [
@@ -88,6 +88,12 @@
     {"name": "Taiki Yoshida", "position": "DF", "role": ""},
     {"name": "ラーメン大好き", "position": "FW", "role": ""},
     {"name": "Toshi", "position": "MF", "role": ""},
-    {"name": "かわら", "position": "DF", "role": ""}
+    {"name": "かわら", "position": "DF", "role": ""},
+    {"name": "カニタマ", "position": "MF", "role": ""},
+    {"name": "るい", "position": "FW", "role": ""},
+    {"name": "吏汰", "position": "DF", "role": ""},
+    {"name": "愛犬ℒℴνℯꔛෆ注入ჱ̒՞ ̳_ .̫ _ ̳՞꒱ᢉ𐭩 ᩚ", "position": "MF", "role": ""},
+    {"name": "oskmiya", "position": "DF", "role": ""},
+    {"name": "Aki", "position": "MF", "role": ""}
   ]
 }
