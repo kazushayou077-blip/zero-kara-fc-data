@@ -1,7 +1,7 @@
 {
   "day": 1,
-  "members": 69,
-  "supportPoints": 29000000,
+  "members": 75,
+  "supportPoints": 32000000,
   "stage": "クラブ設立",
   "players": [
     {"name": "Yu", "position": "GK", "role": ""},
@@ -82,6 +82,12 @@
     {"name": "こたパパ", "position": "DF", "role": ""},
     {"name": "Busakawachan", "position": "MF", "role": ""},
     {"name": "わたなべしょーた", "position": "FW", "role": ""},
-    {"name": "オタクな人", "position": "DF", "role": ""}
+    {"name": "オタクな人", "position": "DF", "role": ""},
+    {"name": "k.ren517", "position": "MF", "role": ""},
+    {"name": "まい", "position": "GK", "role": ""},
+    {"name": "Taiki Yoshida", "position": "DF", "role": ""},
+    {"name": "ラーメン大好き", "position": "FW", "role": ""},
+    {"name": "Toshi", "position": "MF", "role": ""},
+    {"name": "かわら", "position": "DF", "role": ""}
   ]
 }
