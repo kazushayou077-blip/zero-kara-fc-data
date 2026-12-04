@@ -1,7 +1,7 @@
 {
   "day": 1,
-  "members": 81,
-  "supportPoints": 32000000,
+  "members": 87,
+  "supportPoints": 34000000,
   "stage": "クラブ設立",
   "players": [
     {"name": "Yu", "position": "GK", "role": ""},
@@ -94,6 +94,12 @@
     {"name": "吏汰", "position": "DF", "role": ""},
     {"name": "愛犬ℒℴνℯꔛෆ注入ჱ̒՞ ̳_ .̫ _ ̳՞꒱ᢉ𐭩 ᩚ", "position": "MF", "role": ""},
     {"name": "oskmiya", "position": "DF", "role": ""},
-    {"name": "Aki", "position": "MF", "role": ""}
+    {"name": "Aki", "position": "MF", "role": ""},
+    {"name": "odm0609", "position": "GK", "role": ""},
+    {"name": "みんなの博士", "position": "FW", "role": ""},
+    {"name": "HINATO", "position": "DF", "role": ""},
+    {"name": "桑原理仁", "position": "MF", "role": ""},
+    {"name": "りゅういち", "position": "DF", "role": ""},
+    {"name": "Yanahara", "position": "MF", "role": ""}
   ]
 }
