@@ -1,7 +1,7 @@
 {
   "day": 1,
-  "members": 87,
-  "supportPoints": 34000000,
+  "members": 93,
+  "supportPoints": 43000000,
   "stage": "クラブ設立",
   "players": [
     {"name": "Yu", "position": "GK", "role": ""},
@@ -100,6 +100,12 @@
     {"name": "HINATO", "position": "DF", "role": ""},
     {"name": "桑原理仁", "position": "MF", "role": ""},
     {"name": "りゅういち", "position": "DF", "role": ""},
-    {"name": "Yanahara", "position": "MF", "role": ""}
+    {"name": "Yanahara", "position": "MF", "role": ""},
+    {"name": "こう", "position": "FW", "role": ""},
+    {"name": "suzumit", "position": "DF", "role": ""},
+    {"name": "わたなべ", "position": "MF", "role": ""},
+    {"name": "eidon", "position": "GK", "role": ""},
+    {"name": "りんたろうです", "position": "DF", "role": ""},
+    {"name": "つばさ", "position": "MF", "role": ""}
   ]
 }
