@@ -1,7 +1,7 @@
 {
   "day": 1,
-  "members": 93,
-  "supportPoints": 43000000,
+  "members": 108,
+  "supportPoints": 59000000,
   "stage": "クラブ設立",
   "players": [
     {"name": "Yu", "position": "GK", "role": ""},
@@ -81,7 +81,7 @@
     {"name": "aoi20150912", "position": "MF", "role": ""},
     {"name": "こたパパ", "position": "DF", "role": ""},
     {"name": "Busakawachan", "position": "MF", "role": ""},
-    {"name": "わたなべしょーた", "position": "FW", "role": ""},
+    {"name": "わたなべしょーた", "position": "FW", "role": ""},
     {"name": "オタクな人", "position": "DF", "role": ""},
     {"name": "k.ren517", "position": "MF", "role": ""},
     {"name": "まい", "position": "GK", "role": ""},
@@ -106,6 +106,20 @@
     {"name": "わたなべ", "position": "MF", "role": ""},
     {"name": "eidon", "position": "GK", "role": ""},
     {"name": "りんたろうです", "position": "DF", "role": ""},
-    {"name": "つばさ", "position": "MF", "role": ""}
+    {"name": "つばさ", "position": "MF", "role": ""},
+    {"name": "山口晄玄", "position": "FW", "role": ""},
+    {"name": "TENTO⭐︎", "position": "DF", "role": ""},
+    {"name": "福地", "position": "MF", "role": ""},
+    {"name": "らんたろう", "position": "FW", "role": ""},
+    {"name": "涼馬", "position": "DF", "role": ""},
+    {"name": "Yuichiro ishii", "position": "MF", "role": ""},
+    {"name": "ふみなり", "position": "DF", "role": ""},
+    {"name": "宮尾 賢", "position": "MF", "role": ""},
+    {"name": "Takeru", "position": "GK", "role": ""},
+    {"name": "yuto", "position": "FW", "role": ""},
+    {"name": "マヒロ", "position": "DF", "role": ""},
+    {"name": "avillaresort1903", "position": "MF", "role": ""},
+    {"name": "URUA", "position": "DF", "role": ""},
+    {"name": "Hey!Say!JUMPチャンネル こんちゃんチャンネル", "position": "MF", "role": ""}
   ]
 }
