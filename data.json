@@ -1,7 +1,7 @@
 {
   "day": 3,
-  "members": 216,
-  "supportPoints": 83000000,
+  "members": 222,
+  "supportPoints": 95000000,
   "stage": "クラブ設立",
   "players": [
     {
@@ -1212,6 +1212,66 @@
     {
       "name": "haru.1015",
       "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "蓮央",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "ryota99😯",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "輝海",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "ひろと",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "gotenks.japan",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "hrk.__k",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "pochiand17",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "_rin_04.12",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "wpj7577",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "yuichi_061211",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "jinpei1219",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "riku_to25",
+      "position": "DF",
       "role": ""
     }
   ]
