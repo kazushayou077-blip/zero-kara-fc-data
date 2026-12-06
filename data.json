@@ -1,1278 +1,1353 @@
 {
- "day": 3,
- "members": 222,
- "supportPoints": 95000000,
- "stage": "クラブ設立",
- "players": [
-  {
-   "name": "Yu",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "yone",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "圭汰",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "りく",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "K",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "平井友之",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "かに",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "三森祥生",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "海渡",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "hinata",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "百田晴信",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "fjwr",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "いちごください",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "Kazuto5番",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "なかまん",
-   "position": "LMF",
-   "role": ""
-  },
-  {
-   "name": "Rumi",
-   "position": "RMF",
-   "role": ""
-  },
-  {
-   "name": "海登",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "じん",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "かず",
-   "position": "RMF",
-   "role": ""
-  },
-  {
-   "name": "ibu",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "Asha Syokudou",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "高橋佑介",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "hirotonsuke",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "tatsuru10:)13",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "タクミ",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "io8",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "Redblueboy14",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "アスル",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "ポコ",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "損得クエスト",
-   "position": "CB",
-   "role": "全国ベストイレブン／第4代・第38代キャプテン／地区リーグベストイレブン／地区選抜／バロンドール候補"
-  },
-  {
-   "name": "うおりく",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "るい🏐",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "柴犬",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "Tsubasa",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "たーけー",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "S.R",
-   "position": "LMF",
-   "role": ""
-  },
-  {
-   "name": "MR515",
-   "position": "RMF",
-   "role": ""
-  },
-  {
-   "name": "杉本翔",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "もっちだよー",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "えいちゃくちゃく",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "sayomi",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "いぶきぃー",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "hiroto",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "shota",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "さな",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "ジョニー",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "Kou",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "Tomoki",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "koukou77595",
-   "position": "LMF",
-   "role": ""
-  },
-  {
-   "name": "shu.basketball3",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "HAYATO",
-   "position": "RMF",
-   "role": ""
-  },
-  {
-   "name": "mofu_2013",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "Kouki",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "そうた",
-   "position": "GK",
-   "role": "ムードメーカー"
-  },
-  {
-   "name": "しまうまゆい",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "亜弥",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "草開清久",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "masatomasato",
-   "position": "LMF",
-   "role": ""
-  },
-  {
-   "name": "3年3組そら",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "貝沼壱",
-   "position": "RMF",
-   "role": ""
-  },
-  {
-   "name": "momo0129moka0129",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "たんこぶ",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "あっきー",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "よしあき",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "tatsu",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "イヌ科のワラビ",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "Mitsu",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "shu____097",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "津田珀",
-   "position": "LMF",
-   "role": ""
-  },
-  {
-   "name": "そうだい",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "龍使いSAR",
-   "position": "RMF",
-   "role": ""
-  },
-  {
-   "name": "_n_n_121518",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "前田　海翔",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "ひなた",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "aoi20150912",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "こたパパ",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "Busakawachan",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "わたなべしょーた",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "オタクな人",
-   "position": "SB",
-   "role": "初戦キャプテン"
-  },
-  {
-   "name": "k.ren517",
-   "position": "LMF",
-   "role": ""
-  },
-  {
-   "name": "まい",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "Taiki Yoshida",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "ラーメン大好き",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "Toshi",
-   "position": "RMF",
-   "role": ""
-  },
-  {
-   "name": "かわら",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "カニタマ",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "るい",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "吏汰",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "愛犬ℒℴνℯꔛෆ注入ჱ̒՞ ̳_ .̫ _ ̳՞꒱ᢉ𐭩 ᩚ",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "oskmiya",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "Aki",
-   "position": "LMF",
-   "role": ""
-  },
-  {
-   "name": "odm0609",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "みんなの博士",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "HINATO",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "桑原理仁",
-   "position": "RMF",
-   "role": ""
-  },
-  {
-   "name": "りゅういち",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "Yanahara",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "こう",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "suzumit",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "わたなべ",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "eidon",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "りんたろうです",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "つばさ",
-   "position": "LMF",
-   "role": ""
-  },
-  {
-   "name": "山口晄玄",
-   "position": "RMF",
-   "role": ""
-  },
-  {
-   "name": "TENTO⭐︎",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "福地",
-   "position": "RMF",
-   "role": ""
-  },
-  {
-   "name": "らんたろう",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "涼馬",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "Yuichiro ishii",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "ふみなり",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "宮尾 賢",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "Takeru",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "yuto",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "マヒロ",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "avillaresort1903",
-   "position": "LMF",
-   "role": ""
-  },
-  {
-   "name": "URUA",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "Hey!Say!JUMPチャンネル こんちゃんチャンネル",
-   "position": "RMF",
-   "role": ""
-  },
-  {
-   "name": "syuuji",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "怜空",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "藤平 雅人",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "keita",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "手塚",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "みな",
-   "position": "LMF",
-   "role": ""
-  },
-  {
-   "name": "誰かのサブ",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "まさはる",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "航大",
-   "position": "LMF",
-   "role": ""
-  },
-  {
-   "name": "Yuuki",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "mkmk",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "タケヤ",
-   "position": "RMF",
-   "role": ""
-  },
-  {
-   "name": "森﨑",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "hiro0523mi",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "ゆーたとおやじ",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "DAINØSUKE",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "たーくん",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "そうロブTV",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "Kashimura",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "囲碁好きの五段",
-   "position": "LMF",
-   "role": ""
-  },
-  {
-   "name": "aoto_24",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "原　義和",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "ゆり組",
-   "position": "RMF",
-   "role": ""
-  },
-  {
-   "name": "正木孔明",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "宮川翔",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "勇翔",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "Kawaharu",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "さっすけ",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "king_potato429",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "ミスターJ",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "ゆうき",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "k.sorana ︎☺︎",
-   "position": "LMF",
-   "role": ""
-  },
-  {
-   "name": "かなみ",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "藤近勇志",
-   "position": "RMF",
-   "role": ""
-  },
-  {
-   "name": "🩷ᩚ👶🏻ྀི 𝔂𝓾𝓶𝓮🎀ིྀ🪽ྀི",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "はる",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "Itagaki  Maiko",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "つばさ",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "わたなべしょーた",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "Kurosawa",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "yuuki_yukki",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "優真",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "yaya",
-   "position": "LMF",
-   "role": ""
-  },
-  {
-   "name": "はやて",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "dolphin.3308989",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "咲太朗",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "hikalusalah116039",
-   "position": "RMF",
-   "role": ""
-  },
-  {
-   "name": "2474",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "えいと",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "Ryuichi.64",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "真大",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "Kaede",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "ビジネスライク",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "basketballdaisuki_2525",
-   "position": "LMF",
-   "role": ""
-  },
-  {
-   "name": "owl.7810822",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "masanori30262805",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "Matheus Akassaka",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "さかた",
-   "position": "RMF",
-   "role": ""
-  },
-  {
-   "name": "Taku Tarou",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "けんとだよー",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "tasaki yui",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "かく(レジェンド)",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "gtr",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "こうせい",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "atsuto",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "daiki⚽",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "seia",
-   "position": "LMF",
-   "role": ""
-  },
-  {
-   "name": "Shunta.3026",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "ほまれ",
-   "position": "RMF",
-   "role": ""
-  },
-  {
-   "name": "Yasu",
-   "position": "CF",
-   "role": "初戦副キャプテン"
-  },
-  {
-   "name": "りおりおぼーん",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "HARUKI",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "はるき",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "k.sorana",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "Ruka",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "Natsuki",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "teeNma",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "ゆうぼ",
-   "position": "LMF",
-   "role": ""
-  },
-  {
-   "name": "Atsuki",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "knd",
-   "position": "RMF",
-   "role": ""
-  },
-  {
-   "name": "ゆうま",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "馬籠優輔",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "Kout_3026",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "kossn",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "Hikaru",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "一樹",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "Yuki",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "kuri3434",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "はやと",
-   "position": "LMF",
-   "role": ""
-  },
-  {
-   "name": "のぶあき",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "TENTO☆",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "愛犬ℒℴѵℯの注入 Ɩ ƨ ‿ ƨ ʘʚʘ̆",
-   "position": "RMF",
-   "role": ""
-  },
-  {
-   "name": "💗👶🏻 𝓎𝓊𝓂𝑒🎀🪽",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "Hey!Say!JUMP チャンネル こんち…",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "s. shota",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "長嶋",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "kanta",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "つかわない",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "きいち",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "kani",
-   "position": "LMF",
-   "role": ""
-  },
-  {
-   "name": "Visca Barça",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "ひさし",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "ゆーすけ",
-   "position": "RMF",
-   "role": ""
-  },
-  {
-   "name": "sss(翔馬)",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "りんた",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "amomura.0819",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "niginigi80",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "しんた",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "RYUA",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "ro___22",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "serezo_77s",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "隼翔",
-   "position": "LMF",
-   "role": ""
-  },
-  {
-   "name": "歩夢",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "emi",
-   "position": "RMF",
-   "role": ""
-  },
-  {
-   "name": "Nknsnenk",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "あさひ",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "ゆこん19",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "ちょっとまてよ",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "Kai10",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "おうわ",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "Kazutaka Nakada Nakada",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "やまやま",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "花村信恵",
-   "position": "LMF",
-   "role": ""
-  },
-  {
-   "name": "そうじろう",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "haru.1015",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "蓮央",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "ryota99😯",
-   "position": "RMF",
-   "role": ""
-  },
-  {
-   "name": "輝海",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "ひろと",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "gotenks.japan",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "hrk.__k",
-   "position": "CB",
-   "role": ""
-  },
-  {
-   "name": "pochiand17",
-   "position": "CMF",
-   "role": ""
-  },
-  {
-   "name": "_rin_04.12",
-   "position": "SB",
-   "role": ""
-  },
-  {
-   "name": "wpj7577",
-   "position": "LMF",
-   "role": ""
-  },
-  {
-   "name": "yuichi_061211",
-   "position": "GK",
-   "role": ""
-  },
-  {
-   "name": "jinpei1219",
-   "position": "CF",
-   "role": ""
-  },
-  {
-   "name": "riku_to25",
-   "position": "CB",
-   "role": ""
-  }
- ]
+  "day": 3,
+  "members": 233,
+  "supportPoints": 122000000,
+  "stage": "クラブ設立",
+  "players": [
+    {
+      "name": "Yu",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "yone",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "圭汰",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "りく",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "K",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "平井友之",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "かに",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "三森祥生",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "海渡",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "hinata",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "百田晴信",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "fjwr",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "いちごください",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "Kazuto5番",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "なかまん",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "Rumi",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "海登",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "じん",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "かず",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "ibu",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "Asha Syokudou",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "高橋佑介",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "hirotonsuke",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "tatsuru10:)13",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "タクミ",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "io8",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "Redblueboy14",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "アスル",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ポコ",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "損得クエスト",
+      "position": "CB",
+      "role": "全国ベストイレブン／第4代・第38代キャプテン／地区リーグベストイレブン／地区選抜／バロンドール候補"
+    },
+    {
+      "name": "うおりく",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "るい🏐",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "柴犬",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Tsubasa",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "たーけー",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "S.R",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "MR515",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "杉本翔",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "もっちだよー",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "えいちゃくちゃく",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "sayomi",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "いぶきぃー",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "hiroto",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "shota",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "さな",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "ジョニー",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "Kou",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "Tomoki",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "koukou77595",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "shu.basketball3",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "HAYATO",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "mofu_2013",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Kouki",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "そうた",
+      "position": "GK",
+      "role": "ムードメーカー"
+    },
+    {
+      "name": "しまうまゆい",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "亜弥",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "草開清久",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "masatomasato",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "3年3組そら",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "貝沼壱",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "momo0129moka0129",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "たんこぶ",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "あっきー",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "よしあき",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "tatsu",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "イヌ科のワラビ",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "Mitsu",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "shu____097",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "津田珀",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "そうだい",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "龍使いSAR",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "_n_n_121518",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "前田　海翔",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ひなた",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "aoi20150912",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "こたパパ",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "Busakawachan",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "わたなべしょーた",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "オタクな人",
+      "position": "SB",
+      "role": "初戦キャプテン"
+    },
+    {
+      "name": "k.ren517",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "まい",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "Taiki Yoshida",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "ラーメン大好き",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "Toshi",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "かわら",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "カニタマ",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "るい",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "吏汰",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "愛犬ℒℴνℯꔛෆ注入ჱ̒՞ ̳_ .̫ _ ̳՞꒱ᢉ𐭩 ᩚ",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "oskmiya",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Aki",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "odm0609",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "みんなの博士",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "HINATO",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "桑原理仁",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "りゅういち",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "Yanahara",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "こう",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "suzumit",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "わたなべ",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "eidon",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "りんたろうです",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "つばさ",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "山口晄玄",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "TENTO⭐︎",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "福地",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "らんたろう",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "涼馬",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Yuichiro ishii",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "ふみなり",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "宮尾 賢",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "Takeru",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "yuto",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "マヒロ",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "avillaresort1903",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "URUA",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "Hey!Say!JUMPチャンネル こんちゃんチャンネル",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "syuuji",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "怜空",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "藤平 雅人",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "keita",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "手塚",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "みな",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "誰かのサブ",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "まさはる",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "航大",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "Yuuki",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "mkmk",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "タケヤ",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "森﨑",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "hiro0523mi",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "ゆーたとおやじ",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "DAINØSUKE",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "たーくん",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "そうロブTV",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "Kashimura",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "囲碁好きの五段",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "aoto_24",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "原　義和",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "ゆり組",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "正木孔明",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "宮川翔",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "勇翔",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Kawaharu",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "さっすけ",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "king_potato429",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "ミスターJ",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ゆうき",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "k.sorana ︎☺︎",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "かなみ",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "藤近勇志",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "🩷ᩚ👶🏻ྀི 𝔂𝓾𝓶𝓮🎀ིྀ🪽ྀི",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "はる",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "Itagaki  Maiko",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "つばさ",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "わたなべしょーた",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "Kurosawa",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "yuuki_yukki",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "優真",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "yaya",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "はやて",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "dolphin.3308989",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "咲太朗",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "hikalusalah116039",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "2474",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "えいと",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "Ryuichi.64",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "真大",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "Kaede",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "ビジネスライク",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "basketballdaisuki_2525",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "owl.7810822",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "masanori30262805",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "Matheus Akassaka",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "さかた",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "Taku Tarou",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "けんとだよー",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "tasaki yui",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "かく(レジェンド)",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "gtr",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "こうせい",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "atsuto",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "daiki⚽",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "seia",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "Shunta.3026",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "ほまれ",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "Yasu",
+      "position": "CF",
+      "role": "初戦副キャプテン"
+    },
+    {
+      "name": "りおりおぼーん",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "HARUKI",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "はるき",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "k.sorana",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "Ruka",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "Natsuki",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "teeNma",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ゆうぼ",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "Atsuki",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "knd",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "ゆうま",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "馬籠優輔",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Kout_3026",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "kossn",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "Hikaru",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "一樹",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "Yuki",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "kuri3434",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "はやと",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "のぶあき",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "TENTO☆",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "愛犬ℒℴѵℯの注入 Ɩ ƨ ‿ ƨ ʘʚʘ̆",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "💗👶🏻 𝓎𝓊𝓂𝑒🎀🪽",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Hey!Say!JUMP チャンネル こんち…",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "s. shota",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "長嶋",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "kanta",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "つかわない",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "きいち",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "kani",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "Visca Barça",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ひさし",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "ゆーすけ",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "sss(翔馬)",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "りんた",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "amomura.0819",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "niginigi80",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "しんた",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "RYUA",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "ro___22",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "serezo_77s",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "隼翔",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "歩夢",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "emi",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "Nknsnenk",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "あさひ",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ゆこん19",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ちょっとまてよ",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "Kai10",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "おうわ",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "Kazutaka Nakada Nakada",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "やまやま",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "花村信恵",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "そうじろう",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "haru.1015",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "蓮央",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "ryota99😯",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "輝海",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ひろと",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "gotenks.japan",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "hrk.__k",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "pochiand17",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "_rin_04.12",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "wpj7577",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "yuichi_061211",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "jinpei1219",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "riku_to25",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "_itsuki1113",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "RENJI",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "7lin.yy_",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "Atsuya Taniguro",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "翔太朗",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "KZ4",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "優吾",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "taiyo.90",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "ハルカ工房",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "sty0807",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "涼介",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "Masa130",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "クロミ",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "photo y",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "flog",
+      "position": "CMF",
+      "role": ""
+    }
+  ]
 }
