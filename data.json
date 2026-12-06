@@ -1,7 +1,7 @@
 {
   "day": 3,
-  "members": 187,
-  "supportPoints": 46000000,
+  "members": 200,
+  "supportPoints": 57000000,
   "stage": "クラブ設立",
   "players": [
     {
@@ -907,6 +907,41 @@
     {
       "name": "こうせい",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "atsuto",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "daiki⚽",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "seia",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "Shunta.3026",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "ほまれ",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "Yasu",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "りおりおぼーん",
+      "position": "DF",
       "role": ""
     }
   ]
