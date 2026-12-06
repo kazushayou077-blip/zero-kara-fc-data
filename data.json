@@ -1,7 +1,7 @@
 {
   "day": 3,
-  "members": 233,
-  "supportPoints": 122000000,
+  "members": 236,
+  "supportPoints": 132000000,
   "stage": "クラブ設立",
   "players": [
     {
@@ -1347,6 +1347,11 @@
     {
       "name": "flog",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "harururu6161",
+      "position": "LMF",
       "role": ""
     }
   ]
