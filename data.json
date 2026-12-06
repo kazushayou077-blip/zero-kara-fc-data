@@ -1,6 +1,6 @@
 {
   "day": 3,
-  "members": 200,
+  "members": 206,
   "supportPoints": 57000000,
   "stage": "クラブ設立",
   "players": [
@@ -941,6 +941,136 @@
     },
     {
       "name": "りおりおぼーん",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "HARUKI",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "はるき",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "k.sorana",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "Ruka",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "Natsuki",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "teeNma",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "ゆうぼ",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "Atsuki",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "knd",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "ゆうま",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "馬籠優輔",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "Kout_3026",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "kossn",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "Hikaru",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "一樹",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "Yuki",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "kuri3434",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "はやと",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "のぶあき",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "TENTO☆",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "愛犬ℒℴѵℯの注入 Ɩ ƨ ‿ ƨ ʘʚʘ̆",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "💗👶🏻 𝓎𝓊𝓂𝑒🎀🪽",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "Hey!Say!JUMP チャンネル こんち…",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "s. shota",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "長嶋",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "kanta",
       "position": "DF",
       "role": ""
     }
