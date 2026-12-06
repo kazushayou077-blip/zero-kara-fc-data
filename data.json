@@ -1,7 +1,7 @@
 {
   "day": 3,
-  "members": 206,
-  "supportPoints": 57000000,
+  "members": 216,
+  "supportPoints": 83000000,
   "stage": "クラブ設立",
   "players": [
     {
@@ -1072,6 +1072,146 @@
     {
       "name": "kanta",
       "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "つかわない",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "きいち",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "kani",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "Visca Barça",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "ひさし",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "ゆーすけ",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "sss(翔馬)",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "りんた",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "amomura.0819",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "niginigi80",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "しんた",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "RYUA",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "ro___22",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "serezo_77s",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "隼翔",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "歩夢",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "emi",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "Nknsnenk",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "あさひ",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "ゆこん19",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "ちょっとまてよ",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "Kai10",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "おうわ",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "Kazutaka Nakada Nakada",
+      "position": "FW",
+      "role": ""
+    },
+    {
+      "name": "やまやま",
+      "position": "DF",
+      "role": ""
+    },
+    {
+      "name": "花村信恵",
+      "position": "MF",
+      "role": ""
+    },
+    {
+      "name": "そうじろう",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "haru.1015",
+      "position": "FW",
       "role": ""
     }
   ]
