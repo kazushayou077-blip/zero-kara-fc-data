@@ -1,7 +1,7 @@
 {
   "day": 3,
-  "members": 268,
-  "supportPoints": 144000000,
+  "members": 279,
+  "supportPoints": 175000000,
   "stage": "クラブ設立",
   "players": [
     {
@@ -1517,6 +1517,56 @@
     {
       "name": "source",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "PW🧡☀️✝️",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "Tomo",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "元気",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "ibuki.1219",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "楠田 貴之",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "春輝",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "nok_okw5",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "はしこー",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "sota.k426",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "だいや",
+      "position": "CMF",
       "role": ""
     }
   ]
