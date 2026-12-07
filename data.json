@@ -1,7 +1,7 @@
 {
   "day": 3,
-  "members": 235,
-  "supportPoints": 35000000,
+  "members": 237,
+  "supportPoints": 37000000,
   "stage": "クラブ設立",
   "players": [
     {
@@ -1352,6 +1352,21 @@
     {
       "name": "harururu6161",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "はるま",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "こーた",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "take",
+      "position": "SB",
       "role": ""
     }
   ]
