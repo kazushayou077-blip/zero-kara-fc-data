@@ -1,7 +1,7 @@
 {
   "day": 3,
-  "members": 278,
-  "supportPoints": 177000000,
+  "members": 282,
+  "supportPoints": 184000000,
   "stage": "クラブ設立",
   "players": [
     {
@@ -1567,6 +1567,26 @@
     {
       "name": "だいや",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "そうま",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "大仏175",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "れおん",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "そあ",
+      "position": "CB",
       "role": ""
     }
   ]
