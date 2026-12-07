@@ -1,7 +1,7 @@
 {
   "day": 3,
-  "members": 243,
-  "supportPoints": 64000000,
+  "members": 268,
+  "supportPoints": 144000000,
   "stage": "クラブ設立",
   "players": [
     {
@@ -1392,6 +1392,131 @@
     {
       "name": "走るラマ",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "HINOKO",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "あーさん",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "ひろむ",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "tokisan25",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "川村斗真",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "はらぺこきのこ🍄",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "よしPJ",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "趣味と欲求",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "satoru",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "Takuto0829",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "そう",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Jiku",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "中岡俊太",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "usua3144",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "ゆ牛",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "はるきー",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "こうき",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "サッカー少年！",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "高野 エリカ",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "nike.sab",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "keito.y_",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "りょうせい",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "あんみな",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "かねこたくみ@山籠り🥷",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "source",
+      "position": "LMF",
       "role": ""
     }
   ]
