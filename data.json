@@ -1,7 +1,7 @@
 {
   "day": 3,
-  "members": 237,
-  "supportPoints": 37000000,
+  "members": 242,
+  "supportPoints": 38000000,
   "stage": "クラブ設立",
   "players": [
     {
@@ -1367,6 +1367,21 @@
     {
       "name": "take",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "あぶし",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "アーモンド",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ヤマル神",
+      "position": "CB",
       "role": ""
     }
   ]
