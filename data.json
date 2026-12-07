@@ -1,7 +1,7 @@
 {
   "day": 3,
-  "members": 242,
-  "supportPoints": 38000000,
+  "members": 243,
+  "supportPoints": 64000000,
   "stage": "クラブ設立",
   "players": [
     {
@@ -1382,6 +1382,16 @@
     {
       "name": "ヤマル神",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "なっつん⚽️❤️‍🔥",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "走るラマ",
+      "position": "RMF",
       "role": ""
     }
   ]
