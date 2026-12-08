@@ -1,7 +1,7 @@
 {
   "day": 3,
-  "members": 577,
-  "supportPoints": 738000000,
+  "members": 591,
+  "supportPoints": 765000000,
   "stage": "クラブ設立",
   "players": [
     {
@@ -2483,6 +2483,26 @@
       "name": "Arata S",
       "position": "RMF",
       "role": ""
-    }
+    },
+    {
+      "name": "かっちゃん",
+      "position": "CMF",
+      "role": ""
+    },
+  {
+  "name": "さぶなみ",
+  "position": "LMF",
+  "role": ""
+},
+{
+  "name": "ユウキ",
+  "position": "CF",
+  "role": ""
+},
+  {
+  "name": "雄成",
+  "position": "CB",
+  "role": ""
+  }
   ]
 }
