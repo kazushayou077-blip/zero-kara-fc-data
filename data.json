@@ -1,7 +1,7 @@
 {
   "day": 3,
-  "members": 570,
-  "supportPoints": 722000000,
+  "members": 577,
+  "supportPoints": 738000000,
   "stage": "クラブ設立",
   "players": [
     {
@@ -2472,6 +2472,16 @@
     {
       "name": "光莉",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "kotaro",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Arata S",
+      "position": "RMF",
       "role": ""
     }
   ]
