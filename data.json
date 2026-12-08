@@ -1,7 +1,7 @@
 {
   "day": 3,
-  "members": 307,
-  "supportPoints": 227000000,
+  "members": 323,
+  "supportPoints": 250000000,
   "stage": "クラブ設立",
   "players": [
     {"name": "Yu", "position": "GK", "role": ""},
@@ -343,6 +343,23 @@
     {"name": "暁志", "position": "CMF", "role": ""},
     {"name": "sou.", "position": "LMF", "role": ""},
     {"name": "(ゆp)ドラゴン", "position": "CF", "role": ""},
-    {"name": "かずゆき19🍌877", "position": "CB", "role": ""}
+    {"name": "かずゆき19🍌877", "position": "CB", "role": ""},
+    {"name": "カジ", "position": "SB", "role": ""},
+    {"name": "しんぺー", "position": "CMF", "role": ""},
+    {"name": "Gotakuwahara", "position": "GK", "role": ""},
+    {"name": "荻原政美", "position": "CF", "role": ""},
+    {"name": "しょーせい", "position": "CB", "role": ""},
+    {"name": "poohsan11", "position": "SB", "role": ""},
+    {"name": "ひゅーが", "position": "RMF", "role": ""},
+    {"name": "day169437", "position": "CMF", "role": ""},
+    {"name": "やまと", "position": "LMF", "role": ""},
+    {"name": "Ryosuke", "position": "CF", "role": ""},
+    {"name": "リク", "position": "CB", "role": ""},
+    {"name": "かあふ", "position": "SB", "role": ""},
+    {"name": "たいせい", "position": "CMF", "role": ""},
+    {"name": "祐紀", "position": "GK", "role": ""},
+    {"name": "とんちんかん", "position": "CF", "role": ""},
+    {"name": "翼", "position": "CB", "role": ""},
+    {"name": "M", "position": "SB", "role": ""}
   ]
 }
