@@ -1,7 +1,7 @@
 {
   "day": 3,
-  "members": 352,
-  "supportPoints": 294000000,
+  "members": 499,
+  "supportPoints": 579000000,
   "stage": "クラブ設立",
   "players": [
     {
@@ -1917,6 +1917,376 @@
     {
       "name": "kenkic1219",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "りひと",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "haku",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ピリ",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "maSA4c",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "りおと",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "玲都",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ryuto,soccer",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "ibuki",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "13rui630",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "隼太",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "soichi",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "saccer",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "jaguar_boy.rin",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "橋本丈太郎",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "taiyo",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ゆうり",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "junpei_11_41",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "のりちゃん （識瑛）",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "ryosei",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "陽輝",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "ゆうだい",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Suzukiginjiro",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "れんと",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "福    山   結   仁",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "rennnnn",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "⚽️そうし⚽️",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "おうが",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ゆうすけ",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "森元優樹",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "Genta",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "Masarecipe",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "sora",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "shintama405",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "wasu1519",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "なぞの",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "ごう",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "haru0604",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "つき と",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "sehi",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "チャッピー",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "さか",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "加藤　りょうた",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "こーき",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "たいき",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "Haruma",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "夏樹サブ",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "ao natsume",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "りおつの裏",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "トミー",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Makito",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "奏多",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "ゆいと",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "chikashi",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "seigo",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "iiiitsuuki",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "レオ",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "sakatariku_fun",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "deer.6646242",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "keigo",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "Yoshito",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "敬士",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "mdg",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "はるな",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "Katuhika0508",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "KANATA.",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "中尾蒼志郎",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ミルク",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "瑛眞（吹田南）",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "Shidax",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "さく",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "ゆきと",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "Minato",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "Ryutonton",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "佐　々　木",
+      "position": "CMF",
       "role": ""
     }
   ]
