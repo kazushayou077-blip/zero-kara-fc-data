@@ -1,7 +1,7 @@
 {
   "day": 3,
-  "members": 499,
-  "supportPoints": 579000000,
+  "members": 570,
+  "supportPoints": 722000000,
   "stage": "クラブ設立",
   "players": [
     {
@@ -2287,6 +2287,191 @@
     {
       "name": "佐　々　木",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "がく",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ﾊﾏﾀﾞ",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "shunpei",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "tajaj_ajaja",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "羚央",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "りお",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "AK",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "tsuka_718718",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "futa",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "古山ケイコ",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ひゅうが",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "吉崎一輝",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "あさいれんと",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "Passion🔥",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "1ixlhs9",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "riku622021",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "珀翔",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "浦和好きのポンコツです",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "森本一輝",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "しゆう",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "戸川",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "RUITO",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "由清",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "きっぺい",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "Harrru63",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "haruto611820",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "rikuto(*^^*)",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ななみ🌴🌺",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "渡部　遥斗",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "kouse",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "Syogo",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "詩太",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "結翔",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "サーマル取ってください",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "shun",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "アレホ",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "光莉",
+      "position": "CB",
       "role": ""
     }
   ]
