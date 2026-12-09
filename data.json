@@ -1,8 +1,8 @@
 {
-  "day": 7,
-  "members": 842,
-  "supportPoints": 1392000000,
-  "stage": "初の公式戦まであと4日",
+  "day": 8,
+  "members": 865,
+  "supportPoints": 1454000000,
+  "stage": "初の公式戦まであと3日",
   "players": [
     {
       "name": "Yu",
@@ -3247,6 +3247,66 @@
     {
       "name": "しょうま",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "Asahi",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "y139050",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "そら",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "堀ー・大輔イン",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "けい",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "towa⚽️",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "j917.soccer",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "し ゅ ん",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "はまだ",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "yutaka19",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ゆうしゅん　ZYG",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "パワータックル大田",
+      "position": "SB",
       "role": ""
     }
   ]
