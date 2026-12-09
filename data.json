@@ -1,7 +1,7 @@
 {
   "day": 3,
-  "members": 651,
-  "supportPoints": 918000000,
+  "members": 662,
+  "supportPoints": 942000000,
   "stage": "クラブ設立",
   "players": [
     {
@@ -2642,6 +2642,31 @@
     {
       "name": "MS",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "Ryo-_-",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "aito12",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "来仁",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "0000000",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "168cm",
+      "position": "GK",
       "role": ""
     }
   ]
