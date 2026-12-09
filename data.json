@@ -1,7 +1,7 @@
 {
   "day": 3,
-  "members": 591,
-  "supportPoints": 765000000,
+  "members": 651,
+  "supportPoints": 918000000,
   "stage": "クラブ設立",
   "players": [
     {
@@ -2489,20 +2489,160 @@
       "position": "CMF",
       "role": ""
     },
-  {
-  "name": "さぶなみ",
-  "position": "LMF",
-  "role": ""
-},
-{
-  "name": "ユウキ",
-  "position": "CF",
-  "role": ""
-},
-  {
-  "name": "雄成",
-  "position": "CB",
-  "role": ""
-  }
+    {
+      "name": "さぶなみ",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "ユウキ",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "雄成",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "issin0909",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "マサイ",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "りょういち",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "よしき",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "京太郎",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "mz yo LP",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "りいち",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "善さん",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "しょん",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "haruto-papa",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "𝑺𝒉𝒐𝒕𝒂",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "Risa 椛",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "kerokero395",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "三宅　力矢",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "RIISA⭐️🏀",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "Rinto*  #16#11#6#51",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "りき",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "こうのすけ",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "Kouta0930",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "Haruharuto",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "松本陽愛",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "りおん",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "ayumu",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "saku_16739",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "たいち22",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "しずく庵",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "55512k",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "MS",
+      "position": "CB",
+      "role": ""
+    }
   ]
 }
