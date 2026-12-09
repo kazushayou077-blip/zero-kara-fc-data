@@ -1,7 +1,7 @@
 {
   "day": 3,
-  "members": 662,
-  "supportPoints": 942000000,
+  "members": 717,
+  "supportPoints": 1060000000,
   "stage": "クラブ設立",
   "players": [
     {
@@ -2667,6 +2667,131 @@
     {
       "name": "168cm",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "戸澤幸将",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "Raphael",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "鉄心",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "カエルくん",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "みつき",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "たけ",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "Sara",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Man",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "Ren-38",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "しど",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "悠樹",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "mut.456",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "eika0514",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "れんこん",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ryusei",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "ひで",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "颯太",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "じゅん",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "トマトマト",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "ko",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "ゆうあ",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "はむ",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "あつし",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "講内 源太",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "rx7sei8",
+      "position": "SB",
       "role": ""
     }
   ]
