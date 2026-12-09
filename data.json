@@ -1,7 +1,7 @@
 {
   "day": 8,
-  "members": 865,
-  "supportPoints": 1454000000,
+  "members": 866,
+  "supportPoints": 1459000000,
   "stage": "初の公式戦まであと3日",
   "players": [
     {
@@ -3307,6 +3307,11 @@
     {
       "name": "パワータックル大田",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "たか",
+      "position": "CMF",
       "role": ""
     }
   ]
