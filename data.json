@@ -1,7 +1,7 @@
 {
   "day": 8,
-  "members": 1049,
-  "supportPoints": 1200000000,
+  "members": 1085,
+  "supportPoints": 1365000000,
   "stage": "初の公式戦まであと3日",
   "players": [
     {
@@ -4532,6 +4532,125 @@
       "name": "sora.nk13",
       "username": "sora.nk13",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "kei1027s",
+      "username": "kei1027s",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "せな",
+      "username": "sena.2151066",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "こはく",
+      "username": "koha58310",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "Ginzi2013",
+      "username": "ginzi0419",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "tsukasa02172025",
+      "username": "tsukasa02172025",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "けいと",
+      "username": "keitotysbn",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "とくら",
+      "username": "shoko_ikm",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "Rama",
+      "username": "ranma.1_5.0",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "JINSUK",
+      "username": "_jisuke3910",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "mazakei",
+      "username": "mazakei115",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "Mikito",
+      "username": "micccc00000024",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "toga",
+      "username": "to_ri21437",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "関兜希",
+      "username": "sekijaga",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "fw072145451919",
+      "username": "fw072145451919",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "あーたん",
+      "username": "at.an527",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "そうすけ",
+      "username": "osousu1118",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ゆうせい",
+      "username": "kawa_yu127",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "深澤玲哉",
+      "username": "reiya_0616",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "りゅう",
+      "username": "ryuuuugoto",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "なごむ",
+      "position": "GK",
       "role": ""
     }
   ]
