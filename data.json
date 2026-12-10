@@ -1,7 +1,7 @@
 {
   "day": 8,
-  "members": 951,
-  "supportPoints": 835000000,
+  "members": 988,
+  "supportPoints": 971000000,
   "stage": "初の公式戦まであと3日",
   "players": [
     {
@@ -4190,6 +4190,138 @@
       "name": "Taishi",
       "username": "5ta1shi5",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "sasuke �",
+      "username": "sasuke497405",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "かずや",
+      "username": "ronaudon68",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "くおん",
+      "username": "kuon2799",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "L+",
+      "username": "bear.7473446",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "きょうしん",
+      "username": "kyosin0623",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "KEN",
+      "username": "ken01253",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "yamato.yogi@97",
+      "username": "yama.halu0907",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "MANATO",
+      "username": "manato0422mk",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "kazu kazu",
+      "username": "ixq2.smile",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "正眞",
+      "username": "sh.oma845",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "sora12811",
+      "username": "sora12811",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "sssssssooooora",
+      "username": "sssssssooooora",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "Rento0724K",
+      "username": "rento0724k",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "りんか",
+      "username": "rinkapoyo",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "Koga123",
+      "username": "koosan36",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "琉生",
+      "username": "s.rui_chan",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "LUCAMAR",
+      "username": "lucarmada77",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "joji\\じょーじ",
+      "username": "yajyau810810810",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "ほだか",
+      "username": "k.hodaka1230",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "kanaru_55",
+      "username": "kanaru_55119",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "かずき",
+      "username": "kazunoko2130",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "あいな",
+      "username": "ai.soccer.987",
+      "position": "CB",
       "role": ""
     }
   ]
