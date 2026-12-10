@@ -1,7 +1,7 @@
 {
   "day": 8,
-  "members": 918,
-  "supportPoints": 766000000,
+  "members": 951,
+  "supportPoints": 835000000,
   "stage": "初の公式戦まであと3日",
   "players": [
     {
@@ -4119,6 +4119,70 @@
     },
     {
       "name": "陽ま",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "せつな",
+      "username": "setsuna3913",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "KAIRI",
+      "username": "ka78_ka",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "龍心",
+      "username": "ryus_hin0217",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "SHIN@1611",
+      "username": "shin161196",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "itsuki0418",
+      "username": "aonoitsuki0418",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "とうり",
+      "username": "db_tori_4",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "ao",
+      "username": "fkmr_iao",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "あおい choppa-",
+      "username": "aoiiii_07",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "岩瀬智大",
+      "username": "chichihiro1223",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "颯真",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "誌音",
       "position": "CB",
       "role": ""
     }
