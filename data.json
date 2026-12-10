@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1109,
-  "supportPoints": 1415000000,
+  "members": 1135,
+  "supportPoints": 1460000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -4788,6 +4788,84 @@
       "name": "渡邉　てつお",
       "username": "tetusyou1111",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "はんしろう",
+      "username": "hanshi8575",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "nakoru_1022",
+      "username": "nakoru_1022",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "山添優歩",
+      "username": "yua20140919",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "JC.sinji４９",
+      "username": "jc.sinji49",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "中園 真奈美",
+      "username": "kaito_mao_love",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "けんた",
+      "username": "tf.kenta",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "たく",
+      "username": "taku.mu129",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "りゅうせい",
+      "username": "ryusei.sss26",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ko,0802",
+      "username": "ko08021",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "cocochans.mama",
+      "username": "cocochans.mama",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "こんた",
+      "username": "kontadayo1221",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "Ryan Yuji",
+      "username": "miyazakiyujiryan",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "輝星",
+      "username": "r_5ai_29",
+      "position": "CB",
       "role": ""
     }
   ]
