@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1101,
-  "supportPoints": 1395000000,
+  "members": 1106,
+  "supportPoints": 1406000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -4722,6 +4722,12 @@
     {
       "name": "いっせい",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "テンガーシチャンネル",
+      "username": "tengashichiyanneru",
+      "position": "CB",
       "role": ""
     }
   ]
