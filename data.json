@@ -1,8 +1,8 @@
 {
-  "day": 8,
-  "members": 1085,
-  "supportPoints": 1365000000,
-  "stage": "初の公式戦まであと3日",
+  "day": 9,
+  "members": 1101,
+  "supportPoints": 1395000000,
+  "stage": "初の公式戦まであと2日",
   "players": [
     {
       "name": "Yu",
@@ -1731,7 +1731,8 @@
     {
       "name": "こうき",
       "position": "CB",
-      "role": ""
+      "role": "",
+      "username": "koukii0129"
     },
     {
       "name": "サッカー少年！",
@@ -4651,6 +4652,76 @@
     {
       "name": "なごむ",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "Kengon",
+      "username": "10_15s_o9",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "いわい誠ーまこつ",
+      "username": "makoto_iwai_makotsu",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "Yubi_26",
+      "username": "cyu_bi26",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "俊哉",
+      "username": "sm.y15",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "うんぴー",
+      "username": "renpower8549",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "mimi",
+      "username": "llama.888001",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "ばんり",
+      "username": "10vu13",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "yanalaipengsheng",
+      "username": "yanalaipengsheng",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "RUI",
+      "username": "rui.n_28",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "KNT131212",
+      "username": "kntaaaaaaaa1212",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "まーひー",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "いっせい",
+      "position": "CF",
       "role": ""
     }
   ]
