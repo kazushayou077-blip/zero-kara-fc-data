@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1280,
-  "supportPoints": 2071000000,
+  "members": 1284,
+  "supportPoints": 2088000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7836,6 +7836,18 @@
       "name": "よいしょーニキ",
       "username": "ryu_soccer26",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "kamio_sota0503",
+      "username": "kamio_sota0503",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "R17",
+      "username": "ren17reo10",
+      "position": "CB",
       "role": ""
     }
   ]
