@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1225,
-  "supportPoints": 1840000000,
+  "members": 1229,
+  "supportPoints": 1870000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7614,6 +7614,24 @@
       "name": "出島陽翔",
       "username": "anjoy.18.4",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "はつき",
+      "username": "ha__tsuk.2.9",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "礼皇",
+      "username": "m.reon_0126",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "中野 眞臣/Nakano Manato",
+      "username": "manato.n_02.14",
+      "position": "CF",
       "role": ""
     }
   ]
