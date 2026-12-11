@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1181,
-  "supportPoints": 1618000000,
+  "members": 1185,
+  "supportPoints": 1648000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7452,6 +7452,24 @@
       "name": "こうな",
       "username": "ajpm1031",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "利信",
+      "username": "tosi_1227",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "tomoya",
+      "username": "tmy._od512",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "mikuto_loveJISOO",
+      "username": "mikuto0418",
+      "position": "CF",
       "role": ""
     }
   ]
