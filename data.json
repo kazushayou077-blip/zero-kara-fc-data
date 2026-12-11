@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1275,
-  "supportPoints": 2062000000,
+  "members": 1280,
+  "supportPoints": 2071000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7812,6 +7812,30 @@
       "name": "あや⭐︎",
       "username": "a__ya0402",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "AOBAaaaa",
+      "username": "aoba_0426dc",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "𝓗𝓲𝓷𝓪𝓽𝓪",
+      "username": "suzuhina.1130",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Tyon1173",
+      "username": "kaiba03080",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "よいしょーニキ",
+      "username": "ryu_soccer26",
+      "position": "CF",
       "role": ""
     }
   ]
