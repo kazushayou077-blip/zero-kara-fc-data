@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1229,
-  "supportPoints": 1870000000,
+  "members": 1233,
+  "supportPoints": 1885000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7632,6 +7632,36 @@
       "name": "中野 眞臣/Nakano Manato",
       "username": "manato.n_02.14",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "gotenks.japan",
+      "username": "gotenks.japan",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "M.R ⚽️🧤",
+      "username": "riki__0213",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "😡🙆⚽️",
+      "username": "kurohiro321",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "けいた",
+      "username": "keitakeita1026",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "いとみな",
+      "username": "m1103710minato",
+      "position": "CMF",
       "role": ""
     }
   ]
