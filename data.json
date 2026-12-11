@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1194,
-  "supportPoints": 1693000000,
+  "members": 1198,
+  "supportPoints": 1708000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7500,6 +7500,24 @@
       "name": "にんたたたたたたた",
       "username": "ninta1129",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "waku",
+      "username": "batazinohuan",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "北里柴三郎",
+      "username": "jjjjjjinooooo",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "伶恩",
+      "username": "t6_le14",
+      "position": "CMF",
       "role": ""
     }
   ]
