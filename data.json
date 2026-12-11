@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1175,
-  "supportPoints": 1579000000,
+  "members": 1177,
+  "supportPoints": 1589000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7434,6 +7434,12 @@
       "name": "yokoyoshi1217",
       "username": "yokoyoshi1217",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "NAGITO",
+      "username": "ngito0729",
+      "position": "CB",
       "role": ""
     }
   ]
