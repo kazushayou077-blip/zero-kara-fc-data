@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1199,
-  "supportPoints": 1719000000,
+  "members": 1205,
+  "supportPoints": 1734000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7518,6 +7518,18 @@
       "name": "伶恩",
       "username": "t6_le14",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "yuito",
+      "username": "yuito9150",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "ゆっくり休んでいきましょう",
+      "username": "yuking256",
+      "position": "CF",
       "role": ""
     }
   ]
