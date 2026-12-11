@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1253,
-  "supportPoints": 1999000000,
+  "members": 1256,
+  "supportPoints": 2000000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7728,6 +7728,18 @@
       "name": "エース😁✨",
       "username": "ace.17910",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "いちと",
+      "username": "ichito504",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "i.shuto6",
+      "username": "i.shuto.6",
+      "position": "LMF",
       "role": ""
     }
   ]
