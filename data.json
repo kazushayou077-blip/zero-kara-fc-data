@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1236,
-  "supportPoints": 1904000000,
+  "members": 1238,
+  "supportPoints": 1914000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7668,6 +7668,12 @@
       "name": "ゆみ",
       "username": "yumi760613",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "mas_ako1220",
+      "username": "mas_ako1220",
+      "position": "LMF",
       "role": ""
     }
   ]
