@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1205,
-  "supportPoints": 1734000000,
+  "members": 1210,
+  "supportPoints": 1757000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7530,6 +7530,24 @@
       "name": "ゆっくり休んでいきましょう",
       "username": "yuking256",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "高浜楓太",
+      "username": "fuuta0824",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "ひえん",
+      "username": "hien.11138",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "かなで",
+      "username": "kanade_0906_",
+      "position": "CB",
       "role": ""
     }
   ]
