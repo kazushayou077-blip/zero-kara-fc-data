@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1259,
-  "supportPoints": 2013000000,
+  "members": 1262,
+  "supportPoints": 2026000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7758,6 +7758,12 @@
       "name": "Y.Renki",
       "username": "re.n79k",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "銀時",
+      "username": "xicunhongzi39",
+      "position": "CMF",
       "role": ""
     }
   ]
