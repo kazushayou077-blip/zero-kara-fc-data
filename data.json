@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1161,
-  "supportPoints": 1551000000,
+  "members": 1173,
+  "supportPoints": 1573000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -5076,6 +5076,42 @@
       "name": "まなと",
       "username": "manato78007",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "コンサドーレサポ！！",
+      "username": "consadoregasuki",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "shion 34番",
+      "username": "shion.i34",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "SYUNYA",
+      "username": "syunya687",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "FUGA",
+      "username": "fuga_2915",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "YUKITO",
+      "username": "yukito_2014",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "そういち",
+      "username": "s.ouichi1526",
+      "position": "SB",
       "role": ""
     }
   ]
