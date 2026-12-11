@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1217,
-  "supportPoints": 1789000000,
+  "members": 1223,
+  "supportPoints": 1820000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7572,6 +7572,42 @@
       "name": "takara71",
       "username": "takara201310",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "_ _ _yr.sh1n",
+      "username": "yushin1411",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "とし",
+      "username": "yuto.ens0",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "fumiya",
+      "username": "fumi_1223bsk.inblaze",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "manatokamada17",
+      "username": "liantianmanato",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "TERU",
+      "username": "jellyfish.9560637",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "ゆうご",
+      "username": "yuugo1155",
+      "position": "GK",
       "role": ""
     }
   ]
