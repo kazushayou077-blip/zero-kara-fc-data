@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1186,
-  "supportPoints": 1675000000,
+  "members": 1194,
+  "supportPoints": 1693000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7469,6 +7469,36 @@
     {
       "name": "mikuto_loveJISOO",
       "username": "mikuto0418",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ちゃんぴー",
+      "username": "cha_n1703",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "はるちゃん",
+      "username": "haruki04148",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ほたる",
+      "username": "htroql",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "恵亮",
+      "username": "lyc09ris",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "にんたたたたたたた",
+      "username": "ninta1129",
       "position": "CF",
       "role": ""
     }
