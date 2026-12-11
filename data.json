@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1238,
-  "supportPoints": 1914000000,
+  "members": 1240,
+  "supportPoints": 1920000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7674,6 +7674,12 @@
       "name": "mas_ako1220",
       "username": "mas_ako1220",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "かんた",
+      "username": "kaaaaaaant3",
+      "position": "CF",
       "role": ""
     }
   ]
