@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1210,
-  "supportPoints": 1757000000,
+  "members": 1213,
+  "supportPoints": 1768000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7548,6 +7548,18 @@
       "name": "かなで",
       "username": "kanade_0906_",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "kouki110919",
+      "username": "kouki110919",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "aoi.mae",
+      "username": "aoi.mae.222222",
+      "position": "CMF",
       "role": ""
     }
   ]
