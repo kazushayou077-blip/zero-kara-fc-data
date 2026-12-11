@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1242,
-  "supportPoints": 1943000000,
+  "members": 1247,
+  "supportPoints": 1958000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7692,6 +7692,24 @@
       "name": "Outa 32",
       "username": "outa_1123",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "tomato20656",
+      "username": "tomato20656",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "幸弥",
+      "username": "yky.a_327",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "haruto.4433",
+      "username": "haruto.4433",
+      "position": "GK",
       "role": ""
     }
   ]
