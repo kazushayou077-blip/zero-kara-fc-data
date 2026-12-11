@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1233,
-  "supportPoints": 1885000000,
+  "members": 1236,
+  "supportPoints": 1901000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7662,6 +7662,12 @@
       "name": "いとみな",
       "username": "m1103710minato",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "ゆみ",
+      "username": "yumi760613",
+      "position": "RMF",
       "role": ""
     }
   ]
