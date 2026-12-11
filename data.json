@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1256,
-  "supportPoints": 2000000000,
+  "members": 1259,
+  "supportPoints": 2007000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7740,6 +7740,12 @@
       "name": "i.shuto6",
       "username": "i.shuto.6",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "_ponn14",
+      "username": "_ponn14",
+      "position": "CF",
       "role": ""
     }
   ]
