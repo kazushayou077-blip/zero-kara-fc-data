@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1138,
-  "supportPoints": 1473000000,
+  "members": 1144,
+  "supportPoints": 1484000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -4884,6 +4884,24 @@
       "name": "ゆうと",
       "username": "yutokun29",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "ou",
+      "username": "ou16luke",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "HAJIME",
+      "username": "hajime8661",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "ゆうしん",
+      "username": "ysn_318_",
+      "position": "SB",
       "role": ""
     }
   ]
