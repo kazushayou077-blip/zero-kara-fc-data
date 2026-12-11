@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1161,
-  "supportPoints": 1551000000,
+  "members": 1173,
+  "supportPoints": 1573000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -5079,45 +5079,81 @@
       "role": ""
     },
     {
+      "name": "コンサドーレサポ！！",
+      "username": "consadoregasuki",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "shion 34番",
+      "username": "shion.i34",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "SYUNYA",
+      "username": "syunya687",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "FUGA",
+      "username": "fuga_2915",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "YUKITO",
+      "username": "yukito_2014",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "そういち",
+      "username": "s.ouichi1526",
+      "position": "SB",
+      "role": ""
+    },
+    {
       "name": "xiaoshanzhengbo2",
       "username": "xiaoshanzhengbo2",
-      "position": "CB",
+      "position": "RMF",
       "role": ""
     },
     {
       "name": "mochiharu0802",
       "username": "mochiharu0802",
-      "position": "SB",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "Toa",
       "username": "toa07012010",
-      "position": "CMF",
+      "position": "LMF",
       "role": ""
     },
     {
       "name": "夏樹",
       "username": "natsukiiii0620",
-      "position": "CF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "sho-1205",
       "username": "sho1205beifanha099",
-      "position": "CB",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "sora24s0ra",
       "username": "sora24s0ra",
-      "position": "SB",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "剛琉",
       "username": "taker020120303",
-      "position": "RMF",
+      "position": "SB",
       "role": ""
     },
     {
@@ -5129,61 +5165,61 @@
     {
       "name": "S_aoi9nl",
       "username": "sioao_24",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "norikazu.24",
       "username": "norikazu2457",
-      "position": "GK",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "ta66",
       "username": "ta66",
-      "position": "CF",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "ritsu",
       "username": "h.ritsu1",
-      "position": "CB",
+      "position": "RMF",
       "role": ""
     },
     {
       "name": "ebiao0621",
       "username": "ebiao0621",
-      "position": "SB",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "玲於登",
       "username": "reoto.94",
-      "position": "CMF",
+      "position": "LMF",
       "role": ""
     },
     {
       "name": "kant_a5278",
       "username": "kant_a5278",
-      "position": "CF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "miya_",
       "username": "miya_",
-      "position": "CB",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "hayayu0919",
       "username": "hayayu0919",
-      "position": "SB",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "hiromu",
       "username": "hiromu11149",
-      "position": "RMF",
+      "position": "SB",
       "role": ""
     },
     {
@@ -5195,7 +5231,7 @@
     {
       "name": "shouta2114",
       "username": "shouta2114",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
@@ -5225,19 +5261,19 @@
     {
       "name": "Chihiro",
       "username": "chihiro33734",
-      "position": "CMF",
+      "position": "RMF",
       "role": ""
     },
     {
       "name": "Riku",
       "username": "rikuriku0210",
-      "position": "CF",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "hit.01002",
       "username": "hit.01002",
-      "position": "GK",
+      "position": "LMF",
       "role": ""
     },
     {
@@ -5261,37 +5297,37 @@
     {
       "name": "翔太",
       "username": "syru1094",
-      "position": "RMF",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "syuto31077",
       "username": "syuto31077",
-      "position": "CMF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "ajgmdtmmt",
       "username": "ajgmdtmmt",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "ta240.3",
       "username": "ta240.3",
-      "position": "CF",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "ginta",
       "username": "ginta.29",
-      "position": "CB",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "syut_o0328",
       "username": "syut_o0328",
-      "position": "SB",
+      "position": "RMF",
       "role": ""
     },
     {
@@ -5303,7 +5339,7 @@
     {
       "name": "sorato7799",
       "username": "sorato7799",
-      "position": "GK",
+      "position": "LMF",
       "role": ""
     },
     {
@@ -5327,37 +5363,37 @@
     {
       "name": "10wa_226",
       "username": "10wa_226",
-      "position": "RMF",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "kou02183",
       "username": "kou02183",
-      "position": "CMF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "fuu_chan0207",
       "username": "fuu_chan0207",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "瑞希",
       "username": "ytj_80666",
-      "position": "CF",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "yuukilio1",
       "username": "yuukilio1",
-      "position": "CB",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "yu.shinotuka",
       "username": "yuu.sfoot.2",
-      "position": "SB",
+      "position": "RMF",
       "role": ""
     },
     {
@@ -5369,7 +5405,7 @@
     {
       "name": "take95872",
       "username": "take95872",
-      "position": "GK",
+      "position": "LMF",
       "role": ""
     },
     {
@@ -5393,37 +5429,37 @@
     {
       "name": "Take ！",
       "username": "kokakoratakeshi",
-      "position": "RMF",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "t2012111",
       "username": "t2012111",
-      "position": "CMF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "hiroka827",
       "username": "hirokaa827",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "Marin",
       "username": "marin.6.mbs",
-      "position": "CF",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "knt.0509",
       "username": "knt.0509",
-      "position": "CB",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "mugangliangzong",
       "username": "mugangliangzong",
-      "position": "SB",
+      "position": "RMF",
       "role": ""
     },
     {
@@ -5435,7 +5471,7 @@
     {
       "name": "asa.l1426",
       "username": "asa.l1426",
-      "position": "GK",
+      "position": "LMF",
       "role": ""
     },
     {
@@ -5447,31 +5483,31 @@
     {
       "name": "eigo525",
       "username": "eigo525",
-      "position": "CB",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "谦伸",
       "username": "_xre.kn",
-      "position": "SB",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "kado",
       "username": "kado.1014",
-      "position": "RMF",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "soshi",
       "username": "soshi1262",
-      "position": "CMF",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "角煮",
       "username": "kakuni354354",
-      "position": "LMF",
+      "position": "CMF",
       "role": ""
     },
     {
@@ -5483,55 +5519,55 @@
     {
       "name": "kirairyousei",
       "username": "kirairyousei",
-      "position": "GK",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "琉偉",
       "username": "t.rui10",
-      "position": "CF",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "takutarou119",
       "username": "takutarou119",
-      "position": "CB",
+      "position": "RMF",
       "role": ""
     },
     {
       "name": "hina_tavlog",
       "username": "hina_tavlog",
-      "position": "SB",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "tatsuhito0424.DK",
       "username": "tatsuhito0424",
-      "position": "CMF",
+      "position": "LMF",
       "role": ""
     },
     {
       "name": "hiro2000826",
       "username": "hiro2000826",
-      "position": "CF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "takeru82966",
       "username": "takeru82966",
-      "position": "CB",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "棱汰",
       "username": "ryota_08.1424",
-      "position": "SB",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "Harut",
       "username": "harrr0303",
-      "position": "RMF",
+      "position": "SB",
       "role": ""
     },
     {
@@ -5543,61 +5579,61 @@
     {
       "name": "米田",
       "username": "pwgmtdja",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "kai10day0",
       "username": "kai10day0",
-      "position": "GK",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "Shuta mistu",
       "username": "shutamitsu",
-      "position": "CF",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "eb_taig.m",
       "username": "eb_taig.m",
-      "position": "CB",
+      "position": "RMF",
       "role": ""
     },
     {
       "name": "ren47365",
       "username": "ren47365",
-      "position": "SB",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "aki7_ri",
       "username": "aki7_ri",
-      "position": "CMF",
+      "position": "LMF",
       "role": ""
     },
     {
       "name": "tacmi093",
       "username": "tacmi093",
-      "position": "CF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "yuzuki",
       "username": "yyyyyyyy56",
-      "position": "CB",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "KOTA",
       "username": "soccer_kota30",
-      "position": "SB",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "sora17.33",
       "username": "sora17.33",
-      "position": "RMF",
+      "position": "SB",
       "role": ""
     },
     {
@@ -5609,61 +5645,61 @@
     {
       "name": "幸德",
       "username": "_yukinorinori_",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "aoi.siu",
       "username": "aoi.siu",
-      "position": "GK",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "TOMOKI.S",
       "username": "to2.23mo",
-      "position": "CF",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "gkto.7",
       "username": "gkto.10",
-      "position": "CB",
+      "position": "RMF",
       "role": ""
     },
     {
       "name": "西子西田",
       "username": "nishitayuuto0523",
-      "position": "SB",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "yu.ma0229",
       "username": "yu.ma0229",
-      "position": "CMF",
+      "position": "LMF",
       "role": ""
     },
     {
       "name": "YUI10",
       "username": "yui10s_j67",
-      "position": "CF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "Yushimatayoshi",
       "username": "yushimatayoshi",
-      "position": "CB",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "理琥",
       "username": "riku.03.05",
-      "position": "SB",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "Ryusei",
       "username": "ryusei._.79",
-      "position": "RMF",
+      "position": "SB",
       "role": ""
     },
     {
@@ -5675,7 +5711,7 @@
     {
       "name": "tora",
       "username": "tora240913",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
@@ -5705,19 +5741,19 @@
     {
       "name": "mfars_08",
       "username": "mfars_08",
-      "position": "CMF",
+      "position": "RMF",
       "role": ""
     },
     {
       "name": "碧生",
       "username": "aoi_handball_714",
-      "position": "CF",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "nakataku1189",
       "username": "nakataku1189",
-      "position": "GK",
+      "position": "LMF",
       "role": ""
     },
     {
@@ -5741,37 +5777,37 @@
     {
       "name": "杉本彪",
       "username": "shanbenbiaoliu",
-      "position": "RMF",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "utsuchi6126",
       "username": "utsuchi6126",
-      "position": "CMF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "隆晟",
       "username": "r.y.u0207",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "daito_0110",
       "username": "daito_0110",
-      "position": "CF",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "sou88ei",
       "username": "sou88ei",
-      "position": "CB",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "har_uki1028",
       "username": "har_uki1028",
-      "position": "SB",
+      "position": "RMF",
       "role": ""
     },
     {
@@ -5783,7 +5819,7 @@
     {
       "name": "k_esi23",
       "username": "k_esi23",
-      "position": "GK",
+      "position": "LMF",
       "role": ""
     },
     {
@@ -5807,37 +5843,37 @@
     {
       "name": "sugisugi_.9926",
       "username": "sugisugi_.9926",
-      "position": "RMF",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "haruto._.710",
       "username": "haruto._.710",
-      "position": "CMF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "haruki #70",
       "username": "heichuanqingkui",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "harutochai",
       "username": "harutochai",
-      "position": "CF",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "yyy6_in",
       "username": "yyy6_in",
-      "position": "CB",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "一一",
       "username": "yuto.oshige.0410",
-      "position": "SB",
+      "position": "RMF",
       "role": ""
     },
     {
@@ -5849,7 +5885,7 @@
     {
       "name": "步煌",
       "username": "tokia.x.x25",
-      "position": "GK",
+      "position": "LMF",
       "role": ""
     },
     {
@@ -5873,37 +5909,37 @@
     {
       "name": "ryu36061",
       "username": "ryu36061",
-      "position": "RMF",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "meta41548",
       "username": "meta41548",
-      "position": "CMF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "快斗",
       "username": "kuaidou979",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "Mitann3710",
       "username": "yosshi3710",
-      "position": "CF",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "monkey_sho",
       "username": "monkey_sho",
-      "position": "CB",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "yuudai2674",
       "username": "yuudai2674",
-      "position": "SB",
+      "position": "RMF",
       "role": ""
     },
     {
@@ -5915,7 +5951,7 @@
     {
       "name": "sosuke049",
       "username": "sosuke049",
-      "position": "GK",
+      "position": "LMF",
       "role": ""
     },
     {
@@ -5927,31 +5963,31 @@
     {
       "name": "原木",
       "username": "haraki2059",
-      "position": "CB",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "Nomuson26",
       "username": "nomuson26",
-      "position": "SB",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "Yuto",
       "username": "yuto_yone_1031",
-      "position": "RMF",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "Soushi",
       "username": "soussshili",
-      "position": "CMF",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "rikuto",
       "username": "rikuto01080",
-      "position": "LMF",
+      "position": "CMF",
       "role": ""
     },
     {
@@ -5963,55 +5999,55 @@
     {
       "name": "hayao1019",
       "username": "hayao1019",
-      "position": "GK",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "komori_0520",
       "username": "komori_0520",
-      "position": "CF",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "Nao",
       "username": "nao_tugu1027",
-      "position": "CB",
+      "position": "RMF",
       "role": ""
     },
     {
       "name": "a8_.m0nx",
       "username": "a8_.m0nx",
-      "position": "SB",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "skue_3",
       "username": "sakus2302.39",
-      "position": "CMF",
+      "position": "LMF",
       "role": ""
     },
     {
       "name": "yuto53",
       "username": "yuto55.33",
-      "position": "CF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "gonyatarou920",
       "username": "gonyatarou920",
-      "position": "CB",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "孝太郎",
       "username": "kota18",
-      "position": "SB",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "futa_0130",
       "username": "futa_0130",
-      "position": "RMF",
+      "position": "SB",
       "role": ""
     },
     {
@@ -6023,61 +6059,61 @@
     {
       "name": "Hayato_1107",
       "username": "hayato.fc_fer",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "yitengcuiyue",
       "username": "yitengcuiyue",
-      "position": "GK",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "aoikamo.20130717",
       "username": "aoikamo.20130717",
-      "position": "CF",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "h2romasa2jb",
       "username": "h2romasa2",
-      "position": "CB",
+      "position": "RMF",
       "role": ""
     },
     {
       "name": "SHO",
       "username": "sho2tamago",
-      "position": "SB",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "kura",
       "username": "cwjfa1225",
-      "position": "CMF",
+      "position": "LMF",
       "role": ""
     },
     {
       "name": "高网成",
       "username": "isseeeeeeeeeeeeeeeeeei07093",
-      "position": "CF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "haru.to_0807",
       "username": "haru.to_0807",
-      "position": "CB",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "b.kout9",
       "username": "b.kout9",
-      "position": "SB",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "05hika_ru03",
       "username": "05hika_ru03",
-      "position": "RMF",
+      "position": "SB",
       "role": ""
     },
     {
@@ -6089,61 +6125,61 @@
     {
       "name": "eita",
       "username": "eeiittaano14",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "yamaso.16",
       "username": "yamaso.16",
-      "position": "GK",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "118",
       "username": "harumadesuyoooo",
-      "position": "CF",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "t.muro06",
       "username": "t.muro06",
-      "position": "CB",
+      "position": "RMF",
       "role": ""
     },
     {
       "name": "baruseronadahaoki",
       "username": "baruseronadahaoki",
-      "position": "SB",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "hina_tay",
       "username": "hina_tay",
-      "position": "CMF",
+      "position": "LMF",
       "role": ""
     },
     {
       "name": "力夕",
       "username": "youjikangjie",
-      "position": "CF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "ryosei_tmk",
       "username": "ryosei_tmk",
-      "position": "CB",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "kenkenken_1225",
       "username": "kenkenken_1225",
-      "position": "SB",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "K_Taku",
       "username": "taku.0621t",
-      "position": "RMF",
+      "position": "SB",
       "role": ""
     },
     {
@@ -6155,7 +6191,7 @@
     {
       "name": "yuta34",
       "username": "yuuta0034",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
@@ -6185,19 +6221,19 @@
     {
       "name": "mraffy4",
       "username": "mraffy45",
-      "position": "CMF",
+      "position": "RMF",
       "role": ""
     },
     {
       "name": "a2012_0913",
       "username": "a2012_0913",
-      "position": "CF",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "shin129068",
       "username": "shin129068",
-      "position": "GK",
+      "position": "LMF",
       "role": ""
     },
     {
@@ -6221,37 +6257,37 @@
     {
       "name": "i.toryu.a_915",
       "username": "i.toryu.a_915",
-      "position": "RMF",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "kaaiitoo0515",
       "username": "kaaiitoo0515",
-      "position": "CMF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "retsutotaiga",
       "username": "retsutotaiga",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "penguin.6335127",
       "username": "penguin.6335127",
-      "position": "CF",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "神長逞生",
       "username": "takumi_12051093",
-      "position": "CB",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "Hinata",
       "username": "kikushima43",
-      "position": "SB",
+      "position": "RMF",
       "role": ""
     },
     {
@@ -6263,7 +6299,7 @@
     {
       "name": "朝陽",
       "username": "football_asahi",
-      "position": "GK",
+      "position": "LMF",
       "role": ""
     },
     {
@@ -6287,37 +6323,37 @@
     {
       "name": "yama.sota123",
       "username": "yama.sota123",
-      "position": "RMF",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "Masai Tasuku",
       "username": "massa_soccer",
-      "position": "CMF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "moai2",
       "username": "harada.046",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "okuyama_18",
       "username": "okuyama_18",
-      "position": "CF",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "ka1t0_gamba",
       "username": "ka1t0_gamba",
-      "position": "CB",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "nobuaki_otsuka",
       "username": "nobuaki_otsuka",
-      "position": "SB",
+      "position": "RMF",
       "role": ""
     },
     {
@@ -6329,7 +6365,7 @@
     {
       "name": "mi.tsuki614",
       "username": "mi.tsuki614",
-      "position": "GK",
+      "position": "LMF",
       "role": ""
     },
     {
@@ -6353,37 +6389,37 @@
     {
       "name": "konareopino_yoshiki0604",
       "username": "konareopino_yoshiki0604",
-      "position": "RMF",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "tomikouking2015",
       "username": "tomikouking2015",
-      "position": "CMF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "tsuka228",
       "username": "tsuka228",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "康明",
       "username": "komei.17a0",
-      "position": "CF",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "坂本圭子",
       "username": "banbenguitai3",
-      "position": "CB",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "haruto.2011.0821",
       "username": "haruto.2011.0821",
-      "position": "SB",
+      "position": "RMF",
       "role": ""
     },
     {
@@ -6395,7 +6431,7 @@
     {
       "name": "komesone_1206",
       "username": "komesone_1206",
-      "position": "GK",
+      "position": "LMF",
       "role": ""
     },
     {
@@ -6407,31 +6443,31 @@
     {
       "name": "立花光希",
       "username": "koki20120112",
-      "position": "CB",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "shouhei9324",
       "username": "shouhei9324",
-      "position": "SB",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "rabbit.3195383",
       "username": "rabbit.3195383",
-      "position": "RMF",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "池田",
       "username": "masaki_ike825",
-      "position": "CMF",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "ms_hjh.18",
       "username": "ms_hjh.18",
-      "position": "LMF",
+      "position": "CMF",
       "role": ""
     },
     {
@@ -6443,55 +6479,55 @@
     {
       "name": "sakayu",
       "username": "sakayu70",
-      "position": "GK",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "01109_sora",
       "username": "01109_sora",
-      "position": "CF",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "motsuty1107",
       "username": "motsuty1107",
-      "position": "CB",
+      "position": "RMF",
       "role": ""
     },
     {
       "name": "At-su.72",
       "username": "a.tsutsu72",
-      "position": "SB",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "a.yuito2102",
       "username": "a.yuito2102",
-      "position": "CMF",
+      "position": "LMF",
       "role": ""
     },
     {
       "name": "yuri_yamal0419",
       "username": "yuri_yamal0419",
-      "position": "CF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "k.haruto_95",
       "username": "k.haruto_95",
-      "position": "CB",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "H.TAIYO",
       "username": "h.taiyo1112",
-      "position": "SB",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "Yuyu",
       "username": "yuugram2937",
-      "position": "RMF",
+      "position": "SB",
       "role": ""
     },
     {
@@ -6503,61 +6539,61 @@
     {
       "name": "ari",
       "username": "yutono.12.1011",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "hi_nata0818",
       "username": "hi_nata0818",
-      "position": "GK",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "卜于S",
       "username": "toma20140509",
-      "position": "CF",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "haruto",
       "username": "harush1408",
-      "position": "CB",
+      "position": "RMF",
       "role": ""
     },
     {
       "name": "ka1t0_67",
       "username": "ka1t0_67",
-      "position": "SB",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "masato_sundai46",
       "username": "masato_sundai46",
-      "position": "CMF",
+      "position": "LMF",
       "role": ""
     },
     {
       "name": "KEKB~_~R/()",
       "username": "ko_ry14",
-      "position": "CF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "toshi",
       "username": "30v_t",
-      "position": "CB",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "k.ryuto113",
       "username": "k.ryuto113",
-      "position": "SB",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "aoi",
       "username": "aoi",
-      "position": "RMF",
+      "position": "SB",
       "role": ""
     },
     {
@@ -6569,61 +6605,61 @@
     {
       "name": "riorio082556",
       "username": "riorio082556",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "0shin2_3",
       "username": "0shin2_3",
-      "position": "GK",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "0.27000",
       "username": "0.27000",
-      "position": "CF",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "mizuki",
       "username": "mi.zuki_27",
-      "position": "CB",
+      "position": "RMF",
       "role": ""
     },
     {
       "name": "shin032141",
       "username": "shin032141",
-      "position": "SB",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "yuuuuuma5120",
       "username": "yuuuuuma5120",
-      "position": "CMF",
+      "position": "LMF",
       "role": ""
     },
     {
       "name": "5.n.haya",
       "username": "5.n.haya",
-      "position": "CF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "issei.m0917",
       "username": "issei.m0917",
-      "position": "CB",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "yaseen06281",
       "username": "yaseen06281",
-      "position": "SB",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "ssshhooo18",
       "username": "ssshhooo18",
-      "position": "RMF",
+      "position": "SB",
       "role": ""
     },
     {
@@ -6635,7 +6671,7 @@
     {
       "name": "hs",
       "username": "h.s41.1seisa",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
@@ -6665,19 +6701,19 @@
     {
       "name": "一悍",
       "username": "agj970",
-      "position": "CMF",
+      "position": "RMF",
       "role": ""
     },
     {
       "name": "Rui",
       "username": "ruuuuuuuuuuui5_11",
-      "position": "CF",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "haruto_notti",
       "username": "haruto_notti",
-      "position": "GK",
+      "position": "LMF",
       "role": ""
     },
     {
@@ -6701,37 +6737,37 @@
     {
       "name": "麻生征汰",
       "username": "ikasuyo2253",
-      "position": "RMF",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "hayahaya.6767",
       "username": "hayahaya.6767",
-      "position": "CMF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "flog",
       "username": "flog",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "eito4638",
       "username": "eito4638",
-      "position": "CF",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "hii041",
       "username": "hii041",
-      "position": "CB",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "達也",
       "username": "tatsuya.06.0411",
-      "position": "SB",
+      "position": "RMF",
       "role": ""
     },
     {
@@ -6743,7 +6779,7 @@
     {
       "name": "Miyaso.1005",
       "username": "miyaso.1005",
-      "position": "GK",
+      "position": "LMF",
       "role": ""
     },
     {
@@ -6767,37 +6803,37 @@
     {
       "name": "Mikiho-1724",
       "username": "mikiho1724",
-      "position": "RMF",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "eviandayo032",
       "username": "eviandayo032",
-      "position": "CMF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "yk92638",
       "username": "yk92638",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "村上",
       "username": "tom.aaaaaaaaaa",
-      "position": "CF",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "g八儿丰",
       "username": "haruki.matsuo60",
-      "position": "CB",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "卜三一鉄道大好",
       "username": "tomitomi71000",
-      "position": "SB",
+      "position": "RMF",
       "role": ""
     },
     {
@@ -6809,7 +6845,7 @@
     {
       "name": "百豊",
       "username": "momotyarou1225",
-      "position": "GK",
+      "position": "LMF",
       "role": ""
     },
     {
@@ -6833,37 +6869,37 @@
     {
       "name": "1_.kei_",
       "username": "1_.kei_",
-      "position": "RMF",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "kanata",
       "username": "kanata_353",
-      "position": "CMF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "tvadiju44",
       "username": "tvadiju44",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "鳥太郎",
       "username": "toritaro3676",
-      "position": "CF",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "masato.a",
       "username": "masa0220.to",
-      "position": "CB",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "kousei_02",
       "username": "kousei0_2",
-      "position": "SB",
+      "position": "RMF",
       "role": ""
     },
     {
@@ -6875,7 +6911,7 @@
     {
       "name": "itsukiccyan",
       "username": "itsukiccyan",
-      "position": "GK",
+      "position": "LMF",
       "role": ""
     },
     {
@@ -6887,31 +6923,31 @@
     {
       "name": "ajtp4463",
       "username": "ajtp4463",
-      "position": "CB",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "ngo60880",
       "username": "ngo60880",
-      "position": "SB",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "_7grzm",
       "username": "_7grzm",
-      "position": "RMF",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "SC",
       "username": "r9",
-      "position": "CMF",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "kaito",
       "username": "ka.ito7746",
-      "position": "LMF",
+      "position": "CMF",
       "role": ""
     },
     {
@@ -6923,55 +6959,55 @@
     {
       "name": "Renya",
       "username": "g_renya67",
-      "position": "GK",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "（剥離骨折二）",
       "username": "da_ichi0717",
-      "position": "CF",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "kosuke0710_r93",
       "username": "kosuke0710_r93",
-      "position": "CB",
+      "position": "RMF",
       "role": ""
     },
     {
       "name": "taikin1313",
       "username": "taikin1313",
-      "position": "SB",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "imnishinowhoareyou",
       "username": "imnishinowhoareyou",
-      "position": "CMF",
+      "position": "LMF",
       "role": ""
     },
     {
       "name": "yuuta_575219",
       "username": "yuuta_575219",
-      "position": "CF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "shimichiha",
       "username": "simiciha",
-      "position": "CB",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "otodayo_1108_baymax",
       "username": "otodayo_1108_baymax",
-      "position": "SB",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "ao",
       "username": "ao",
-      "position": "RMF",
+      "position": "SB",
       "role": ""
     },
     {
@@ -6983,61 +7019,61 @@
     {
       "name": "青夏",
       "username": "hawaii_like.sena",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "Dt",
       "username": "oryo1322",
-      "position": "GK",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "Ban",
       "username": "banpan_0421",
-      "position": "CF",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "優大",
       "username": "yuud_22",
-      "position": "CB",
+      "position": "RMF",
       "role": ""
     },
     {
       "name": "takuto",
       "username": "takunico.t",
-      "position": "SB",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "haaaalu0509",
       "username": "haaaalu0509",
-      "position": "CMF",
+      "position": "LMF",
       "role": ""
     },
     {
       "name": "ke_go0717",
       "username": "ke_go0717",
-      "position": "CF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "晴一朗",
       "username": "sei23.19",
-      "position": "CB",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "hayato.01.ssc",
       "username": "hayato.01.ssc",
-      "position": "SB",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "yuki37043",
       "username": "yuki37043",
-      "position": "RMF",
+      "position": "SB",
       "role": ""
     },
     {
@@ -7049,61 +7085,61 @@
     {
       "name": "Kousei",
       "username": "kousei0280",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "奏和",
       "username": "hotokesama777",
-      "position": "GK",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "egu1_0",
       "username": "egu1_0",
-      "position": "CF",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "yu-ta",
       "username": "youtq_",
-      "position": "CB",
+      "position": "RMF",
       "role": ""
     },
     {
       "name": "長島泰一志",
       "username": "taishi303363",
-      "position": "SB",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "yayyay",
       "username": "pkjmjtt1128",
-      "position": "CMF",
+      "position": "LMF",
       "role": ""
     },
     {
       "name": "yu66184",
       "username": "yu66184",
-      "position": "CF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "_2huy18",
       "username": "_2huy18",
-      "position": "CB",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "sakuto12127",
       "username": "sakuto12127",
-      "position": "SB",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "kakeru2471",
       "username": "kakeru2471",
-      "position": "RMF",
+      "position": "SB",
       "role": ""
     },
     {
@@ -7115,7 +7151,7 @@
     {
       "name": "_tomatotea",
       "username": "_tomatotea",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
@@ -7127,13 +7163,13 @@
     {
       "name": "ryonosukea10",
       "username": "ryonosukea10",
-      "position": "CF",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "Hiroto_24",
       "username": "t_hiroto1218",
-      "position": "CB",
+      "position": "CF",
       "role": ""
     },
     {
@@ -7145,31 +7181,31 @@
     {
       "name": "yuta0605.25.sub",
       "username": "yuta0605.25.sub",
-      "position": "CMF",
+      "position": "RMF",
       "role": ""
     },
     {
       "name": "douniu662",
       "username": "douniu662",
-      "position": "CF",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "馬龍優辅",
       "username": "magome_0828",
-      "position": "GK",
+      "position": "LMF",
       "role": ""
     },
     {
       "name": "sy9",
       "username": "sy.04109",
-      "position": "CB",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "shouki011",
       "username": "shouki011",
-      "position": "CF",
+      "position": "CB",
       "role": ""
     },
     {
@@ -7181,37 +7217,37 @@
     {
       "name": "tomoru",
       "username": "tomoru17",
-      "position": "RMF",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "三森祥生",
       "username": "yoshiki",
-      "position": "CMF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "mis0.14.7.20",
       "username": "mis0.14.7.20",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "办i44444444",
       "username": "supene888",
-      "position": "CF",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "三十卜",
       "username": "oa_si_0000",
-      "position": "CB",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "s14ab09udayo",
       "username": "s14ab09udayo",
-      "position": "SB",
+      "position": "RMF",
       "role": ""
     },
     {
@@ -7223,7 +7259,7 @@
     {
       "name": "keisuke",
       "username": "keisuke",
-      "position": "GK",
+      "position": "LMF",
       "role": ""
     },
     {
@@ -7247,37 +7283,37 @@
     {
       "name": "yuuuu_ma27",
       "username": "yuuuu_ma27",
-      "position": "RMF",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "masa.4.27",
       "username": "masa.4.27",
-      "position": "CMF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "keigo.16677",
       "username": "keigo.16677",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "の123",
       "username": "123.nagano",
-      "position": "CF",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "fht",
       "username": "gent0121",
-      "position": "CB",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "米山雄琥",
       "username": "yug_o0911",
-      "position": "SB",
+      "position": "RMF",
       "role": ""
     },
     {
@@ -7289,7 +7325,7 @@
     {
       "name": "s.magio4519",
       "username": "s.magio4519",
-      "position": "GK",
+      "position": "LMF",
       "role": ""
     },
     {
@@ -7313,37 +7349,37 @@
     {
       "name": "akatsuki98312",
       "username": "akatsuki98312",
-      "position": "RMF",
+      "position": "CMF",
       "role": ""
     },
     {
       "name": "asahi",
       "username": "asahi230801",
-      "position": "CMF",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "長田龍真",
       "username": "hamasamasamsa",
-      "position": "LMF",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "Pachi_1019",
       "username": "pachi92363",
-      "position": "CF",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "kuuuto1005",
       "username": "kuuuto1005",
-      "position": "CB",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "aki",
       "username": "aki.ogk",
-      "position": "SB",
+      "position": "RMF",
       "role": ""
     },
     {
@@ -7355,7 +7391,7 @@
     {
       "name": "力一八力",
       "username": "haruki19017",
-      "position": "GK",
+      "position": "LMF",
       "role": ""
     },
     {
@@ -7367,31 +7403,31 @@
     {
       "name": "tsubotsubo3150",
       "username": "tsubotsubo3150",
-      "position": "CB",
+      "position": "GK",
       "role": ""
     },
     {
       "name": "Rito mga",
       "username": "rito0826",
-      "position": "SB",
+      "position": "CF",
       "role": ""
     },
     {
       "name": "i_keishin14",
       "username": "i_keishin14",
-      "position": "RMF",
+      "position": "CB",
       "role": ""
     },
     {
       "name": "SEN",
       "username": "sen0828",
-      "position": "CMF",
+      "position": "SB",
       "role": ""
     },
     {
       "name": "arata",
       "username": "ara6ta_",
-      "position": "LMF",
+      "position": "CMF",
       "role": ""
     },
     {
