@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1265,
-  "supportPoints": 2043000000,
+  "members": 1270,
+  "supportPoints": 2052000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7770,6 +7770,30 @@
       "name": "柳川純佑",
       "username": "junsuke8710",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "うこです",
+      "username": "kou10008",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "roi19002",
+      "username": "roi19002",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "🥚よーしーき🥚",
+      "username": "yossii1224_ronaldo_fan",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "たける",
+      "username": "naka_ta83",
+      "position": "CMF",
       "role": ""
     }
   ]
