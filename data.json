@@ -1,7 +1,7 @@
 {
   "day": 9,
   "members": 1252,
-  "supportPoints": 1995000000,
+  "supportPoints": 1996000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7716,6 +7716,12 @@
       "name": "あつ",
       "username": "atsu65332",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "鹿野慎悟",
+      "username": "shikanoshingo1218",
+      "position": "SB",
       "role": ""
     }
   ]
