@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1240,
-  "supportPoints": 1920000000,
+  "members": 1241,
+  "supportPoints": 1937000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7680,6 +7680,12 @@
       "name": "かんた",
       "username": "kaaaaaaant3",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "m.yuito_p",
+      "username": "m.yuito_p",
+      "position": "CB",
       "role": ""
     }
   ]
