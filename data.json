@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1179,
-  "supportPoints": 1595000000,
+  "members": 1181,
+  "supportPoints": 1618000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7440,6 +7440,18 @@
       "name": "NAGITO",
       "username": "ngito0729",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "志郎",
+      "username": "super46_bigman",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "こうな",
+      "username": "ajpm1031",
+      "position": "CMF",
       "role": ""
     }
   ]
