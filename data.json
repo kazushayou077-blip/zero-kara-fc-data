@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1262,
-  "supportPoints": 2026000000,
+  "members": 1265,
+  "supportPoints": 2043000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7764,6 +7764,12 @@
       "name": "銀時",
       "username": "xicunhongzi39",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "柳川純佑",
+      "username": "junsuke8710",
+      "position": "CF",
       "role": ""
     }
   ]
