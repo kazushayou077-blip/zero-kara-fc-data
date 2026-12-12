@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1344,
-  "supportPoints": 926000000,
+  "members": 1346,
+  "supportPoints": 931000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8028,6 +8028,12 @@
       "name": "hinato",
       "username": "hina_ru_2820",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "nairu5107",
+      "username": "nairu5107",
+      "position": "SB",
       "role": ""
     }
   ]
