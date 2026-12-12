@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1310,
-  "supportPoints": 2140000000,
+  "members": 1314,
+  "supportPoints": 2147000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7932,6 +7932,24 @@
       "name": "Ryoya.T",
       "username": "huratiki132",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "haruto0314_10",
+      "username": "haruto0314_10",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "MoToooooooooo",
+      "username": "isoiso19o",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "syu1017komi",
+      "username": "syu1017komi",
+      "position": "CF",
       "role": ""
     }
   ]
