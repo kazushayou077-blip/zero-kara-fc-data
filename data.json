@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1431,
-  "supportPoints": 1416000000,
+  "members": 1433,
+  "supportPoints": 1422000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8412,6 +8412,12 @@
       "name": "pabo3742",
       "username": "pabo3742",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "井上快斗",
+      "username": "lassic3kaito",
+      "position": "RMF",
       "role": ""
     }
   ]
