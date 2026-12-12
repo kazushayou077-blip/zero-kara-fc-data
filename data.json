@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1346,
-  "supportPoints": 931000000,
+  "members": 1349,
+  "supportPoints": 943000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8034,6 +8034,18 @@
       "name": "nairu5107",
       "username": "nairu5107",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "れい^^",
+      "username": "rei09.10",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "たいよう",
+      "username": "taiyo8.17",
+      "position": "CF",
       "role": ""
     }
   ]
