@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1369,
-  "supportPoints": 1005000000,
+  "members": 1373,
+  "supportPoints": 1012000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8142,6 +8142,30 @@
       "name": "Y.Aoi",
       "username": "y.ao601",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "ハルリック件ピーナッツ",
+      "username": "haruritsuku",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "Gin",
+      "username": "ginnnnnnnn6691",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "りゅうりゅう1",
+      "username": "ryuuryuu13",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "kurosyuu40",
+      "username": "kurosyuu40",
+      "position": "CB",
       "role": ""
     }
   ]
