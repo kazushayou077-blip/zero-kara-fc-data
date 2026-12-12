@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1307,
-  "supportPoints": 2137000000,
+  "members": 1310,
+  "supportPoints": 2140000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7926,6 +7926,12 @@
       "name": "さとし",
       "username": "tos9969",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Ryoya.T",
+      "username": "huratiki132",
+      "position": "CMF",
       "role": ""
     }
   ]
