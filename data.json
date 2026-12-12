@@ -1,7 +1,7 @@
 {
   "day": 9,
   "members": 1357,
-  "supportPoints": 968000000,
+  "supportPoints": 971000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8076,6 +8076,12 @@
       "name": "けんしん",
       "username": "kenshin_kenshinken",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "kingudamu96",
+      "username": "kingudamu96",
+      "position": "RMF",
       "role": ""
     }
   ]
