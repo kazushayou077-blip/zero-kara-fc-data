@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1349,
-  "supportPoints": 943000000,
+  "members": 1353,
+  "supportPoints": 952000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8046,6 +8046,18 @@
       "name": "たいよう",
       "username": "taiyo8.17",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "しゅんすけ",
+      "username": "shunsuke.038",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "脩斗",
+      "username": "syuto2331",
+      "position": "SB",
       "role": ""
     }
   ]
