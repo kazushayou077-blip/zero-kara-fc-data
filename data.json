@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1315,
-  "supportPoints": 2160000000,
+  "members": 1316,
+  "supportPoints": 2164000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7950,6 +7950,12 @@
       "name": "syu1017komi",
       "username": "syu1017komi",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "楓舞",
+      "username": "fum_a1119",
+      "position": "CB",
       "role": ""
     }
   ]
