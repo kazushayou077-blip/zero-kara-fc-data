@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1412,
-  "supportPoints": 1322000000,
+  "members": 1415,
+  "supportPoints": 1327000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8334,6 +8334,24 @@
       "name": "2kgのゆーか(青春マスク😷)",
       "username": "yuka908828",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "SOLA.F",
+      "username": "sola.f.2012",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "gura",
+      "username": "yamagura12",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "SHiiNa13",
+      "username": "13shiina",
+      "position": "LMF",
       "role": ""
     }
   ]
