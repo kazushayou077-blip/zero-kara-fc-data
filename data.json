@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1415,
-  "supportPoints": 1327000000,
+  "members": 1416,
+  "supportPoints": 1334000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8352,6 +8352,18 @@
       "name": "SHiiNa13",
       "username": "13shiina",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "hh1129.12",
+      "username": "hh1129.12",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "yam.ato7202r",
+      "username": "yam.ato7202r",
+      "position": "CF",
       "role": ""
     }
   ]
