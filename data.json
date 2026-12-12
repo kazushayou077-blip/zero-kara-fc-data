@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1357,
-  "supportPoints": 971000000,
+  "members": 1359,
+  "supportPoints": 973000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8082,6 +8082,12 @@
       "name": "kingudamu96",
       "username": "kingudamu96",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "Hyuma10",
+      "username": "hymxx29",
+      "position": "GK",
       "role": ""
     }
   ]
