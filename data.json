@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1416,
-  "supportPoints": 1334000000,
+  "members": 1419,
+  "supportPoints": 1341000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8364,6 +8364,12 @@
       "name": "yam.ato7202r",
       "username": "yam.ato7202r",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "かんたろう",
+      "username": "kantarou106",
+      "position": "GK",
       "role": ""
     }
   ]
