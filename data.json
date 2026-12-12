@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1433,
-  "supportPoints": 1422000000,
+  "members": 1434,
+  "supportPoints": 1427000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8418,6 +8418,18 @@
       "name": "井上快斗",
       "username": "lassic3kaito",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "Yosei",
+      "username": "_lv0s3y_",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "凉空",
+      "username": "unlpeacelove",
+      "position": "CF",
       "role": ""
     }
   ]
