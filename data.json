@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1289,
-  "supportPoints": 2104000000,
+  "members": 1293,
+  "supportPoints": 2109000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7872,6 +7872,18 @@
       "name": "eit_211",
       "username": "_e21tn",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "ko_ken1016",
+      "username": "ko_ken1016",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "よしと",
+      "username": "yoshito1072",
+      "position": "CF",
       "role": ""
     }
   ]
