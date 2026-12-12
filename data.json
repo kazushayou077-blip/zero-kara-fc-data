@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1296,
-  "supportPoints": 2112000000,
+  "members": 1298,
+  "supportPoints": 2116000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7896,6 +7896,12 @@
       "name": "AKITO fifa",
       "username": "akitofifa",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "kazu.ma332117",
+      "username": "kazu.ma332117",
+      "position": "CMF",
       "role": ""
     }
   ]
