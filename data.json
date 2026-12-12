@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1397,
-  "supportPoints": 1222000000,
+  "members": 1401,
+  "supportPoints": 1235000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8262,6 +8262,30 @@
       "name": "こうすけ",
       "username": "ko037sa",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "w.riku.114",
+      "username": "w.riku.114",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Hiro",
+      "username": "hiro_n36",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "yuuma.m0503",
+      "username": "yuuma.m0503",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "shosab100",
+      "username": "shosab100",
+      "position": "RMF",
       "role": ""
     }
   ]
