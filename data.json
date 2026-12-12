@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1361,
-  "supportPoints": 982000000,
+  "members": 1363,
+  "supportPoints": 987000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8094,6 +8094,12 @@
       "name": "soma",
       "username": "soma2164434",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "大眞",
+      "username": "haru157022",
+      "position": "SB",
       "role": ""
     }
   ]
