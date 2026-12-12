@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1342,
-  "supportPoints": 924000000,
+  "members": 1344,
+  "supportPoints": 926000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8022,6 +8022,12 @@
       "name": "reimasuda119",
       "username": "reimasuda119",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "hinato",
+      "username": "hina_ru_2820",
+      "position": "CB",
       "role": ""
     }
   ]
