@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1317,
-  "supportPoints": 2166000000,
+  "members": 1327,
+  "supportPoints": 2174000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7962,6 +7962,42 @@
       "name": "sekicien.official",
       "username": "sekicien.official",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "せんり",
+      "username": "senri07181117",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "souma19",
+      "username": "souma10919",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "Rio",
+      "username": "rioriorioendo",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "Ryusuke",
+      "username": "08ryusuke23",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "なる",
+      "username": "na_ru.0813",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Non. Hara1219",
+      "username": "nonhara1219",
+      "position": "CMF",
       "role": ""
     }
   ]
