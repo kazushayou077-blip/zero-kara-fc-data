@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1316,
-  "supportPoints": 2164000000,
+  "members": 1317,
+  "supportPoints": 2166000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7956,6 +7956,12 @@
       "name": "楓舞",
       "username": "fum_a1119",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "sekicien.official",
+      "username": "sekicien.official",
+      "position": "SB",
       "role": ""
     }
   ]
