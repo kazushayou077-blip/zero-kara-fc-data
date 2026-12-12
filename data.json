@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1401,
-  "supportPoints": 1235000000,
+  "members": 1402,
+  "supportPoints": 1258000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8286,6 +8286,18 @@
       "name": "shosab100",
       "username": "shosab100",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "nori0525🎐🐈‍⬛",
+      "username": "aa_nori.0525",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "中村凌久",
+      "username": "zhongcunriku74",
+      "position": "CB",
       "role": ""
     }
   ]
