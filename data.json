@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1364,
-  "supportPoints": 996000000,
+  "members": 1366,
+  "supportPoints": 999000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8106,6 +8106,24 @@
       "name": "ナッシー",
       "username": "kimura.kojiro",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "りょうが",
+      "username": "0713ryoga",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "kou",
+      "username": "kousei302600",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "なり",
+      "username": "ys.kn28",
+      "position": "CB",
       "role": ""
     }
   ]
