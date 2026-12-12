@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1392,
-  "supportPoints": 1195000000,
+  "members": 1395,
+  "supportPoints": 1206000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8238,6 +8238,18 @@
       "name": "castella.",
       "username": "castella.the_store",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "謙斗",
+      "username": "ken_to_0309",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ruiten24",
+      "username": "ruiten24",
+      "position": "CF",
       "role": ""
     }
   ]
