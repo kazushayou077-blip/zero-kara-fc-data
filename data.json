@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1404,
-  "supportPoints": 1274000000,
+  "members": 1406,
+  "supportPoints": 1281000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8304,6 +8304,18 @@
       "name": "桔平",
       "username": "kippei_t24",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "けんてぃ",
+      "username": "kenty1020.22",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "海煌",
+      "username": "gk.kaira",
+      "position": "CF",
       "role": ""
     }
   ]
