@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1385,
-  "supportPoints": 1131000000,
+  "members": 1387,
+  "supportPoints": 1159000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8208,6 +8208,18 @@
       "name": "3号",
       "username": "do_ruiko_3",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "hyu.uma",
+      "username": "hyu.uma",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "あつと🍳",
+      "username": "babiba251",
+      "position": "CF",
       "role": ""
     }
   ]
