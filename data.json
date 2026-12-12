@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1300,
-  "supportPoints": 2126000000,
+  "members": 1303,
+  "supportPoints": 2132000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7914,6 +7914,12 @@
       "name": "えいき",
       "username": "eiki.0404k",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "Haru",
+      "username": "haruma_desu",
+      "position": "CB",
       "role": ""
     }
   ]
