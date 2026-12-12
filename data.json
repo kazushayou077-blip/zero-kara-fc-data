@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1377,
-  "supportPoints": 1025000000,
+  "members": 1381,
+  "supportPoints": 1058000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8178,6 +8178,18 @@
       "name": "福田結人",
       "username": "fukuyui99",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "kangaroo.1118983",
+      "username": "kangaroo.1118983",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "好きなことして生きていきたい",
+      "username": "bat.724142",
+      "position": "CB",
       "role": ""
     }
   ]
