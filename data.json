@@ -1,7 +1,7 @@
 {
   "day": 9,
   "members": 1384,
-  "supportPoints": 1070000000,
+  "supportPoints": 1108000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8190,6 +8190,18 @@
       "name": "好きなことして生きていきたい",
       "username": "bat.724142",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "syuma",
+      "username": "t.syuuma.2.11",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "悠樹サブ",
+      "username": "shira367700",
+      "position": "CMF",
       "role": ""
     }
   ]
