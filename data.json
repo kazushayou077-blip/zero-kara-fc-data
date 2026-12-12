@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1406,
-  "supportPoints": 1281000000,
+  "members": 1411,
+  "supportPoints": 1298000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8316,6 +8316,24 @@
       "name": "海煌",
       "username": "gk.kaira",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "鈴木 祥平",
+      "username": "i.am.shoppei.0105",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "凛太朗",
+      "username": "rintro111",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "2kgのゆーか(青春マスク😷)",
+      "username": "yuka908828",
+      "position": "SB",
       "role": ""
     }
   ]
