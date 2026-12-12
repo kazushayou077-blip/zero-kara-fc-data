@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1384,
-  "supportPoints": 1108000000,
+  "members": 1385,
+  "supportPoints": 1131000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8202,6 +8202,12 @@
       "name": "悠樹サブ",
       "username": "shira367700",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "3号",
+      "username": "do_ruiko_3",
+      "position": "GK",
       "role": ""
     }
   ]
