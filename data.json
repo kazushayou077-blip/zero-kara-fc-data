@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1436,
-  "supportPoints": 1441000000,
+  "members": 1439,
+  "supportPoints": 1448000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8430,6 +8430,24 @@
       "name": "凉空",
       "username": "unlpeacelove",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "しも",
+      "username": "shimo.sushitabetai",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "浦川真士",
+      "username": "u.mnt726",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "kai679618",
+      "username": "kai679618",
+      "position": "CMF",
       "role": ""
     }
   ]
