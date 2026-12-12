@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1353,
-  "supportPoints": 952000000,
+  "members": 1355,
+  "supportPoints": 961000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8058,6 +8058,12 @@
       "name": "脩斗",
       "username": "syuto2331",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "yu-sei",
+      "username": "yu_sei921",
+      "position": "CMF",
       "role": ""
     }
   ]
