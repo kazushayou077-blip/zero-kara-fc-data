@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1430,
-  "supportPoints": 1412000000,
+  "members": 1431,
+  "supportPoints": 1416000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8406,6 +8406,12 @@
       "name": "塩村颯太",
       "username": "so.uta0314",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "pabo3742",
+      "username": "pabo3742",
+      "position": "CMF",
       "role": ""
     }
   ]
