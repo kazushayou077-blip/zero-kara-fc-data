@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1373,
-  "supportPoints": 1012000000,
+  "members": 1377,
+  "supportPoints": 1025000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8166,6 +8166,18 @@
       "name": "kurosyuu40",
       "username": "kurosyuu40",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "カイト",
+      "username": "kaito92594",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "福田結人",
+      "username": "fukuyui99",
+      "position": "CMF",
       "role": ""
     }
   ]
