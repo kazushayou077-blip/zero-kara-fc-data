@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1424,
-  "supportPoints": 1378000000,
+  "members": 1427,
+  "supportPoints": 1382000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8388,6 +8388,12 @@
       "name": "The new life",
       "username": "silverback0119",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "らいき",
+      "username": "raiki07245",
+      "position": "CF",
       "role": ""
     }
   ]
