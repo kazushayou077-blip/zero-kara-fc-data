@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1366,
-  "supportPoints": 999000000,
+  "members": 1369,
+  "supportPoints": 1005000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8124,6 +8124,24 @@
       "name": "なり",
       "username": "ys.kn28",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "こうた",
+      "username": "kotax0823",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "TKG",
+      "username": "tkg8358",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "Y.Aoi",
+      "username": "y.ao601",
+      "position": "GK",
       "role": ""
     }
   ]
