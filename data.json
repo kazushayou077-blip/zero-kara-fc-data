@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1298,
-  "supportPoints": 2116000000,
+  "members": 1300,
+  "supportPoints": 2126000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -7902,6 +7902,18 @@
       "name": "kazu.ma332117",
       "username": "kazu.ma332117",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "keiko",
+      "username": "kei56sana",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "えいき",
+      "username": "eiki.0404k",
+      "position": "CF",
       "role": ""
     }
   ]
