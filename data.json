@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1338,
-  "supportPoints": 921000000,
+  "members": 1340,
+  "supportPoints": 923000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8010,6 +8010,12 @@
       "name": "akito",
       "username": "yamakawa.akito",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ころん",
+      "username": "straw_berry20160604",
+      "position": "LMF",
       "role": ""
     }
   ]
