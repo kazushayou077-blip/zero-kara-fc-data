@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1563,
-  "supportPoints": 2059000000,
+  "members": 1561,
+  "supportPoints": 2062000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9066,6 +9066,18 @@
       "name": "kaito_udon",
       "username": "kaito_udon",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "西山",
+      "username": "_38yh_21",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "Kashimura_1823",
+      "username": "kahimurahana92",
+      "position": "CF",
       "role": ""
     }
   ]
