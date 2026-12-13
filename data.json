@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1475,
-  "supportPoints": 1573000000,
+  "members": 1477,
+  "supportPoints": 1580000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8676,6 +8676,30 @@
       "name": "ブルーム",
       "username": "nyihe2200",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Aran",
+      "username": "ar.an6550",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "そーた",
+      "username": "a2ai__xx",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "kair_ia1982.0617",
+      "username": "kair_ia1982.0617",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "wk2_k",
+      "username": "wk2_k",
+      "position": "CF",
       "role": ""
     }
   ]
