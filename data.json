@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1564,
-  "supportPoints": 2097000000,
+  "members": 1567,
+  "supportPoints": 2103000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9114,6 +9114,12 @@
       "name": "秀雅",
       "username": "syuga122144",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "ㇼｮゥ",
+      "username": "ryo.1210513",
+      "position": "CF",
       "role": ""
     }
   ]
