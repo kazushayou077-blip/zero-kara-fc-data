@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1531,
-  "supportPoints": 1883000000,
+  "members": 1535,
+  "supportPoints": 1923000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8898,6 +8898,12 @@
       "name": "kazu08172026",
       "username": "kazu08172026",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "zuo24734",
+      "username": "zuo24734",
+      "position": "RMF",
       "role": ""
     }
   ]
