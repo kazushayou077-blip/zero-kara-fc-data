@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1479,
-  "supportPoints": 1589000000,
+  "members": 1482,
+  "supportPoints": 1592000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8730,6 +8730,12 @@
       "name": "ちの",
       "username": "taka.130312",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ゆーた",
+      "username": "quail.67800807",
+      "position": "GK",
       "role": ""
     }
   ]
