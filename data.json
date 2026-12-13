@@ -1,7 +1,7 @@
 {
   "day": 9,
   "members": 1467,
-  "supportPoints": 1552000000,
+  "supportPoints": 1559000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8628,6 +8628,12 @@
       "name": "keigo_8131",
       "username": "keigo_8131",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "Ray,m",
+      "username": "ray_m_36",
+      "position": "RMF",
       "role": ""
     }
   ]
