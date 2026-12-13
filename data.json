@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1470,
-  "supportPoints": 1565000000,
+  "members": 1473,
+  "supportPoints": 1569000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8646,6 +8646,24 @@
       "name": "たけと",
       "username": "taketo.k0802",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "aotakuni",
+      "username": "aotakuni",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ひでとも",
+      "username": "hide_208",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "GEN",
+      "username": "gen98ers",
+      "position": "CF",
       "role": ""
     }
   ]
