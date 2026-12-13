@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1443,
-  "supportPoints": 1463000000,
+  "members": 1447,
+  "supportPoints": 1470000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8460,6 +8460,12 @@
       "name": "__2elk",
       "username": "__2elk",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "kyosuke_okamoto",
+      "username": "kyo_02210221",
+      "position": "CB",
       "role": ""
     }
   ]
