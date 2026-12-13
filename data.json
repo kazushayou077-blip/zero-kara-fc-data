@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1535,
-  "supportPoints": 1923000000,
+  "members": 1540,
+  "supportPoints": 1936000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8904,6 +8904,36 @@
       "name": "zuo24734",
       "username": "zuo24734",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "念安",
+      "username": "anti.akaki",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ひめれんやで",
+      "username": "quail.14314272",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "りくとんとん",
+      "username": "umibouzu2026",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "大久保 謙",
+      "username": "ke1n.227",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "きったー",
+      "username": "kitta0927",
+      "position": "GK",
       "role": ""
     }
   ]
