@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1573,
-  "supportPoints": 2127000000,
+  "members": 1574,
+  "supportPoints": 2128000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9186,6 +9186,12 @@
       "name": "ryuhi",
       "username": "k.ryuhi522",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "kota 41",
+      "username": "kota20140305",
+      "position": "CB",
       "role": ""
     }
   ]
