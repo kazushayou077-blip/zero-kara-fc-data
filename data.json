@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1510,
-  "supportPoints": 1792000000,
+  "members": 1520,
+  "supportPoints": 1807000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8844,6 +8844,30 @@
       "name": "琳孔",
       "username": "lrq9x______",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "a.y.u.u.0.3.1.0",
+      "username": "a.y.u.u0.3.1.0",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ＺＥＮ",
+      "username": "zn_524",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "shunyade2026",
+      "username": "shunyade2026",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "riito_36",
+      "username": "riito_36",
+      "position": "CMF",
       "role": ""
     }
   ]
