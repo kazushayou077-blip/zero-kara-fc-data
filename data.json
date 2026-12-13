@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1561,
-  "supportPoints": 2062000000,
+  "members": 1560,
+  "supportPoints": 2064000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9078,6 +9078,12 @@
       "name": "Kashimura_1823",
       "username": "kahimurahana92",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "琥空",
+      "username": "o_lxelx",
+      "position": "CB",
       "role": ""
     }
   ]
