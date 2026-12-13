@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1482,
-  "supportPoints": 1592000000,
+  "members": 1483,
+  "supportPoints": 1600000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8736,6 +8736,12 @@
       "name": "ゆーた",
       "username": "quail.67800807",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "まっちゃ",
+      "username": "maaat0117",
+      "position": "CB",
       "role": ""
     }
   ]
