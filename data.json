@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1550,
-  "supportPoints": 1999000000,
+  "members": 1556,
+  "supportPoints": 2025000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8970,6 +8970,36 @@
       "name": "ゆっきー",
       "username": "yuki._.aa1016",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "ひやけん",
+      "username": "hiyaken2",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "kaitox_x329",
+      "username": "kaitox_x329",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "tsubako!",
+      "username": "tsubako0107",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "田嶋将也",
+      "username": "tajitaji.21",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Ao",
+      "username": "aoao121010",
+      "position": "CMF",
       "role": ""
     }
   ]
