@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1450,
-  "supportPoints": 1485000000,
+  "members": 1452,
+  "supportPoints": 1488000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8478,6 +8478,12 @@
       "name": "たろー",
       "username": "taro03012010",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "楓太",
+      "username": "j2_bt.j",
+      "position": "CF",
       "role": ""
     }
   ]
