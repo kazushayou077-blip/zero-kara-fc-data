@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1561,
-  "supportPoints": 2075000000,
+  "members": 1562,
+  "supportPoints": 2087000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9096,6 +9096,24 @@
       "name": "yusei.wave",
       "username": "yusei.wave",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "yukisb1230",
+      "username": "yukisb1230",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "Soichi",
+      "username": "114514yarimas",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "秀雅",
+      "username": "syuga122144",
+      "position": "RMF",
       "role": ""
     }
   ]
