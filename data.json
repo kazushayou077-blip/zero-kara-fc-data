@@ -1,7 +1,7 @@
 {
   "day": 9,
   "members": 1477,
-  "supportPoints": 1580000000,
+  "supportPoints": 1584000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8700,6 +8700,18 @@
       "name": "wk2_k",
       "username": "wk2_k",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "さねゆき",
+      "username": "saneyuki0106",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "き𝙨𝙖𝙠𝙞",
+      "username": "lx1sqlxj",
+      "position": "CB",
       "role": ""
     }
   ]
