@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1499,
-  "supportPoints": 1703000000,
+  "members": 1502,
+  "supportPoints": 1728000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8778,6 +8778,12 @@
       "name": "とーかい",
       "username": "nakaeee1220",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "yuki.k",
+      "username": "yuki.k414",
+      "position": "SB",
       "role": ""
     }
   ]
