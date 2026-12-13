@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1569,
-  "supportPoints": 2110000000,
+  "members": 1570,
+  "supportPoints": 2112000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9162,6 +9162,12 @@
       "name": "leon_sing_00",
       "username": "leon_sing_00",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "𝓜♡",
+      "username": "krsmk86",
+      "position": "CMF",
       "role": ""
     }
   ]
