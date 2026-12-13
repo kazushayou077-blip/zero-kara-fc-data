@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1508,
-  "supportPoints": 1765000000,
+  "members": 1510,
+  "supportPoints": 1792000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8826,6 +8826,24 @@
       "name": "おうすけ",
       "username": "o_osuke9",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "hacchi_0704_18",
+      "username": "hacchi_0704_18",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "Souta",
+      "username": "souta.no14",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "琳孔",
+      "username": "lrq9x______",
+      "position": "RMF",
       "role": ""
     }
   ]
