@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1441,
-  "supportPoints": 1455000000,
+  "members": 1443,
+  "supportPoints": 1463000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8454,6 +8454,12 @@
       "name": "よね",
       "username": "yo0z_27ne",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "__2elk",
+      "username": "__2elk",
+      "position": "CF",
       "role": ""
     }
   ]
