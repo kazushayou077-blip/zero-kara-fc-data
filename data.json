@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1494,
-  "supportPoints": 1675000000,
+  "members": 1499,
+  "supportPoints": 1703000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8754,6 +8754,30 @@
       "name": "チョキ✌️",
       "username": "yo.shiko9049",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "ヒロト",
+      "username": "hi.roto773",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "tohag_29",
+      "username": "tohag_29",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "Ryo⚽️",
+      "username": "cheetah.9063752",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "とーかい",
+      "username": "nakaeee1220",
+      "position": "CB",
       "role": ""
     }
   ]
