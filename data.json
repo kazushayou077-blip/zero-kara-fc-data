@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1456,
-  "supportPoints": 1506000000,
+  "members": 1457,
+  "supportPoints": 1513000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8507,6 +8507,72 @@
     {
       "name": "wgk_.75",
       "username": "wgk_.75",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "隼86",
+      "username": "shun.101386",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ayu_uuu_29",
+      "username": "ayu_uuu_29",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "ngm_304s",
+      "username": "ngm_304s",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "y_hiro.0923",
+      "username": "y_hiro.0923",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "shochann3131",
+      "username": "shochann3131",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "sho_ta.112293",
+      "username": "sho_ta.112293",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "qc0xv_c8",
+      "username": "qc0xv_c8",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "syuuji6301",
+      "username": "syuuji6301",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "tsubasa.11.15",
+      "username": "tsubasa.11.15",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "sho0531.sugi",
+      "username": "sho0531.sugi",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "u._.rumi92",
+      "username": "u._.rumi92",
       "position": "CB",
       "role": ""
     }
