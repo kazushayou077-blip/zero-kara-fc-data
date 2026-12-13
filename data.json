@@ -1,7 +1,7 @@
 {
   "day": 9,
   "members": 1447,
-  "supportPoints": 1470000000,
+  "supportPoints": 1475000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8466,6 +8466,12 @@
       "name": "kyosuke_okamoto",
       "username": "kyo_02210221",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "chikin/stiiku.tetuo",
+      "username": "chikinstiiku.tetuo",
+      "position": "SB",
       "role": ""
     }
   ]
