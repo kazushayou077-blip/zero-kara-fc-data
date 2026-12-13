@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1460,
-  "supportPoints": 1515000000,
+  "members": 1461,
+  "supportPoints": 1518000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8580,6 +8580,12 @@
       "name": "アオ",
       "username": "aosinjfb",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "市瀬だいき",
+      "username": "daiki42064",
+      "position": "CMF",
       "role": ""
     }
   ]
