@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1462,
-  "supportPoints": 1539000000,
+  "members": 1466,
+  "supportPoints": 1545000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8610,6 +8610,18 @@
       "name": "yuuu45_x",
       "username": "yuuu45_x",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "toharu.1024",
+      "username": "toharu.1024",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "みつ",
+      "username": "mitsu2333",
+      "position": "CMF",
       "role": ""
     }
   ]
