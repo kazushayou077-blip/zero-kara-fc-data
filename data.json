@@ -1,7 +1,7 @@
 {
   "day": 9,
   "members": 1574,
-  "supportPoints": 2128000000,
+  "supportPoints": 2132000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9192,6 +9192,12 @@
       "name": "kota 41",
       "username": "kota20140305",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "𝔑𝔄ℜ𝔘𝔎ℑ.5.7.14",
+      "username": "narukiiiiii114",
+      "position": "SB",
       "role": ""
     }
   ]
