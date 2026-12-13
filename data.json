@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1452,
-  "supportPoints": 1488000000,
+  "members": 1454,
+  "supportPoints": 1489000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8490,6 +8490,12 @@
       "name": "柏﨑 Konosuke",
       "username": "konosuke.k_jp",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "村田昇太",
+      "username": "shota_865",
+      "position": "RMF",
       "role": ""
     }
   ]
