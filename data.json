@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1559,
-  "supportPoints": 2035000000,
+  "members": 1564,
+  "supportPoints": 2050000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9018,6 +9018,54 @@
       "name": "harutoooooo877",
       "username": "harutoooooo877",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ゆうさく",
+      "username": "yuyusasakuku2023",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "HIROMU166",
+      "username": "hiromu110920",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "yu/ma4.26",
+      "username": "yuma_gyoza26",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "1u7q.____",
+      "username": "1u7q.____",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "y__shi2.3",
+      "username": "y__shi2.3",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "ou_ou1121",
+      "username": "ou_ou1121",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "yamayama_japonicus",
+      "username": "yamayama_japonicus",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "kaito_udon",
+      "username": "kaito_udon",
+      "position": "CMF",
       "role": ""
     }
   ]
