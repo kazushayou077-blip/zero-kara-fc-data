@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1457,
-  "supportPoints": 1513000000,
+  "members": 1460,
+  "supportPoints": 1515000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8574,6 +8574,12 @@
       "name": "u._.rumi92",
       "username": "u._.rumi92",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "アオ",
+      "username": "aosinjfb",
+      "position": "SB",
       "role": ""
     }
   ]
