@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1578,
-  "supportPoints": 2147000000,
+  "members": 1582,
+  "supportPoints": 2158000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9216,6 +9216,18 @@
       "name": "sor_a108",
       "username": "sor_a108",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "kazuto_14",
+      "username": "kazuto_141414",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "さら",
+      "username": "sajuyu19",
+      "position": "SB",
       "role": ""
     }
   ]
