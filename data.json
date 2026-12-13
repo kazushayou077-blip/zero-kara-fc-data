@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1582,
-  "supportPoints": 2158000000,
+  "members": 1585,
+  "supportPoints": 2164000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9228,6 +9228,24 @@
       "name": "さら",
       "username": "sajuyu19",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "haru⚽️",
+      "username": "05haru10",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "m.eiki1027",
+      "username": "m.eiki1027",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "aito0_522",
+      "username": "0_502aito",
+      "position": "LMF",
       "role": ""
     }
   ]
