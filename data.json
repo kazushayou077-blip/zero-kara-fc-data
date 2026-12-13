@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1477,
-  "supportPoints": 1584000000,
+  "members": 1479,
+  "supportPoints": 1589000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8712,6 +8712,24 @@
       "name": "き𝙨𝙖𝙠𝙞",
       "username": "lx1sqlxj",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "mi393524",
+      "username": "mi393524",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ryutan110.12",
+      "username": "ryutan110.12",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "ちの",
+      "username": "taka.130312",
+      "position": "CF",
       "role": ""
     }
   ]
