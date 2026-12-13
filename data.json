@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1527,
-  "supportPoints": 1869000000,
+  "members": 1531,
+  "supportPoints": 1883000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8880,6 +8880,24 @@
       "name": "Tessho",
       "username": "y.tessho_86",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "Keijin",
+      "username": "keijin1201",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "むらはる",
+      "username": "muraharu.25",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "kazu08172026",
+      "username": "kazu08172026",
+      "position": "LMF",
       "role": ""
     }
   ]
