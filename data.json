@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1588,
-  "supportPoints": 2179000000,
+  "members": 1589,
+  "supportPoints": 2182000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9258,6 +9258,18 @@
       "name": "ひでと",
       "username": "hidet_o12",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "煌夜",
+      "username": "kouy.a0809",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Shino_99",
+      "username": "shinon0214",
+      "position": "CMF",
       "role": ""
     }
   ]
