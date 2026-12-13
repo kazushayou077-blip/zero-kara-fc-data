@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1520,
-  "supportPoints": 1807000000,
+  "members": 1527,
+  "supportPoints": 1869000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8868,6 +8868,18 @@
       "name": "riito_36",
       "username": "riito_36",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "itsuki",
+      "username": "itsuki83724",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "Tessho",
+      "username": "y.tessho_86",
+      "position": "CB",
       "role": ""
     }
   ]
