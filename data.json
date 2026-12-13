@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1556,
-  "supportPoints": 2028000000,
+  "members": 1559,
+  "supportPoints": 2035000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9000,6 +9000,24 @@
       "name": "Ao",
       "username": "aoao121010",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "吉原",
+      "username": "yosiha12ra04",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ao17410",
+      "username": "ao17410",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "harutoooooo877",
+      "username": "harutoooooo877",
+      "position": "SB",
       "role": ""
     }
   ]
