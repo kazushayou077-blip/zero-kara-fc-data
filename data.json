@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1505,
-  "supportPoints": 1748000000,
+  "members": 1508,
+  "supportPoints": 1765000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8814,6 +8814,18 @@
       "name": "haya193596",
       "username": "haya193596",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "たいたい",
+      "username": "taitai82o",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "おうすけ",
+      "username": "o_osuke9",
+      "position": "CMF",
       "role": ""
     }
   ]
