@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1461,
-  "supportPoints": 1523000000,
+  "members": 1462,
+  "supportPoints": 1539000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8592,6 +8592,24 @@
       "name": "kanade",
       "username": "kanade_saito",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "いなば　めい",
+      "username": "2mei_6",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "tyano0805",
+      "username": "tyano0805",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "yuuu45_x",
+      "username": "yuuu45_x",
+      "position": "CB",
       "role": ""
     }
   ]
