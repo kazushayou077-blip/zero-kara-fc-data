@@ -1,7 +1,7 @@
 {
   "day": 9,
   "members": 1467,
-  "supportPoints": 1551000000,
+  "supportPoints": 1552000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8622,6 +8622,12 @@
       "name": "みつ",
       "username": "mitsu2333",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "keigo_8131",
+      "username": "keigo_8131",
+      "position": "LMF",
       "role": ""
     }
   ]
