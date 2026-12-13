@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1560,
-  "supportPoints": 2064000000,
+  "members": 1561,
+  "supportPoints": 2075000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9084,6 +9084,18 @@
       "name": "琥空",
       "username": "o_lxelx",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "haya_1211",
+      "username": "haya_1211",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "yusei.wave",
+      "username": "yusei.wave",
+      "position": "CMF",
       "role": ""
     }
   ]
