@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1455,
-  "supportPoints": 1501000000,
+  "members": 1456,
+  "supportPoints": 1503000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8502,6 +8502,12 @@
       "name": "浦辺孝幸",
       "username": "pubianxiaoxing",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "wgk_.75",
+      "username": "wgk_.75",
+      "position": "CB",
       "role": ""
     }
   ]
