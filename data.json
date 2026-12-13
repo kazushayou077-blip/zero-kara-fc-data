@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1547,
-  "supportPoints": 1964000000,
+  "members": 1550,
+  "supportPoints": 1983000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -8952,6 +8952,24 @@
       "name": "こじ浪",
       "username": "kojiro_810",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Takuma",
+      "username": "tk_masas",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "yamato_1022_",
+      "username": "yamato_1022_",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ゆっきー",
+      "username": "yuki._.aa1016",
+      "position": "LMF",
       "role": ""
     }
   ]
