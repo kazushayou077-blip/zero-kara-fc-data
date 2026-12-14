@@ -1,7 +1,7 @@
 {
   "day": 9,
   "members": 1676,
-  "supportPoints": 2621000000,
+  "supportPoints": 2629000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9654,6 +9654,12 @@
       "name": "しんぺ",
       "username": "o0imp8_",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "MIHO",
+      "username": "mi_ho.0904",
+      "position": "LMF",
       "role": ""
     }
   ]
