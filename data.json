@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1693,
-  "supportPoints": 2701000000,
+  "members": 1698,
+  "supportPoints": 2709000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9738,6 +9738,18 @@
       "name": "清水大雅",
       "username": "1q_egr2",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "蓮登",
+      "username": "rento_saka0126",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Ryo",
+      "username": "ryoya201224",
+      "position": "CMF",
       "role": ""
     }
   ]
