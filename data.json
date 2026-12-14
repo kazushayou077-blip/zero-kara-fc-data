@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1653,
-  "supportPoints": 2498000000,
+  "members": 1657,
+  "supportPoints": 2518000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9558,6 +9558,18 @@
       "name": "dorak_oki",
       "username": "dorak_oki",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "harumakibeikonn",
+      "username": "harumakibeikonn",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "クロ スケ",
+      "username": "kurosuke19970108",
+      "position": "SB",
       "role": ""
     }
   ]
