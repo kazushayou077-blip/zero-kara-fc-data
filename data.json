@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1609,
-  "supportPoints": 2242000000,
+  "members": 1613,
+  "supportPoints": 2251000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9360,6 +9360,18 @@
       "name": "ymt.__.x",
       "username": "ymt.__.x",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "rento113",
+      "username": "rentoo113",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "桜大",
+      "username": "tkv1969",
+      "position": "CMF",
       "role": ""
     }
   ]
