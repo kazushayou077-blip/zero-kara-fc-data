@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1690,
-  "supportPoints": 2677000000,
+  "members": 1691,
+  "supportPoints": 2681000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9708,6 +9708,18 @@
       "name": "𝓚𝓪𝓲𝓽𝓸",
       "username": "kaito_ageo45",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "aoto",
+      "username": "aoto4886",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "_k24ou",
+      "username": "_k24ou",
+      "position": "CF",
       "role": ""
     }
   ]
