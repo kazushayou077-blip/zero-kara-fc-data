@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1652,
-  "supportPoints": 2480000000,
+  "members": 1653,
+  "supportPoints": 2498000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9551,6 +9551,12 @@
     {
       "name": "shanshanxingxiu",
       "username": "shanshanxingxiu",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "dorak_oki",
+      "username": "dorak_oki",
       "position": "CF",
       "role": ""
     }
