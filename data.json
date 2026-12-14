@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1711,
-  "supportPoints": 2755000000,
+  "members": 1714,
+  "supportPoints": 2769000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9846,6 +9846,24 @@
       "name": "りむあ",
       "username": "rimua0417",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "haku6351",
+      "username": "haku6351",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "WKNa³",
+      "username": "wawo_kanaderu",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "桜鞍ᕙ⁠(⁠＠⁠°⁠▽⁠°⁠＠⁠)⁠ᕗ",
+      "username": "sentafenke8",
+      "position": "RMF",
       "role": ""
     }
   ]
