@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1645,
-  "supportPoints": 2370000000,
+  "members": 1646,
+  "supportPoints": 2411000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9516,6 +9516,12 @@
       "name": "AKIRA",
       "username": "akki_0313aaa",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "隼磨",
+      "username": "hayutanuki",
+      "position": "RMF",
       "role": ""
     }
   ]
