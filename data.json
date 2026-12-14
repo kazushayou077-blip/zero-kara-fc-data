@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1705,
-  "supportPoints": 2732000000,
+  "members": 1706,
+  "supportPoints": 2735000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9810,6 +9810,18 @@
       "name": "yo200645",
       "username": "yo200645",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "本橋一冴",
+      "username": "benqiaoitsusa4",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "風雅",
+      "username": "s_fno9",
+      "position": "CMF",
       "role": ""
     }
   ]
