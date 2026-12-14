@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1698,
-  "supportPoints": 2718000000,
+  "members": 1703,
+  "supportPoints": 2724000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9756,6 +9756,30 @@
       "name": "こうざ",
       "username": "kouza618",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "齋藤陽生",
+      "username": "soccer.haruki.3110",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "rui9",
+      "username": "m.rui1109",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "翔樹",
+      "username": "11garinsya",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "nicatti.k",
+      "username": "nicatti.k",
+      "position": "CMF",
       "role": ""
     }
   ]
