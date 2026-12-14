@@ -1,7 +1,7 @@
 {
   "day": 9,
   "members": 1698,
-  "supportPoints": 2709000000,
+  "supportPoints": 2718000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9750,6 +9750,12 @@
       "name": "Ryo",
       "username": "ryoya201224",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "こうざ",
+      "username": "kouza618",
+      "position": "CF",
       "role": ""
     }
   ]
