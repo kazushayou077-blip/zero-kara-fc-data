@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1590,
-  "supportPoints": 2186000000,
+  "members": 1591,
+  "supportPoints": 2188000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9270,6 +9270,12 @@
       "name": "Shino_99",
       "username": "shinon0214",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "KS",
+      "username": "ksfeat",
+      "position": "CF",
       "role": ""
     }
   ]
