@@ -1,7 +1,7 @@
 {
   "day": 9,
   "members": 1594,
-  "supportPoints": 2197000000,
+  "supportPoints": 2200000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9294,6 +9294,12 @@
       "name": "rkm_0517",
       "username": "rkm_0517",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "琥神",
+      "username": "xiyehushen",
+      "position": "SB",
       "role": ""
     }
   ]
