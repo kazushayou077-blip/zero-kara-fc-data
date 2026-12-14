@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1595,
-  "supportPoints": 2216000000,
+  "members": 1603,
+  "supportPoints": 2237000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9312,6 +9312,36 @@
       "name": "u_yan2222",
       "username": "u_yan2222",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "KOOKI",
+      "username": "kooki.m0728",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "明翔",
+      "username": "asurri1230",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "たろおおお",
+      "username": "daidai423567",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "haru1217nz",
+      "username": "haru1217nz",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ぬまえい",
+      "username": "numaei1",
+      "position": "CMF",
       "role": ""
     }
   ]
