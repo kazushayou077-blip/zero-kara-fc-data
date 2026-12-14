@@ -1,6 +1,6 @@
 {
   "day": 9,
-  "members": 1709,
+  "members": 1710,
   "supportPoints": 2752000000,
   "stage": "初の公式戦まであと2日",
   "players": [
@@ -9840,6 +9840,12 @@
       "name": "reina",
       "username": "_hh.reina",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "りむあ",
+      "username": "rimua0417",
+      "position": "SB",
       "role": ""
     }
   ]
