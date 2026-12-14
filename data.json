@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1734,
-  "supportPoints": 2812000000,
+  "members": 1736,
+  "supportPoints": 2817000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9966,6 +9966,12 @@
       "name": "chengxiadakong",
       "username": "chengxiadakong",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "こーよ",
+      "username": "koyo.kaji",
+      "position": "CB",
       "role": ""
     }
   ]
