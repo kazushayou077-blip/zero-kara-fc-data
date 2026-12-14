@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1657,
-  "supportPoints": 2518000000,
+  "members": 1659,
+  "supportPoints": 2540000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9570,6 +9570,12 @@
       "name": "クロ スケ",
       "username": "kurosuke19970108",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "かがみ りつき",
+      "username": "ritsu_rairuzu",
+      "position": "CMF",
       "role": ""
     }
   ]
