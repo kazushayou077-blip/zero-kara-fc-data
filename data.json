@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1691,
-  "supportPoints": 2681000000,
+  "members": 1693,
+  "supportPoints": 2701000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9720,6 +9720,24 @@
       "name": "_k24ou",
       "username": "_k24ou",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "大内そら",
+      "username": "sora42748",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "藻ざいふ",
+      "username": "tokutaisei88",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "清水大雅",
+      "username": "1q_egr2",
+      "position": "CB",
       "role": ""
     }
   ]
