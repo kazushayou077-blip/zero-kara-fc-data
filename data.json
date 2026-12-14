@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1719,
-  "supportPoints": 2790000000,
+  "members": 1727,
+  "supportPoints": 2802000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9882,6 +9882,42 @@
       "name": "KOHARU♡",
       "username": "koharuru13",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ゆうが⚽️",
+      "username": "me.ru72yuga",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "xiongdaruosong2026",
+      "username": "xiongdaruosong2026",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "yuito_510310",
+      "username": "yuito_510310",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "kaisei",
+      "username": "kaisei.0508",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "T.Taishi 78",
+      "username": "taishi101778",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "まさと",
+      "username": "m0.sa_t.o",
+      "position": "CMF",
       "role": ""
     }
   ]
