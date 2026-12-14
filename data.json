@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1640,
-  "supportPoints": 2354000000,
+  "members": 1643,
+  "supportPoints": 2359000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9486,6 +9486,18 @@
       "name": "かいと",
       "username": "kaitoooo.0613",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "テツ",
+      "username": "qazesxed.0",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "たくみ",
+      "username": "_tkmm22",
+      "position": "SB",
       "role": ""
     }
   ]
