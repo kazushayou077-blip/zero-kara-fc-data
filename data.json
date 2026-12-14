@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1620,
-  "supportPoints": 2286000000,
+  "members": 1625,
+  "supportPoints": 2304000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9414,6 +9414,24 @@
       "name": "からあげクン",
       "username": "bhdgchdg",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "Yushin",
+      "username": "y9shinn_828",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "まあれ",
+      "username": "marex_0000",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "seigo0670",
+      "username": "seigo0670",
+      "position": "SB",
       "role": ""
     }
   ]
