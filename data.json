@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1651,
-  "supportPoints": 2457000000,
+  "members": 1652,
+  "supportPoints": 2480000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9546,6 +9546,12 @@
       "name": "ただゆいと",
       "username": "yuit_o626",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "shanshanxingxiu",
+      "username": "shanshanxingxiu",
+      "position": "CF",
       "role": ""
     }
   ]
