@@ -1,7 +1,7 @@
 {
   "day": 9,
   "members": 1591,
-  "supportPoints": 2195000000,
+  "supportPoints": 2196000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9282,6 +9282,12 @@
       "name": "琉來亜",
       "username": "rukia0700",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "真優",
+      "username": "xj._.214",
+      "position": "GK",
       "role": ""
     }
   ]
