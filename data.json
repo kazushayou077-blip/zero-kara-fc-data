@@ -1,7 +1,7 @@
 {
   "day": 9,
   "members": 1709,
-  "supportPoints": 2751000000,
+  "supportPoints": 2752000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9834,6 +9834,12 @@
       "name": "🫥Hurt",
       "username": "bobobobodododo11111111",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "reina",
+      "username": "_hh.reina",
+      "position": "CB",
       "role": ""
     }
   ]
