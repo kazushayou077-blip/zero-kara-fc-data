@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1736,
-  "supportPoints": 2817000000,
+  "members": 1738,
+  "supportPoints": 2821000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9972,6 +9972,24 @@
       "name": "こーよ",
       "username": "koyo.kaji",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "Toki",
+      "username": "tokiwa_81",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "一路サブ",
+      "username": "b.sax315",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "k8_ent0a",
+      "username": "k8_ent0a",
+      "position": "CF",
       "role": ""
     }
   ]
