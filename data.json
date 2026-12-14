@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1704,
-  "supportPoints": 2727000000,
+  "members": 1705,
+  "supportPoints": 2732000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9798,6 +9798,18 @@
       "name": "oreo.0803_",
       "username": "oreo.0803_",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "惟誓",
+      "username": "ichik.a1111",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "yo200645",
+      "username": "yo200645",
+      "position": "CB",
       "role": ""
     }
   ]
