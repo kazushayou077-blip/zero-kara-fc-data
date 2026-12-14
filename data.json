@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1613,
-  "supportPoints": 2251000000,
+  "members": 1617,
+  "supportPoints": 2263000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9372,6 +9372,30 @@
       "name": "桜大",
       "username": "tkv1969",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "弘晟",
+      "username": "k0sei07",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "たこ🐙",
+      "username": "ko.ta6029",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "そま",
+      "username": "tk_s0m",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "池田圭",
+      "username": "ero.gappa1980",
+      "position": "CB",
       "role": ""
     }
   ]
