@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1633,
-  "supportPoints": 2342000000,
+  "members": 1640,
+  "supportPoints": 2354000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9456,6 +9456,36 @@
       "name": "milky..u_u",
       "username": "mashama_026",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "eito.watanabe.1021",
+      "username": "eito.watanabe.1021",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "mitsuki57598",
+      "username": "mitsuki57598",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "Naruki",
+      "username": "naruki_official",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "藤岡莉大/Fujioka Rio",
+      "username": "rio_fujioka",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "かいと",
+      "username": "kaitoooo.0613",
+      "position": "CF",
       "role": ""
     }
   ]
