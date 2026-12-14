@@ -1,6 +1,6 @@
 {
   "day": 9,
-  "members": 1591,
+  "members": 1594,
   "supportPoints": 2197000000,
   "stage": "初の公式戦まであと2日",
   "players": [
@@ -9288,6 +9288,12 @@
       "name": "真優",
       "username": "xj._.214",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "rkm_0517",
+      "username": "rkm_0517",
+      "position": "CB",
       "role": ""
     }
   ]
