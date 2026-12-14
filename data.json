@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1727,
-  "supportPoints": 2802000000,
+  "members": 1730,
+  "supportPoints": 2808000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9918,6 +9918,30 @@
       "name": "まさと",
       "username": "m0.sa_t.o",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "Kichipann",
+      "username": "kichipann",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "遥輝",
+      "username": "haruharu8460",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "しき",
+      "username": "shik.i0730",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "hiroto.ko0620",
+      "username": "hiroto.ko0620",
+      "position": "GK",
       "role": ""
     }
   ]
