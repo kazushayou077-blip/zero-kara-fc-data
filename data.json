@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1730,
-  "supportPoints": 2808000000,
+  "members": 1734,
+  "supportPoints": 2812000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9942,6 +9942,30 @@
       "name": "hiroto.ko0620",
       "username": "hiroto.ko0620",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "tsubasa.habi80",
+      "username": "tsubasa.habi80",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "りあ",
+      "username": "ri.ia19_n",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "こせ",
+      "username": "kous.ei123456789",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "chengxiadakong",
+      "username": "chengxiadakong",
+      "position": "CF",
       "role": ""
     }
   ]
