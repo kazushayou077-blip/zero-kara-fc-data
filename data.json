@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1674,
-  "supportPoints": 2605000000,
+  "members": 1676,
+  "supportPoints": 2621000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9642,6 +9642,18 @@
       "name": "謙二",
       "username": "ke.nj00",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "r4ik1_16",
+      "username": "r4ik1_16",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "しんぺ",
+      "username": "o0imp8_",
+      "position": "CF",
       "role": ""
     }
   ]
