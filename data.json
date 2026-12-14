@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1668,
-  "supportPoints": 2588000000,
+  "members": 1674,
+  "supportPoints": 2605000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9600,6 +9600,48 @@
       "name": "あおりんご(˙𐃷˙)",
       "username": "aori0310",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ryu___1.16",
+      "username": "ryu___1.16",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "yuma yamashita",
+      "username": "yuma614917",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "晃輝",
+      "username": "_cxj9xz",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "moyu73361",
+      "username": "moyu73361",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "fauuu",
+      "username": "fuma8877",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "ririkasuuuu",
+      "username": "ririkasuuuu",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "謙二",
+      "username": "ke.nj00",
+      "position": "CMF",
       "role": ""
     }
   ]
