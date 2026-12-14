@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1662,
-  "supportPoints": 2552000000,
+  "members": 1665,
+  "supportPoints": 2570000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9582,6 +9582,12 @@
       "name": "こうよう",
       "username": "kouyou564",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "kouta",
+      "username": "kota_tgs",
+      "position": "LMF",
       "role": ""
     }
   ]
