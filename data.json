@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1646,
-  "supportPoints": 2411000000,
+  "members": 1650,
+  "supportPoints": 2442000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9522,6 +9522,18 @@
       "name": "隼磨",
       "username": "hayutanuki",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "はるま springroll915🍓🐘👃",
+      "username": "springroll915",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "くわ",
+      "username": "kuwa10271",
+      "position": "CB",
       "role": ""
     }
   ]
