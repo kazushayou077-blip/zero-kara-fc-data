@@ -1,6 +1,6 @@
 {
   "day": 9,
-  "members": 1606,
+  "members": 1609,
   "supportPoints": 2242000000,
   "stage": "初の公式戦まであと2日",
   "players": [
@@ -9348,6 +9348,18 @@
       "name": "jyuji6675",
       "username": "jyuji6675",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "Ke-suke_35☆6",
+      "username": "keisuke_flame",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ymt.__.x",
+      "username": "ymt.__.x",
+      "position": "CB",
       "role": ""
     }
   ]
