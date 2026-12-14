@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1643,
-  "supportPoints": 2359000000,
+  "members": 1645,
+  "supportPoints": 2370000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9498,6 +9498,24 @@
       "name": "たくみ",
       "username": "_tkmm22",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "25",
+      "username": "n_haruto.25",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "じゅんぺー",
+      "username": "j_unpeeeei",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "AKIRA",
+      "username": "akki_0313aaa",
+      "position": "LMF",
       "role": ""
     }
   ]
