@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1676,
-  "supportPoints": 2629000000,
+  "members": 1683,
+  "supportPoints": 2639000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9660,6 +9660,30 @@
       "name": "MIHO",
       "username": "mi_ho.0904",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "りょうま",
+      "username": "ryoma_1009doppari",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "hayata.0529",
+      "username": "tdox68",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "けんすけ",
+      "username": "k_chak0",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "sota",
+      "username": "hara_sou5",
+      "position": "CMF",
       "role": ""
     }
   ]
