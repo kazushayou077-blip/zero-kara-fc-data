@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1683,
-  "supportPoints": 2639000000,
+  "members": 1690,
+  "supportPoints": 2677000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9684,6 +9684,30 @@
       "name": "sota",
       "username": "hara_sou5",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "yusuke052805",
+      "username": "yusuke052805",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "F.mako",
+      "username": "f.mako0827",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "reon.20",
+      "username": "reon.20",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "𝓚𝓪𝓲𝓽𝓸",
+      "username": "kaito_ageo45",
+      "position": "SB",
       "role": ""
     }
   ]
