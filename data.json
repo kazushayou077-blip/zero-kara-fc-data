@@ -1,7 +1,7 @@
 {
   "day": 9,
   "members": 1710,
-  "supportPoints": 2741000000,
+  "supportPoints": 2743000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9828,6 +9828,12 @@
       "name": "shun.s_906",
       "username": "shun.s_906",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "🫥Hurt",
+      "username": "bobobobodododo11111111",
+      "position": "CF",
       "role": ""
     }
   ]
