@@ -1,7 +1,7 @@
 {
   "day": 9,
   "members": 1596,
-  "supportPoints": 2202000000,
+  "supportPoints": 2212000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9306,6 +9306,12 @@
       "name": "久木野佑真",
       "username": "jiumuyeyouzhen",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "u_yan2222",
+      "username": "u_yan2222",
+      "position": "LMF",
       "role": ""
     }
   ]
