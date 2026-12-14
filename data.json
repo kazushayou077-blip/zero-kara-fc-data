@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1665,
-  "supportPoints": 2570000000,
+  "members": 1668,
+  "supportPoints": 2588000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9588,6 +9588,18 @@
       "name": "kouta",
       "username": "kota_tgs",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "りゅうき",
+      "username": "ryuuki_1122",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "あおりんご(˙𐃷˙)",
+      "username": "aori0310",
+      "position": "CF",
       "role": ""
     }
   ]
