@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1650,
-  "supportPoints": 2442000000,
+  "members": 1651,
+  "supportPoints": 2457000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -9534,6 +9534,18 @@
       "name": "くわ",
       "username": "kuwa10271",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "aonaknese",
+      "username": "aonaknese",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ただゆいと",
+      "username": "yuit_o626",
+      "position": "CMF",
       "role": ""
     }
   ]
