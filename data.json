@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1980,
-  "supportPoints": 3415000000,
+  "members": 1982,
+  "supportPoints": 3418000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -11088,6 +11088,12 @@
       "name": "io.02180",
       "username": "io.02180",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "きょうすけ",
+      "username": "xk.c1over_o",
+      "position": "LMF",
       "role": ""
     }
   ]
