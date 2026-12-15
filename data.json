@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1752,
-  "supportPoints": 2848000000,
+  "members": 1756,
+  "supportPoints": 2850000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10062,6 +10062,18 @@
       "name": "凛音",
       "username": "rrrrrri0nn",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "颯翔",
+      "username": "hayato2014_77",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "ARASHI",
+      "username": "1110aratani",
+      "position": "RMF",
       "role": ""
     }
   ]
