@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 2040,
-  "supportPoints": 3496000000,
+  "members": 2060,
+  "supportPoints": 3526000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -11346,6 +11346,84 @@
       "name": "haruma.k22",
       "username": "haruma.k22",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "Rion",
+      "username": "yamadarion1030",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Raiki",
+      "username": "raiki20140311",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "tenyuu",
+      "username": "ten10ten10913",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "野球少年の一日",
+      "username": "juchizhongxi",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "riku2213",
+      "username": "riku22132",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "岩井 鉄汰",
+      "username": "4iwa0819",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "❄️けいすk🎄",
+      "username": "keisuke1020",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "genki7428",
+      "username": "genki7428",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "kyosei",
+      "username": "kyosei1022",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "コッパ",
+      "username": "koha100439",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "o.ryoto_sab",
+      "username": "o.ryoto_sab",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "Junichi",
+      "username": "jun.20cielo",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "hnt._.13qv",
+      "username": "hnt._.13qv",
+      "position": "CMF",
       "role": ""
     }
   ]
