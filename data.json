@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1742,
-  "supportPoints": 2833000000,
+  "members": 1743,
+  "supportPoints": 2835000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10008,6 +10008,18 @@
       "name": "D-5",
       "username": "d512.24",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "小松　勇太",
+      "username": "yuta.aosora",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "都筑　蓮雄🐺🇯🇵",
+      "username": "82_leo.jpn",
+      "position": "SB",
       "role": ""
     }
   ]
