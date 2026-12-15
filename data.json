@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1763,
-  "supportPoints": 2859000000,
+  "members": 1767,
+  "supportPoints": 2862000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10098,6 +10098,30 @@
       "name": "mitsu6332",
       "username": "mitsu6332",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "ryou.55",
+      "username": "ryou.55",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ri.yuu4341",
+      "username": "ri.yuu4341",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "motchi",
+      "username": "motchi.717",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "きょーた",
+      "username": "kyota_0504",
+      "position": "SB",
       "role": ""
     }
   ]
