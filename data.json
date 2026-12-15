@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1783,
-  "supportPoints": 2892000000,
+  "members": 1787,
+  "supportPoints": 2903000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10188,6 +10188,30 @@
       "name": "tora.t88",
       "username": "tora.t88",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Sota⚽️",
+      "username": "so_ta.037",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "M.Asahi",
+      "username": "m.a69654",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "あらた",
+      "username": "arat_a56",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "HARUMA",
+      "username": "haru_ma2324",
+      "position": "RMF",
       "role": ""
     }
   ]
