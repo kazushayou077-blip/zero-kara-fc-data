@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 2005,
-  "supportPoints": 3455000000,
+  "members": 2014,
+  "supportPoints": 3464000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -11214,6 +11214,30 @@
       "name": "星川　雪花",
       "username": "yuna.hosshii1212",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "yuta",
+      "username": "u.yuta0625",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "岡平琉生",
+      "username": "rui20150918",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "MINE",
+      "username": "mine36535",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "shuuun_079",
+      "username": "shuuun_079",
+      "position": "RMF",
       "role": ""
     }
   ]
