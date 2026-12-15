@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1828,
-  "supportPoints": 3031000000,
+  "members": 1837,
+  "supportPoints": 3046000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10416,6 +10416,30 @@
       "name": "t2.525r",
       "username": "t2.525r",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "山田れい",
+      "username": "reinarumamapapa",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "ポテトマスター",
+      "username": "fuma_2899",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "しゅうすけ",
+      "username": "takeshu1119",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "KOU7A",
+      "username": "naka_ita0521",
+      "position": "CMF",
       "role": ""
     }
   ]
