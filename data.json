@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1925,
-  "supportPoints": 3264000000,
+  "members": 1931,
+  "supportPoints": 3281000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10890,6 +10890,30 @@
       "name": "mei070125",
       "username": "mei070125",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "綿引",
+      "username": "rku_628",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "ayato.y.0128",
+      "username": "ayato.y.0128",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "オグソウ",
+      "username": "somax.nge",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "Reiya05",
+      "username": "reiya1805",
+      "position": "SB",
       "role": ""
     }
   ]
