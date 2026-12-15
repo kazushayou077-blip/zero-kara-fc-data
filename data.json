@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1807,
-  "supportPoints": 2948000000,
+  "members": 1809,
+  "supportPoints": 2956000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10308,6 +10308,24 @@
       "name": "コーラス",
       "username": "gen865869",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "蓮晟",
+      "username": "_rnse12",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "n_tada11",
+      "username": "tadaa_10",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "は や と",
+      "username": "hayato_21915",
+      "position": "SB",
       "role": ""
     }
   ]
