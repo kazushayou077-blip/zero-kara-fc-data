@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1906,
-  "supportPoints": 3194000000,
+  "members": 1916,
+  "supportPoints": 3221000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10752,6 +10752,48 @@
       "name": "カヲル",
       "username": "kaworu735",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "齋藤悠成/Yusei Saito",
+      "username": "yu_sei3355",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "09touma20",
+      "username": "09touma20",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "金井",
+      "username": "tyokokanai_2612",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "yuto10531",
+      "username": "yuto10531",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ゆう23",
+      "username": "msn.7053",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "rn.gmpt",
+      "username": "rn.gmpt",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "まなむ",
+      "username": "manamu247",
+      "position": "CF",
       "role": ""
     }
   ]
