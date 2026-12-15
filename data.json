@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1812,
-  "supportPoints": 2987000000,
+  "members": 1824,
+  "supportPoints": 3014000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10350,6 +10350,60 @@
       "name": "yuto.shigemitsu",
       "username": "yuto.shigemitsu",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ともや",
+      "username": "tooo_5.10moya",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "ゲリア大好き！",
+      "username": "ronaudosiuuuu",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "yuto0627",
+      "username": "yu1111to",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "Kaito091222",
+      "username": "kaito091222",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "hinata40999",
+      "username": "hinata40999",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "きしん",
+      "username": "kishin5097",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "Kyn913",
+      "username": "kiyn_913",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "sota53",
+      "username": "sota96so53",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "Eiichi81",
+      "username": "eiichi67811",
+      "position": "LMF",
       "role": ""
     }
   ]
