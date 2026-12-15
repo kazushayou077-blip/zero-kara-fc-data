@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 2002,
-  "supportPoints": 3449000000,
+  "members": 2005,
+  "supportPoints": 3455000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -11208,6 +11208,12 @@
       "name": "75._ke",
       "username": "75._ke",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "星川　雪花",
+      "username": "yuna.hosshii1212",
+      "position": "SB",
       "role": ""
     }
   ]
