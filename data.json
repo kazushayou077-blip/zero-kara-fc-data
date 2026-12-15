@@ -1,7 +1,7 @@
 {
   "day": 9,
   "members": 1742,
-  "supportPoints": 2830000000,
+  "supportPoints": 2831000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10002,6 +10002,12 @@
       "name": "ビャーうまいー",
       "username": "biyaumai1",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "D-5",
+      "username": "d512.24",
+      "position": "GK",
       "role": ""
     }
   ]
