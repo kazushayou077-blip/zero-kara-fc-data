@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1787,
-  "supportPoints": 2903000000,
+  "members": 1791,
+  "supportPoints": 2913000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10212,6 +10212,18 @@
       "name": "HARUMA",
       "username": "haru_ma2324",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "野球バカ",
+      "username": "niwasho1",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "Ryushin",
+      "username": "ryushin2013",
+      "position": "SB",
       "role": ""
     }
   ]
