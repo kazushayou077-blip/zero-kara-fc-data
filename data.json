@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1916,
-  "supportPoints": 3221000000,
+  "members": 1923,
+  "supportPoints": 3248000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10794,6 +10794,84 @@
       "name": "まなむ",
       "username": "manamu247",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "りん",
+      "username": "ssscg_3298",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "haru65387",
+      "username": "haru65387",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "小見山倫太郎",
+      "username": "komiyam2026",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "荒かけ",
+      "username": "arakake",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "まさき(りゅうじ)",
+      "username": "masak1_bj8",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "taka.zu1122",
+      "username": "taka.zu1122",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "森下iPhone",
+      "username": "kuweiyouren",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "nyo_nyenya",
+      "username": "nyo_nyenya",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "nnngt7",
+      "username": "nnngt7",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "kotapapa6",
+      "username": "kotapapa6",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "0ir._.07",
+      "username": "0ir._.07",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "sayaka_nala",
+      "username": "sayaka_nala",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "jpvrvv11",
+      "username": "jpvrvv11",
+      "position": "SB",
       "role": ""
     }
   ]
