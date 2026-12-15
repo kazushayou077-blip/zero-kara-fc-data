@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1758,
-  "supportPoints": 2855000000,
+  "members": 1763,
+  "supportPoints": 2859000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10086,6 +10086,18 @@
       "name": "晴允",
       "username": "4_haru.26",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "ryuty.soccer07",
+      "username": "ryuty.soccer07",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "mitsu6332",
+      "username": "mitsu6332",
+      "position": "CMF",
       "role": ""
     }
   ]
