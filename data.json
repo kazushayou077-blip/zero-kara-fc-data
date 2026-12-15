@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1974,
-  "supportPoints": 3391000000,
+  "members": 1977,
+  "supportPoints": 3398000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -11052,6 +11052,24 @@
       "name": "nuhsakanat.jpka",
       "username": "nuhsakanat.jpka",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "理玖",
+      "username": "riku.2016225",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "ryo48",
+      "username": "y_o82r",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "harutosabu0718",
+      "username": "harutosabu0718",
+      "position": "CB",
       "role": ""
     }
   ]
