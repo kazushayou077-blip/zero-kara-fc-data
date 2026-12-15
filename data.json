@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1756,
-  "supportPoints": 2850000000,
+  "members": 1757,
+  "supportPoints": 2853000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10074,6 +10074,18 @@
       "name": "ARASHI",
       "username": "1110aratani",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "kanoa⚽️自分に負けない心と体！",
+      "username": "kanoa.girasol89",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "晴允",
+      "username": "4_haru.26",
+      "position": "CB",
       "role": ""
     }
   ]
