@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1748,
-  "supportPoints": 2843000000,
+  "members": 1750,
+  "supportPoints": 2844000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10050,6 +10050,12 @@
       "name": "haruse",
       "username": "mukoharu1031",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "きゅう たん",
+      "username": "kitutuki02",
+      "position": "CMF",
       "role": ""
     }
   ]
