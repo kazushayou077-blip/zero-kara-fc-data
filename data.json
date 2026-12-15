@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1951,
-  "supportPoints": 3315000000,
+  "members": 1956,
+  "supportPoints": 3347000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10974,6 +10974,30 @@
       "name": "kanta.oga",
       "username": "kanta.oga",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "somadesu331",
+      "username": "somadesu331",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "kondoao",
+      "username": "kondo_ao",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "yuuma@ #",
+      "username": "yuum_a2013",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "Banarona12",
+      "username": "banarona12",
+      "position": "CF",
       "role": ""
     }
   ]
