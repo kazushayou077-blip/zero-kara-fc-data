@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 2028,
-  "supportPoints": 3481000000,
+  "members": 2040,
+  "supportPoints": 3496000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -11292,6 +11292,60 @@
       "name": "yuu#4",
       "username": "yuukora2",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "颯綾丸",
+      "username": "soo2230_ryoo2422",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "ibuki4128",
+      "username": "ibuki4128",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "宮田麻里子",
+      "username": "maribeccho",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "寿輝斗",
+      "username": "jukito0815",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "須田 龍",
+      "username": "toru.suda",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "suz_hi.0511",
+      "username": "suz_hi.0511",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "Himari",
+      "username": "himari11055",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "Oshi",
+      "username": "ex.oshi",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "haruma.k22",
+      "username": "haruma.k22",
+      "position": "CB",
       "role": ""
     }
   ]
