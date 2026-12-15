@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1987,
-  "supportPoints": 3429000000,
+  "members": 1988,
+  "supportPoints": 3430000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -11142,6 +11142,24 @@
       "name": "💵🤌",
       "username": "ko.07___0761",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "asahi3074",
+      "username": "asahi3074",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "h1_7ro",
+      "username": "h1_7ro",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "tomoki.s10",
+      "username": "tomoki.s10",
+      "position": "CF",
       "role": ""
     }
   ]
