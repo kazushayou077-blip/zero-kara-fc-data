@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1972,
-  "supportPoints": 3382000000,
+  "members": 1974,
+  "supportPoints": 3391000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -11046,6 +11046,12 @@
       "name": "ドラえもん",
       "username": "arat81700",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "nuhsakanat.jpka",
+      "username": "nuhsakanat.jpka",
+      "position": "SB",
       "role": ""
     }
   ]
