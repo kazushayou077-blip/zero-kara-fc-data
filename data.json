@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1824,
-  "supportPoints": 3014000000,
+  "members": 1828,
+  "supportPoints": 3031000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10404,6 +10404,18 @@
       "name": "Eiichi81",
       "username": "eiichi67811",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "takke12.22",
+      "username": "takke12.22",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "t2.525r",
+      "username": "t2.525r",
+      "position": "RMF",
       "role": ""
     }
   ]
