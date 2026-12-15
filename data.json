@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1982,
-  "supportPoints": 3418000000,
+  "members": 1984,
+  "supportPoints": 3419000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -11094,6 +11094,24 @@
       "name": "きょうすけ",
       "username": "xk.c1over_o",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "_aiueooo0_",
+      "username": "_aiueooo0_",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "Kazuto",
+      "username": "zhongxikazuto",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "trh_too",
+      "username": "trh_too",
+      "position": "CB",
       "role": ""
     }
   ]
