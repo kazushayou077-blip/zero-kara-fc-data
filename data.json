@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1852,
-  "supportPoints": 3077000000,
+  "members": 1858,
+  "supportPoints": 3094000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10500,6 +10500,54 @@
       "name": "さと爺",
       "username": "satoye1",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "うた",
+      "username": "uta890890",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "kawasena.ks",
+      "username": "kawasena.ks",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "haruta.3612",
+      "username": "haruta.3612",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "岩下凉大",
+      "username": "r.iwasita",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "さき",
+      "username": "saki_.12.17",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "あやと",
+      "username": "ayato.369",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "がぴ",
+      "username": "dhiego0503",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "soratuyoiyo",
+      "username": "soratuyoiyo",
+      "position": "LMF",
       "role": ""
     }
   ]
