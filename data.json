@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1810,
-  "supportPoints": 2975000000,
+  "members": 1812,
+  "supportPoints": 2987000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10338,6 +10338,18 @@
       "name": "osuke0730",
       "username": "osuke0730",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "takaharu",
+      "username": "thtuna0221",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "yuto.shigemitsu",
+      "username": "yuto.shigemitsu",
+      "position": "CF",
       "role": ""
     }
   ]
