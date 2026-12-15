@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1791,
-  "supportPoints": 2913000000,
+  "members": 1794,
+  "supportPoints": 2921000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10224,6 +10224,30 @@
       "name": "Ryushin",
       "username": "ryushin2013",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "knt7zyg",
+      "username": "knt7zyg",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "Tatsuki",
+      "username": "tatsuki2040",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ry._.i25",
+      "username": "ry._.i25",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "渡邊　文太",
+      "username": "bunta.12.11",
+      "position": "CB",
       "role": ""
     }
   ]
