@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1794,
-  "supportPoints": 2921000000,
+  "members": 1796,
+  "supportPoints": 2929000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10248,6 +10248,18 @@
       "name": "渡邊　文太",
       "username": "bunta.12.11",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "HIRASAWA",
+      "username": "hirasawa168",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Amano Haru",
+      "username": "a.haru_51",
+      "position": "CMF",
       "role": ""
     }
   ]
