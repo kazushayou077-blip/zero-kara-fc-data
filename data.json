@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1993,
-  "supportPoints": 3443000000,
+  "members": 1994,
+  "supportPoints": 3445000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -11178,6 +11178,12 @@
       "name": "りょうじ",
       "username": "ryoj.i1227",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "ふづ",
+      "username": "fuzuki92",
+      "position": "SB",
       "role": ""
     }
   ]
