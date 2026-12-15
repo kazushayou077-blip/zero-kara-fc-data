@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 2073,
-  "supportPoints": 3559000000,
+  "members": 2079,
+  "supportPoints": 3567000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -11502,6 +11502,30 @@
       "name": "yu _to50",
       "username": "yu.50.rsb",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "tsubasa.k.9",
+      "username": "tsubasa.k.9",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "柊翔🍏",
+      "username": "mrsgreenapple0518",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "陽向#2",
+      "username": "hinaaaa_ta2",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ikki",
+      "username": "matsuikki",
+      "position": "CB",
       "role": ""
     }
   ]
