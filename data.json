@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1940,
-  "supportPoints": 3300000000,
+  "members": 1951,
+  "supportPoints": 3315000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10944,6 +10944,36 @@
       "name": "しらすこんぼ",
       "username": "shirasukonbo",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "岩川",
+      "username": "37minabaseball",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "らいあ",
+      "username": "raia69359",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "sota_hayashi#14",
+      "username": "sota_hayashi14",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "本田蒼空",
+      "username": "honsora.1216",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "kanta.oga",
+      "username": "kanta.oga",
+      "position": "CB",
       "role": ""
     }
   ]
