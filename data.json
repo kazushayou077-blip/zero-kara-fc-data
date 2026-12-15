@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1778,
-  "supportPoints": 2885000000,
+  "members": 1783,
+  "supportPoints": 2892000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10164,6 +10164,30 @@
       "name": "Saki 🧡",
       "username": "3ki_mmi",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "ロゼ",
+      "username": "roze29386",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "yuuki.07.24",
+      "username": "yuuki.07.24",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "hinata.0212.96",
+      "username": "hinata.0212.96",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "tora.t88",
+      "username": "tora.t88",
+      "position": "SB",
       "role": ""
     }
   ]
