@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1989,
-  "supportPoints": 3433000000,
+  "members": 1991,
+  "supportPoints": 3434000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -11166,6 +11166,12 @@
       "name": "らいが",
       "username": "raiga968",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "れお",
+      "username": "reokinsan",
+      "position": "RMF",
       "role": ""
     }
   ]
