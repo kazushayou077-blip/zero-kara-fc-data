@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1773,
-  "supportPoints": 2875000000,
+  "members": 1777,
+  "supportPoints": 2882000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10146,6 +10146,24 @@
       "name": "horiharuuu_1718",
       "username": "horiharuuu_1718",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "so_ske",
+      "username": "so11040604",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "とわ",
+      "username": "towa826.819",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Saki 🧡",
+      "username": "3ki_mmi",
+      "position": "CMF",
       "role": ""
     }
   ]
