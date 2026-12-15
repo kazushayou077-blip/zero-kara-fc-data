@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1743,
-  "supportPoints": 2836000000,
+  "members": 1744,
+  "supportPoints": 2837000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10026,6 +10026,12 @@
       "name": "adetyan1109",
       "username": "adetyan1109",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "だいき",
+      "username": "kdkd8000000",
+      "position": "CF",
       "role": ""
     }
   ]
