@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1858,
-  "supportPoints": 3094000000,
+  "members": 1866,
+  "supportPoints": 3119000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10548,6 +10548,42 @@
       "name": "soratuyoiyo",
       "username": "soratuyoiyo",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "hayato.y1102",
+      "username": "hayato.y1102",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "Toma39",
+      "username": "toma39s",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ポケ",
+      "username": "osusikozou",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "ハルマキ",
+      "username": "iguana.5847878",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "龍臣",
+      "username": "tutiyarou2345",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "みずきshimoyamauo  no5",
+      "username": "sohutoboruxiaonian",
+      "position": "CF",
       "role": ""
     }
   ]
