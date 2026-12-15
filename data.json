@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1801,
-  "supportPoints": 2937000000,
+  "members": 1807,
+  "supportPoints": 2948000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10284,6 +10284,30 @@
       "name": "しょうのしん",
       "username": "s_h0no04",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "SABU",
+      "username": "fanzhongxingsanlang",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "氏家 羽駈",
+      "username": "wakuwaku132009",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "2525k.ota",
+      "username": "2525k.ota",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "コーラス",
+      "username": "gen865869",
+      "position": "GK",
       "role": ""
     }
   ]
