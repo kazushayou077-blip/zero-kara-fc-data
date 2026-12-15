@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1750,
-  "supportPoints": 2844000000,
+  "members": 1752,
+  "supportPoints": 2848000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10056,6 +10056,12 @@
       "name": "きゅう たん",
       "username": "kitutuki02",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "凛音",
+      "username": "rrrrrri0nn",
+      "position": "GK",
       "role": ""
     }
   ]
