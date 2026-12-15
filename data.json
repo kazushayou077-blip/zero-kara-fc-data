@@ -1,7 +1,7 @@
 {
   "day": 9,
   "members": 1987,
-  "supportPoints": 3425000000,
+  "supportPoints": 3426000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -11136,6 +11136,12 @@
       "name": "shota.t0621",
       "username": "shota.t0621",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "💵🤌",
+      "username": "ko.07___0761",
+      "position": "CB",
       "role": ""
     }
   ]
