@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1991,
-  "supportPoints": 3434000000,
+  "members": 1992,
+  "supportPoints": 3437000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -11172,6 +11172,12 @@
       "name": "れお",
       "username": "reokinsan",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "りょうじ",
+      "username": "ryoj.i1227",
+      "position": "CB",
       "role": ""
     }
   ]
