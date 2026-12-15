@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1897,
-  "supportPoints": 3180000000,
+  "members": 1906,
+  "supportPoints": 3194000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10716,6 +10716,42 @@
       "name": "しゅんた",
       "username": "nakasyun0213",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "yuuta7011",
+      "username": "yuuta7011",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "涼太",
+      "username": "ryo_ta0630",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "kai",
+      "username": "kaisei88o",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "towa",
+      "username": "kudokudo.27",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "ひびと",
+      "username": "hibito0520a",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "カヲル",
+      "username": "kaworu735",
+      "position": "LMF",
       "role": ""
     }
   ]
