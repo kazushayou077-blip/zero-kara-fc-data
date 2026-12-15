@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1796,
-  "supportPoints": 2929000000,
+  "members": 1801,
+  "supportPoints": 2937000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10260,6 +10260,30 @@
       "name": "Amano Haru",
       "username": "a.haru_51",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "hiroto121023",
+      "username": "hiroto121023",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "E.K",
+      "username": "e.k291",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "雄大",
+      "username": "cb_yu_ta",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "しょうのしん",
+      "username": "s_h0no04",
+      "position": "CF",
       "role": ""
     }
   ]
