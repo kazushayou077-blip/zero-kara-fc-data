@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1977,
-  "supportPoints": 3405000000,
+  "members": 1980,
+  "supportPoints": 3415000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -11070,6 +11070,24 @@
       "name": "harutosabu0718",
       "username": "harutosabu0718",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "伊藤清/KIYOSHI ITO",
+      "username": "kiyo_soccer",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "たくむ",
+      "username": "tu0uebe082",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "io.02180",
+      "username": "io.02180",
+      "position": "GK",
       "role": ""
     }
   ]
