@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1956,
-  "supportPoints": 3347000000,
+  "members": 1961,
+  "supportPoints": 3358000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10998,6 +10998,18 @@
       "name": "Banarona12",
       "username": "banarona12",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "優亜",
+      "username": "yua107929",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "やまと〜ﾔﾃﾞｪ~",
+      "username": "mga10_ww",
+      "position": "SB",
       "role": ""
     }
   ]
