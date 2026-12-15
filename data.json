@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1890,
-  "supportPoints": 3162000000,
+  "members": 1897,
+  "supportPoints": 3180000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10692,6 +10692,30 @@
       "name": "footbmania",
       "username": "ftb_mania",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "iori.knst0122",
+      "username": "iori.knst0122",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "Hinamaru",
+      "username": "hi_natam1202",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "しょうすけ",
+      "username": "shosuke.919",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "しゅんた",
+      "username": "nakasyun0213",
+      "position": "CF",
       "role": ""
     }
   ]
