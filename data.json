@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1809,
-  "supportPoints": 2956000000,
+  "members": 1810,
+  "supportPoints": 2975000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10326,6 +10326,18 @@
       "name": "は や と",
       "username": "hayato_21915",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "riku829328",
+      "username": "riku829328",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "osuke0730",
+      "username": "osuke0730",
+      "position": "LMF",
       "role": ""
     }
   ]
