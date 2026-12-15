@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 2067,
-  "supportPoints": 3542000000,
+  "members": 2073,
+  "supportPoints": 3559000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -11460,6 +11460,48 @@
       "name": "ＳＫ　yorosku☆",
       "username": "skyorosiku",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "yuki393973",
+      "username": "yuki393973",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "jou",
+      "username": "j0_u18",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "RITO🏀",
+      "username": "yekaorito",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "r1k._.uu",
+      "username": "r1k._.uu",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "JOTARO",
+      "username": "mojo91852",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ryunama925",
+      "username": "ryunama925",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "yu _to50",
+      "username": "yu.50.rsb",
+      "position": "GK",
       "role": ""
     }
   ]
