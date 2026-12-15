@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1931,
-  "supportPoints": 3281000000,
+  "members": 1940,
+  "supportPoints": 3300000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10914,6 +10914,36 @@
       "name": "Reiya05",
       "username": "reiya1805",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ハルタ",
+      "username": "haruta.16107",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "いけこう　よいしょ",
+      "username": "kouchitian67",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "souma",
+      "username": "souma04120412",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "しゅん",
+      "username": "shunsoku_no_shun0721",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "しらすこんぼ",
+      "username": "shirasukonbo",
+      "position": "CMF",
       "role": ""
     }
   ]
