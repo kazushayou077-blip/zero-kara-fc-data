@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 1767,
-  "supportPoints": 2862000000,
+  "members": 1770,
+  "supportPoints": 2866000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -10122,6 +10122,18 @@
       "name": "きょーた",
       "username": "kyota_0504",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "souta6155",
+      "username": "souta6155",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "yuto_.225",
+      "username": "yuto_.225",
+      "position": "LMF",
       "role": ""
     }
   ]
