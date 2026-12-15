@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 2014,
-  "supportPoints": 3464000000,
+  "members": 2028,
+  "supportPoints": 3481000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -11238,6 +11238,60 @@
       "name": "shuuun_079",
       "username": "shuuun_079",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "わたるなのだぁ",
+      "username": "watarunanodayozakura",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ayato",
+      "username": "ayato.1150546",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "みさき",
+      "username": "misaki_201327",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ともひさ",
+      "username": "tomohisa4063",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "銀海丸",
+      "username": "cheetah.41894622",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "ruito1427",
+      "username": "ruito1427",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "たつや",
+      "username": "jinsenyutaijinsen",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "きみず",
+      "username": "kimizu58",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "yuu#4",
+      "username": "yuukora2",
+      "position": "CMF",
       "role": ""
     }
   ]
