@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 2082,
-  "supportPoints": 3579000000,
+  "members": 2085,
+  "supportPoints": 3591000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -11538,6 +11538,18 @@
       "name": "ゆきむら",
       "username": "sakeyuki911",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "George.A",
+      "username": "george_gk99",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "斉藤タカシ",
+      "username": "sait.otakasi",
+      "position": "CB",
       "role": ""
     }
   ]
