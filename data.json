@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2184,
-  "supportPoints": 3818000000,
+  "members": 2188,
+  "supportPoints": 3835000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -11904,6 +11904,42 @@
       "name": "ひろや",
       "username": "h1_r0_88888",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "けんと",
+      "username": "kento75482",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "rikkei1710",
+      "username": "rikkei1710",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "rstagram_130",
+      "username": "rstagram_130",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "f_kuh_ru3414",
+      "username": "f_kuh_ru3414",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "Shidou",
+      "username": "sh10_0u",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "Kazuto5番(バンディオンセ神戸所属)",
+      "username": "bii.1107.reo52411t",
+      "position": "SB",
       "role": ""
     }
   ]
