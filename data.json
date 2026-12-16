@@ -1,7 +1,7 @@
 {
   "day": 15,
-  "members": 2251,
-  "supportPoints": 4064000000,
+  "members": 2255,
+  "supportPoints": 4065000000,
   "stage": "桜丘FC戦まであと1日",
   "players": [
     {
@@ -12324,6 +12324,24 @@
       "name": "toumori.jun",
       "username": "toumori.jun",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "itsuki.chiba.2010",
+      "username": "itsuki.chiba.2010",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "16.yuito.16",
+      "username": "16.yuito.16",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "EITO",
+      "username": "eito888s",
+      "position": "GK",
       "role": ""
     }
   ]
