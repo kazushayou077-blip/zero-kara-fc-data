@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2223,
-  "supportPoints": 3959000000,
+  "members": 2222,
+  "supportPoints": 3966000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -12090,6 +12090,18 @@
       "name": "yugo",
       "username": "yugo04275",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "bobmarley9792",
+      "username": "bobmarley9792",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "龍斗",
+      "username": "kitsutsu54",
+      "position": "CB",
       "role": ""
     }
   ]
