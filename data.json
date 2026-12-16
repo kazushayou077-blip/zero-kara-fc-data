@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2196,
-  "supportPoints": 3868000000,
+  "members": 2200,
+  "supportPoints": 3880000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -11970,6 +11970,12 @@
       "name": "ke_n0208",
       "username": "ke_n0208",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "よーーた",
+      "username": "y.tb_b61",
+      "position": "CMF",
       "role": ""
     }
   ]
