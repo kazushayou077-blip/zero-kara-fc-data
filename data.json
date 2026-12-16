@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2172,
-  "supportPoints": 3754000000,
+  "members": 2179,
+  "supportPoints": 3796000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -11862,6 +11862,36 @@
       "name": "s.hiroto13_24",
       "username": "s.hiroto13_24",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "S.rito",
+      "username": "s.rito_",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "sookun0809",
+      "username": "sookun0809",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "harutooo_2525",
+      "username": "harutooo_2525",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "なるお",
+      "username": "ryoukemegane",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "康綺",
+      "username": "ader_km",
+      "position": "CB",
       "role": ""
     }
   ]
