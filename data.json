@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2179,
-  "supportPoints": 3796000000,
+  "members": 2184,
+  "supportPoints": 3818000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -11892,6 +11892,18 @@
       "name": "康綺",
       "username": "ader_km",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "結月",
+      "username": "jieyue8548",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ひろや",
+      "username": "h1_r0_88888",
+      "position": "CMF",
       "role": ""
     }
   ]
