@@ -1,7 +1,7 @@
 {
   "day": 14,
   "members": 2239,
-  "supportPoints": 4021000000,
+  "supportPoints": 4027000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -12156,6 +12156,12 @@
       "name": "けいでぃ",
       "username": "ideike9",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "真蛇",
+      "username": "sinja.1231",
+      "position": "GK",
       "role": ""
     }
   ]
