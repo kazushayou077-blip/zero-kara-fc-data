@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2242,
-  "supportPoints": 4036000000,
+  "members": 2241,
+  "supportPoints": 4039000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -12198,6 +12198,18 @@
       "name": "nuuuuuuuu",
       "username": "nuuuutannnnn",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "arata4788",
+      "username": "arata4788",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "えいたろう",
+      "username": "eitarou_0605",
+      "position": "CB",
       "role": ""
     }
   ]
