@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2200,
-  "supportPoints": 3880000000,
+  "members": 2202,
+  "supportPoints": 3890000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -11976,6 +11976,18 @@
       "name": "よーーた",
       "username": "y.tb_b61",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "Rei Watanabe",
+      "username": "rei_soccer7",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "SAKU",
+      "username": "398.dance",
+      "position": "LMF",
       "role": ""
     }
   ]
