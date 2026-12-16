@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2231,
-  "supportPoints": 3991000000,
+  "members": 2234,
+  "supportPoints": 4003000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -12132,6 +12132,18 @@
       "name": "︎雪舞",
       "username": "y_kit0103",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "ryu12yorosiku",
+      "username": "ryu12yorosiku",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "bbs_haruto0804",
+      "username": "bbs_haruto0804",
+      "position": "SB",
       "role": ""
     }
   ]
