@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2099,
-  "supportPoints": 3632000000,
+  "members": 2104,
+  "supportPoints": 3647000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -11598,6 +11598,24 @@
       "name": "HARUHI",
       "username": "haruhidayo1123",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "owl.8759155",
+      "username": "owl.8759155",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "そうすけ  s2vk",
+      "username": "odou1028",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "Kaishi👀",
+      "username": "4l_.k68",
+      "position": "GK",
       "role": ""
     }
   ]
