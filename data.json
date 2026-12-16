@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 2083,
-  "supportPoints": 3577000000,
+  "members": 2082,
+  "supportPoints": 3579000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -11532,6 +11532,12 @@
       "name": "ベイマックス",
       "username": "poccharin31",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ゆきむら",
+      "username": "sakeyuki911",
+      "position": "CMF",
       "role": ""
     }
   ]
