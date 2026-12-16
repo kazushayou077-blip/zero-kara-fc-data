@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2202,
-  "supportPoints": 3890000000,
+  "members": 2205,
+  "supportPoints": 3901000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -11988,6 +11988,24 @@
       "name": "SAKU",
       "username": "398.dance",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "haru07040704",
+      "username": "haru07040704",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "T.Takeru",
+      "username": "takenokomann",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "8soccer1008",
+      "username": "8soccer1008",
+      "position": "CB",
       "role": ""
     }
   ]
