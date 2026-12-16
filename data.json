@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2145,
-  "supportPoints": 3713000000,
+  "members": 2153,
+  "supportPoints": 3728000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -11772,6 +11772,30 @@
       "name": "連太郎",
       "username": "rentaro.ren",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "xin81136",
+      "username": "xin81136",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "akito22",
+      "username": "akitoto22",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "アグリ",
+      "username": "aguri0128",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "おけ",
+      "username": "gyozakun14",
+      "position": "CB",
       "role": ""
     }
   ]
