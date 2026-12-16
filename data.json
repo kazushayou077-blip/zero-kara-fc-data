@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2213,
-  "supportPoints": 3935000000,
+  "members": 2220,
+  "supportPoints": 3946000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -12036,6 +12036,42 @@
       "name": "しょういん",
       "username": "shouin30",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "st._.532",
+      "username": "st._.532",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "k.sss37",
+      "username": "k.sss37",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "イツキ",
+      "username": "itsuki.kuramoto.1225",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "ritsu_4_12",
+      "username": "ri7su0412.1b",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "おうら",
+      "username": "oura0517",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "takahama03",
+      "username": "takahama03",
+      "position": "CB",
       "role": ""
     }
   ]
