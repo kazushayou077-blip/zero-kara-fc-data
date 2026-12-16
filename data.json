@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2212,
-  "supportPoints": 3926000000,
+  "members": 2213,
+  "supportPoints": 3935000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -12030,6 +12030,12 @@
       "name": "山本有晟",
       "username": "yousayyusei1110",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "しょういん",
+      "username": "shouin30",
+      "position": "SB",
       "role": ""
     }
   ]
