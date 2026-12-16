@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2220,
-  "supportPoints": 3946000000,
+  "members": 2223,
+  "supportPoints": 3959000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -12072,6 +12072,24 @@
       "name": "takahama03",
       "username": "takahama03",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "つかさ",
+      "username": "tsukasa28784",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "なお",
+      "username": "nao.oosawa2025",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "yugo",
+      "username": "yugo04275",
+      "position": "CF",
       "role": ""
     }
   ]
