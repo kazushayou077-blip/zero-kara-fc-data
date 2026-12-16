@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2132,
-  "supportPoints": 3685000000,
+  "members": 2135,
+  "supportPoints": 3696000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -11730,6 +11730,18 @@
       "name": "yuito20120712",
       "username": "yuito20120712",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "鈴木健祐",
+      "username": "kensuke010203",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "tomo_7562",
+      "username": "tomo_7562",
+      "position": "CMF",
       "role": ""
     }
   ]
