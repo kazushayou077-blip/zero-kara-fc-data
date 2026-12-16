@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2225,
-  "supportPoints": 3977000000,
+  "members": 2229,
+  "supportPoints": 3980000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -12114,6 +12114,12 @@
       "name": "r_0y1lx__",
       "username": "r_0y1lx__",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "a467767",
+      "username": "a467767",
+      "position": "CF",
       "role": ""
     }
   ]
