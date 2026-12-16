@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2107,
-  "supportPoints": 3652000000,
+  "members": 2111,
+  "supportPoints": 3658000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -11640,6 +11640,12 @@
       "name": "asahi0709_soccer",
       "username": "asahi0709_soccer",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ふうま",
+      "username": "f_f_f_f_f_f_f_f_uma",
+      "position": "LMF",
       "role": ""
     }
   ]
