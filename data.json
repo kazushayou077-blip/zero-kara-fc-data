@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2235,
-  "supportPoints": 4008000000,
+  "members": 2239,
+  "supportPoints": 4021000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -12150,6 +12150,12 @@
       "name": "たけぴよし",
       "username": "takepiyo114434",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "けいでぃ",
+      "username": "ideike9",
+      "position": "CF",
       "role": ""
     }
   ]
