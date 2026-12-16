@@ -1,7 +1,7 @@
 {
  "day": 15,
- "members": 2245,
- "supportPoints": 4052000000,
+ "members": 2247,
+ "supportPoints": 4061000000,
  "stage": "桜丘FC戦まであと1日",
  "players": [
   {
@@ -12264,6 +12264,42 @@
    "name": "ゆう（栃木SCサポーター）",
    "username": "yuyuex2026",
    "position": "RMF",
+   "role": ""
+  },
+  {
+   "name": "hide",
+   "username": "hide7tora",
+   "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "kazu5784",
+   "username": "kazu5784",
+   "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "leon.tochigisc",
+   "username": "leon.tochigisc",
+   "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "モウド",
+   "username": "moudo9424",
+   "position": "CMF",
+   "role": ""
+  },
+  {
+   "name": "rinr.in7452",
+   "username": "rinr.in7452",
+   "position": "GK",
+   "role": ""
+  },
+  {
+   "name": "小谷",
+   "username": "kodaaaaa216",
+   "position": "CF",
    "role": ""
   }
  ]
