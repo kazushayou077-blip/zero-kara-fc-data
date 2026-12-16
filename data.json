@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2124,
-  "supportPoints": 3678000000,
+  "members": 2132,
+  "supportPoints": 3685000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -11706,6 +11706,30 @@
       "name": "aratatakagi7",
       "username": "aratatakagi7",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "さくや",
+      "username": "3z98x._.r",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "riku0429818",
+      "username": "riku0429818",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "Hiyuki",
+      "username": "hiyuki548",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "yuito20120712",
+      "username": "yuito20120712",
+      "position": "CB",
       "role": ""
     }
   ]
