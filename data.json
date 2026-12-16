@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2240,
-  "supportPoints": 4030000000,
+  "members": 2242,
+  "supportPoints": 4036000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -12174,6 +12174,30 @@
       "name": "Kei",
       "username": "keisabu118",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "いちもくさん🦿",
+      "username": "mokumokutv55",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "ぬーる",
+      "username": "7utan_",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ふうた",
+      "username": "s.futa1115",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "nuuuuuuuu",
+      "username": "nuuuutannnnn",
+      "position": "RMF",
       "role": ""
     }
   ]
