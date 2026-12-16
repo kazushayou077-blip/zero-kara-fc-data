@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2188,
-  "supportPoints": 3835000000,
+  "members": 2191,
+  "supportPoints": 3846000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -11934,6 +11934,30 @@
       "name": "Shidou",
       "username": "sh10_0u",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "ankunida",
+      "username": "ankunida",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Saeto",
+      "username": "saeto.21",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "とらそ",
+      "username": "pomu0702pomu",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "いく",
+      "username": "si195ikk",
+      "position": "CF",
       "role": ""
     }
   ]
