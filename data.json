@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2119,
-  "supportPoints": 3664000000,
+  "members": 2124,
+  "supportPoints": 3678000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -11670,6 +11670,42 @@
       "name": "ゆめ",
       "username": "yume43229",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "石塚城也",
+      "username": "joe73333",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ryuji.o777",
+      "username": "ryuji.o777",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "黒豆",
+      "username": "tenten_1o_1o",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "yua 5 26",
+      "username": "zuoguyoukong",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "凌覇",
+      "username": "ryoha.0929",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "aratatakagi7",
+      "username": "aratatakagi7",
+      "position": "CF",
       "role": ""
     }
   ]
