@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2135,
-  "supportPoints": 3696000000,
+  "members": 2142,
+  "supportPoints": 3704000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -11742,6 +11742,24 @@
       "name": "tomo_7562",
       "username": "tomo_7562",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "Demachi",
+      "username": "dn121020",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "riku920adc",
+      "username": "riku920adc",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "aiueo84664",
+      "username": "aiueo84664",
+      "position": "CB",
       "role": ""
     }
   ]
