@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2153,
-  "supportPoints": 3728000000,
+  "members": 2166,
+  "supportPoints": 3738000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -11796,6 +11796,48 @@
       "name": "おけ",
       "username": "gyozakun14",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "タニシ",
+      "username": "aaa0to",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ryuto._0305",
+      "username": "ryuto._0305",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "EBISU_1003",
+      "username": "ebisu_1003",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "Taiiiiiga",
+      "username": "taigaaaaaaaawwwwwww",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "guten Morgen",
+      "username": "gutenmorgenma",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "かい",
+      "username": "fisvj6",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "yuimunn",
+      "username": "yuimunn0321",
+      "position": "CMF",
       "role": ""
     }
   ]
