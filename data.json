@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2111,
-  "supportPoints": 3658000000,
+  "members": 2119,
+  "supportPoints": 3664000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -11646,6 +11646,30 @@
       "name": "ふうま",
       "username": "f_f_f_f_f_f_f_f_uma",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "shinta.2014",
+      "username": "shinta.2014",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "hinata__45y",
+      "username": "hinata__45y",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "Shuto",
+      "username": "shu_17hiiro",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ゆめ",
+      "username": "yume43229",
+      "position": "CMF",
       "role": ""
     }
   ]
