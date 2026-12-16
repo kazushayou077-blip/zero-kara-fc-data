@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2229,
-  "supportPoints": 3980000000,
+  "members": 2231,
+  "supportPoints": 3991000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -12120,6 +12120,18 @@
       "name": "a467767",
       "username": "a467767",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "n_souma127",
+      "username": "n_souma127",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "︎雪舞",
+      "username": "y_kit0103",
+      "position": "RMF",
       "role": ""
     }
   ]
