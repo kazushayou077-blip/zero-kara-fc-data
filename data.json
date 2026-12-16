@@ -1,7 +1,7 @@
 {
   "day": 9,
-  "members": 2086,
-  "supportPoints": 3596000000,
+  "members": 2088,
+  "supportPoints": 3598000000,
   "stage": "初の公式戦まであと2日",
   "players": [
     {
@@ -11562,6 +11562,18 @@
       "name": "Ërling",
       "username": "sounosuke0807",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "ryouji771",
+      "username": "ryouji771",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "tomomitsu_endo",
+      "username": "mitsumame678",
+      "position": "LMF",
       "role": ""
     }
   ]
