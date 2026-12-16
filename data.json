@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2094,
-  "supportPoints": 3629000000,
+  "members": 2099,
+  "supportPoints": 3632000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -11586,6 +11586,18 @@
       "name": "haruto☆hashiguchi",
       "username": "halton_sk8",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "寒極之アヒル",
+      "username": "colahi_sub",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "HARUHI",
+      "username": "haruhidayo1123",
+      "position": "SB",
       "role": ""
     }
   ]
