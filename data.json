@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2191,
-  "supportPoints": 3846000000,
+  "members": 2196,
+  "supportPoints": 3868000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -11958,6 +11958,18 @@
       "name": "いく",
       "username": "si195ikk",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "mingquanziyori",
+      "username": "mingquanziyori",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "ke_n0208",
+      "username": "ke_n0208",
+      "position": "SB",
       "role": ""
     }
   ]
