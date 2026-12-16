@@ -1,7 +1,7 @@
 {
   "day": 14,
-  "members": 2142,
-  "supportPoints": 3704000000,
+  "members": 2145,
+  "supportPoints": 3713000000,
   "stage": "桜丘FC戦まであと2日",
   "players": [
     {
@@ -11760,6 +11760,18 @@
       "name": "aiueo84664",
       "username": "aiueo84664",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "いっさ",
+      "username": "issa.2601",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "連太郎",
+      "username": "rentaro.ren",
+      "position": "CMF",
       "role": ""
     }
   ]
