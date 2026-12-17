@@ -1,7 +1,7 @@
 {
   "day": 16,
-  "members": 2452,
-  "supportPoints": 4802000000,
+  "members": 2453,
+  "supportPoints": 4803000000,
   "stage": "桜丘FC戦は今日",
   "players": [
     {
@@ -13434,6 +13434,12 @@
       "name": "s_t35",
       "username": "s_t35",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "さば",
+      "username": "gushibinren",
+      "position": "CF",
       "role": ""
     }
   ]
