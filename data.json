@@ -1,7 +1,7 @@
 {
   "day": 16,
-  "members": 2456,
-  "supportPoints": 4811000000,
+  "members": 2459,
+  "supportPoints": 4823000000,
   "stage": "桜丘FC戦は今日",
   "players": [
     {
@@ -13500,6 +13500,18 @@
       "name": "らいむ",
       "username": "rai.12_05",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "asahi25252026",
+      "username": "asahi25252026",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "1kedaharuto2525",
+      "username": "1kedaharuto2525",
+      "position": "CB",
       "role": ""
     }
   ]
