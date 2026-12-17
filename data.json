@@ -1,7 +1,7 @@
 {
   "day": 15,
-  "members": 2444,
-  "supportPoints": 4782000000,
+  "members": 2446,
+  "supportPoints": 4787000000,
   "stage": "桜丘FC戦まであと1日",
   "players": [
     {
@@ -13386,6 +13386,12 @@
       "name": "Mizukaze*9x0",
       "username": "isoiso.once_46",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "yu.i_to9",
+      "username": "yu.i_to9",
+      "position": "CF",
       "role": ""
     }
   ]
