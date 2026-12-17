@@ -1,7 +1,7 @@
 {
   "day": 15,
   "members": 2260,
-  "supportPoints": 4082000000,
+  "supportPoints": 4083000000,
   "stage": "桜丘FC戦まであと1日",
   "players": [
     {
@@ -12384,6 +12384,12 @@
       "name": "yonemaru_0221",
       "username": "yonemaru_0221",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "請関梨乃",
+      "username": "anju.rino",
+      "position": "CF",
       "role": ""
     }
   ]
