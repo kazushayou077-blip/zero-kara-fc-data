@@ -1,7 +1,7 @@
 {
   "day": 15,
   "members": 2260,
-  "supportPoints": 4083000000,
+  "supportPoints": 4084000000,
   "stage": "桜丘FC戦まであと1日",
   "players": [
     {
@@ -12390,6 +12390,12 @@
       "name": "請関梨乃",
       "username": "anju.rino",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "良寛",
+      "username": "rk_94.td428",
+      "position": "LMF",
       "role": ""
     }
   ]
