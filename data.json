@@ -1,7 +1,7 @@
 {
  "day": 15,
- "members": 2386,
- "supportPoints": 4619000000,
+ "members": 2395,
+ "supportPoints": 4648000000,
  "stage": "桜丘FC戦まであと1日",
  "players": [
   {
@@ -13098,6 +13098,60 @@
    "name": "kyouhei0664",
    "username": "kyouhei0664",
    "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "_t_e_t_s_u_26",
+   "username": "_t_e_t_s_u_26",
+   "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "FzNTSK",
+   "username": "fzntsk",
+   "position": "CMF",
+   "role": ""
+  },
+  {
+   "name": "ほりそ",
+   "username": "horisou0728",
+   "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "葵介",
+   "username": "kisukerugby27",
+   "position": "GK",
+   "role": ""
+  },
+  {
+   "name": "ことみ",
+   "username": "kotomi3289",
+   "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "Nagisa☆",
+   "username": "nagisa.jack",
+   "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "おがわ",
+   "username": "ogw.0407",
+   "position": "CMF",
+   "role": ""
+  },
+  {
+   "name": "ouga.t115",
+   "username": "ouga.t115",
+   "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "yuuma",
+   "username": "yuuma58346",
+   "position": "LMF",
    "role": ""
   }
  ]
