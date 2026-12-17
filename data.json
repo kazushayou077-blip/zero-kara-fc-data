@@ -1,7 +1,7 @@
 {
   "day": 16,
   "members": 2453,
-  "supportPoints": 4803000000,
+  "supportPoints": 4804000000,
   "stage": "桜丘FC戦は今日",
   "players": [
     {
@@ -13440,6 +13440,12 @@
       "name": "さば",
       "username": "gushibinren",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "金川 歩夢",
+      "username": "_aylz_zolo",
+      "position": "CB",
       "role": ""
     }
   ]
