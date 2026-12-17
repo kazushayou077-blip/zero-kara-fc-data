@@ -1,7 +1,7 @@
 {
  "day": 15,
- "members": 2277,
- "supportPoints": 4118000000,
+ "members": 2279,
+ "supportPoints": 4122000000,
  "stage": "桜丘FC戦まであと1日",
  "players": [
   {
@@ -12510,6 +12510,24 @@
    "name": "RYOUTARO",
    "username": "ryoutaro0930",
    "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "ohana",
+   "username": "i.t0803",
+   "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "rkt331y",
+   "username": "rkt331y",
+   "position": "CMF",
+   "role": ""
+  },
+  {
+   "name": "進藤　夕糸/Shindo Yuito",
+   "username": "yuito.0634",
+   "position": "GK",
    "role": ""
   }
  ]
