@@ -1,7 +1,7 @@
 {
   "day": 16,
-  "members": 2468,
-  "supportPoints": 4857000000,
+  "members": 2478,
+  "supportPoints": 4876000000,
   "stage": "桜丘FC戦は今日",
   "players": [
     {
@@ -13548,6 +13548,30 @@
       "name": "koyata",
       "username": "koyata2014",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Ryuuga",
+      "username": "14ryuuga",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "sinta",
+      "username": "sinta_9292",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "kou00991133",
+      "username": "kou00991133",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "出口大朗",
+      "username": "tarodeguti",
+      "position": "RMF",
       "role": ""
     }
   ]
