@@ -1,7 +1,7 @@
 {
  "day": 15,
- "members": 2438,
- "supportPoints": 4756000000,
+ "members": 2439,
+ "supportPoints": 4764000000,
  "stage": "桜丘FC戦まであと1日",
  "players": [
   {
@@ -13362,6 +13362,12 @@
    "name": "嘉斗",
    "username": "yokato_avispa",
    "position": "RMF",
+   "role": ""
+  },
+  {
+   "name": "harukirou",
+   "username": "harukiro.34",
+   "position": "GK",
    "role": ""
   }
  ]
