@@ -1,7 +1,7 @@
 {
  "day": 15,
  "members": 2299,
- "supportPoints": 4292000000,
+ "supportPoints": 4315000000,
  "stage": "桜丘FC戦まであと1日",
  "players": [
   {
@@ -12702,6 +12702,48 @@
    "name": "hnt",
    "username": "hnt0729",
    "position": "CMF",
+   "role": ""
+  },
+  {
+   "name": "えいご",
+   "username": "eigo22__",
+   "position": "GK",
+   "role": ""
+  },
+  {
+   "name": "rioto＆rina",
+   "username": "ri0_ri7",
+   "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "eitayama081010",
+   "username": "eitayama081010",
+   "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "りゅーせー",
+   "username": "akita__114514",
+   "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "taichi",
+   "username": "taichi0511_43",
+   "position": "CMF",
+   "role": ""
+  },
+  {
+   "name": "ふうが",
+   "username": "f11ga9",
+   "position": "LMF",
+   "role": ""
+  },
+  {
+   "name": "たいし",
+   "username": "taishi12_26",
+   "position": "RMF",
    "role": ""
   }
  ]
