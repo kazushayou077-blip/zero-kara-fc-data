@@ -1,7 +1,7 @@
 {
  "day": 15,
- "members": 2331,
- "supportPoints": 4396000000,
+ "members": 2332,
+ "supportPoints": 4430000000,
  "stage": "桜丘FC戦まであと1日",
  "players": [
   {
@@ -12894,6 +12894,24 @@
    "name": "藤ゆう",
    "username": "yuuki.f7021",
    "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "mavari.78",
+   "username": "mavari.78",
+   "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "haruki14408",
+   "username": "haruki14408",
+   "position": "CMF",
+   "role": ""
+  },
+  {
+   "name": "rnt",
+   "username": "rinto.121",
+   "position": "CF",
    "role": ""
   }
  ]
