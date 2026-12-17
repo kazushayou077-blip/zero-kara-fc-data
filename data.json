@@ -1,7 +1,7 @@
 {
  "day": 15,
  "members": 2255,
- "supportPoints": 4067000000,
+ "supportPoints": 4070000000,
  "stage": "桜丘FC戦まであと1日",
  "players": [
   {
@@ -12342,6 +12342,18 @@
    "name": "EITO",
    "username": "eito888s",
    "position": "GK",
+   "role": ""
+  },
+  {
+   "name": "りょぺ",
+   "username": "hamabe__minami__373",
+   "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "おはよう",
+   "username": "s.satd",
+   "position": "SB",
    "role": ""
   }
  ]
