@@ -1,7 +1,7 @@
 {
  "day": 15,
- "members": 2285,
- "supportPoints": 4198000000,
+ "members": 2290,
+ "supportPoints": 4232000000,
  "stage": "桜丘FC戦まであと1日",
  "players": [
   {
@@ -12564,6 +12564,30 @@
    "name": "髙橋　桜将",
    "username": "osuke.t214",
    "position": "CMF",
+   "role": ""
+  },
+  {
+   "name": "ha15_ru9",
+   "username": "ha15_ru9",
+   "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "mizu109696",
+   "username": "mizu109696",
+   "position": "GK",
+   "role": ""
+  },
+  {
+   "name": "taishi_socce2025",
+   "username": "taishi_socce2025",
+   "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "Togo6282st",
+   "username": "togo6282st",
+   "position": "SB",
    "role": ""
   }
  ]
