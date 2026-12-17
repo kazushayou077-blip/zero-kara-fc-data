@@ -1,7 +1,7 @@
 {
  "day": 15,
- "members": 2439,
- "supportPoints": 4764000000,
+ "members": 2444,
+ "supportPoints": 4777000000,
  "stage": "桜丘FC戦まであと1日",
  "players": [
   {
@@ -13368,6 +13368,12 @@
    "name": "harukirou",
    "username": "harukiro.34",
    "position": "GK",
+   "role": ""
+  },
+  {
+   "name": "mao",
+   "username": "4maoto10",
+   "position": "CB",
    "role": ""
   }
  ]
