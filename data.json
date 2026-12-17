@@ -1,6 +1,6 @@
 {
  "day": 15,
- "members": 2256,
+ "members": 2258,
  "supportPoints": 4077000000,
  "stage": "桜丘FC戦まであと1日",
  "players": [
@@ -12366,6 +12366,12 @@
    "name": "io._.ri1123",
    "username": "io._.ri1123",
    "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "mita74889",
+   "username": "mita74889",
+   "position": "CB",
    "role": ""
   }
  ]
