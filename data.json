@@ -1,7 +1,7 @@
 {
  "day": 15,
- "members": 2434,
- "supportPoints": 4733000000,
+ "members": 2438,
+ "supportPoints": 4756000000,
  "stage": "桜丘FC戦まであと1日",
  "players": [
   {
@@ -13326,6 +13326,42 @@
    "name": "とおる",
    "username": "toru0.505",
    "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "ひなと",
+   "username": "h1nato_wumg9",
+   "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "hirotofj1222",
+   "username": "hirotofj1222",
+   "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "ozawakei3",
+   "username": "ozawakei3",
+   "position": "CMF",
+   "role": ""
+  },
+  {
+   "name": "秋元",
+   "username": "qiuyuanguizi1",
+   "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "soooooooootaaaaa",
+   "username": "soooooooootaaaaa",
+   "position": "LMF",
+   "role": ""
+  },
+  {
+   "name": "嘉斗",
+   "username": "yokato_avispa",
+   "position": "RMF",
    "role": ""
   }
  ]
