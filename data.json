@@ -1,7 +1,7 @@
 {
  "day": 15,
- "members": 2262,
- "supportPoints": 4091000000,
+ "members": 2265,
+ "supportPoints": 4096000000,
  "stage": "桜丘FC戦まであと1日",
  "players": [
   {
@@ -12414,6 +12414,18 @@
    "name": "竜琉",
    "username": "ta._.tsuru2326",
    "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "taku.2013.0608",
+   "username": "taku.2013.0608",
+   "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "大城絢一",
+   "username": "xuanyidacheng",
+   "position": "CMF",
    "role": ""
   }
  ]
