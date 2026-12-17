@@ -1,7 +1,7 @@
 {
  "day": 15,
- "members": 2255,
- "supportPoints": 4073000000,
+ "members": 2256,
+ "supportPoints": 4075000000,
  "stage": "桜丘FC戦まであと1日",
  "players": [
   {
@@ -12360,6 +12360,12 @@
    "name": "hina__ta11__18",
    "username": "hina__ta11__18",
    "position": "CMF",
+   "role": ""
+  },
+  {
+   "name": "io._.ri1123",
+   "username": "io._.ri1123",
+   "position": "CF",
    "role": ""
   }
  ]
