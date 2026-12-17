@@ -1,7 +1,7 @@
 {
   "day": 16,
-  "members": 2459,
-  "supportPoints": 4823000000,
+  "members": 2464,
+  "supportPoints": 4844000000,
   "stage": "桜丘FC戦は今日",
   "players": [
     {
@@ -13512,6 +13512,24 @@
       "name": "1kedaharuto2525",
       "username": "1kedaharuto2525",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "𝖘𝖍𝖞𝖓𝖙𝖔",
+      "username": "tobi_syun",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "soorraa0422",
+      "username": "soorraa0422",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "kuu",
+      "username": "m_ku0311",
+      "position": "CF",
       "role": ""
     }
   ]
