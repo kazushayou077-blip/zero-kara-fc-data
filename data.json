@@ -1,7 +1,7 @@
 {
  "day": 15,
- "members": 2280,
- "supportPoints": 4122000000,
+ "members": 2287,
+ "supportPoints": 4151000000,
  "stage": "桜丘FC戦まであと1日",
  "players": [
   {
@@ -12534,6 +12534,30 @@
    "name": "REON.H",
    "username": "reon_h_0326",
    "position": "LMF",
+   "role": ""
+  },
+  {
+   "name": "えんた",
+   "username": "enta.6919771",
+   "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "陽稀",
+   "username": "k7h59www",
+   "position": "RMF",
+   "role": ""
+  },
+  {
+   "name": "Kanata.2015.S",
+   "username": "kanata.sakuma",
+   "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "MAX吉田",
+   "username": "maxyoshida72",
+   "position": "SB",
    "role": ""
   }
  ]
