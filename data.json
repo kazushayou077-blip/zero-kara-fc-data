@@ -1,7 +1,7 @@
 {
  "day": 15,
- "members": 2290,
- "supportPoints": 4232000000,
+ "members": 2299,
+ "supportPoints": 4292000000,
  "stage": "桜丘FC戦まであと1日",
  "players": [
   {
@@ -12588,6 +12588,120 @@
    "name": "Togo6282st",
    "username": "togo6282st",
    "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "Coke",
+   "username": "coketeru",
+   "position": "CMF",
+   "role": ""
+  },
+  {
+   "name": "岩井だーよ！",
+   "username": "iwai.banana",
+   "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "AIアニメ",
+   "username": "bear.1083500",
+   "position": "LMF",
+   "role": ""
+  },
+  {
+   "name": "sosuke.930",
+   "username": "sosuke.930",
+   "position": "RMF",
+   "role": ""
+  },
+  {
+   "name": "田中伶（小伶 - しゃおりん）",
+   "username": "rei_tanaka",
+   "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "はな",
+   "username": "hana0908998",
+   "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "みやび",
+   "username": "miyabi.myb",
+   "position": "CMF",
+   "role": ""
+  },
+  {
+   "name": "Lier Jolie",
+   "username": "yucchi127",
+   "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "琉輝",
+   "username": "k.ruki8.28",
+   "position": "GK",
+   "role": ""
+  },
+  {
+   "name": "キャンディ",
+   "username": "zhencheng242",
+   "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "jin_jin._.0330",
+   "username": "jin_jin._.0330",
+   "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "アストリア海軍大将",
+   "username": "astoria_kaiguntaisyou",
+   "position": "CMF",
+   "role": ""
+  },
+  {
+   "name": "minato",
+   "username": "mina03073",
+   "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "نويل",
+   "username": "xeru_8",
+   "position": "LMF",
+   "role": ""
+  },
+  {
+   "name": "山梨",
+   "username": "chatgap234",
+   "position": "RMF",
+   "role": ""
+  },
+  {
+   "name": "北野",
+   "username": "hinata.50.29",
+   "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "新也",
+   "username": "m.sinya23",
+   "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "にしがい",
+   "username": "hayato.nishigai",
+   "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "hnt",
+   "username": "hnt0729",
+   "position": "CMF",
    "role": ""
   }
  ]
