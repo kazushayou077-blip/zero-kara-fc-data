@@ -1,7 +1,7 @@
 {
  "day": 15,
- "members": 2272,
- "supportPoints": 4111000000,
+ "members": 2277,
+ "supportPoints": 4118000000,
  "stage": "桜丘FC戦まであと1日",
  "players": [
   {
@@ -12498,6 +12498,18 @@
    "name": "raito",
    "username": "sansoumai",
    "position": "CMF",
+   "role": ""
+  },
+  {
+   "name": "ふわ",
+   "username": "fuwa_2896",
+   "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "RYOUTARO",
+   "username": "ryoutaro0930",
+   "position": "CB",
    "role": ""
   }
  ]
