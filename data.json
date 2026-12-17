@@ -1,7 +1,7 @@
 {
   "day": 15,
-  "members": 2416,
-  "supportPoints": 4694000000,
+  "members": 2426,
+  "supportPoints": 4711000000,
   "stage": "桜丘FC戦まであと1日",
   "players": [
     {
@@ -13254,6 +13254,48 @@
       "name": "ちょろ",
       "username": "stxr.o_o25",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "kiyoka2013",
+      "username": "kiyoka2013",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "いくと",
+      "username": "kyuri_yade",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "nagi",
+      "username": "nagi6.22",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "高橋諒成",
+      "username": "ryosei1211",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "たくじ",
+      "username": "takuji0517",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "侑磨",
+      "username": "xx_boy218",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "yudai",
+      "username": "yu_bai814",
+      "position": "RMF",
       "role": ""
     }
   ]
