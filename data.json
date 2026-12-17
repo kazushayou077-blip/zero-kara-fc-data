@@ -1,7 +1,7 @@
 {
   "day": 16,
-  "members": 2464,
-  "supportPoints": 4844000000,
+  "members": 2468,
+  "supportPoints": 4857000000,
   "stage": "桜丘FC戦は今日",
   "players": [
     {
@@ -13530,6 +13530,24 @@
       "name": "kuu",
       "username": "m_ku0311",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "reinuosi",
+      "username": "reinuosi",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "いず",
+      "username": "izu0012",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "koyata",
+      "username": "koyata2014",
+      "position": "SB",
       "role": ""
     }
   ]
