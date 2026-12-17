@@ -1,7 +1,7 @@
 {
   "day": 16,
-  "members": 2478,
-  "supportPoints": 4876000000,
+  "members": 2490,
+  "supportPoints": 4908000000,
   "stage": "桜丘FC戦は今日",
   "players": [
     {
@@ -13572,6 +13572,66 @@
       "name": "出口大朗",
       "username": "tarodeguti",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "KOTARO",
+      "username": "kotaro1022x",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "ケイ",
+      "username": "keiki.ng",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "卵です",
+      "username": "luandesu7",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "ryu0402ma",
+      "username": "ryu0402ma",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "nmura0607",
+      "username": "nmura0607",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "おおが",
+      "username": "ooga_soccer0213",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "lrp9x_15",
+      "username": "lrp9x_15",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "にいた",
+      "username": "niita_3140",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "くちき",
+      "username": "kuchiiiiiiiiiiiiiiiiiiiiiiiiii",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "とうまですー",
+      "username": "pompom.puddng",
+      "position": "LMF",
       "role": ""
     }
   ]
