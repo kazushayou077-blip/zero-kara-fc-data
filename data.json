@@ -1,7 +1,7 @@
 {
  "day": 15,
  "members": 2258,
- "supportPoints": 4077000000,
+ "supportPoints": 4078000000,
  "stage": "桜丘FC戦まであと1日",
  "players": [
   {
@@ -12372,6 +12372,18 @@
    "name": "mita74889",
    "username": "mita74889",
    "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "RINA@Dance",
+   "username": "rina1125p",
+   "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "yonemaru_0221",
+   "username": "yonemaru_0221",
+   "position": "CMF",
    "role": ""
   }
  ]
