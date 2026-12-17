@@ -1,8 +1,8 @@
 {
-  "day": 15,
-  "members": 2447,
-  "supportPoints": 4792000000,
-  "stage": "桜丘FC戦まであと1日",
+  "day": 16,
+  "members": 2448,
+  "supportPoints": 4794000000,
+  "stage": "桜丘FC戦は今日",
   "players": [
     {
       "name": "Yu",
@@ -13392,6 +13392,18 @@
       "name": "yu.i_to9",
       "username": "yu.i_to9",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "yuga",
+      "username": "yuga68859",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "mita��",
+      "username": "mita74889",
+      "position": "CB",
       "role": ""
     }
   ]
