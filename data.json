@@ -1,7 +1,7 @@
 {
   "day": 16,
-  "members": 2454,
-  "supportPoints": 4807000000,
+  "members": 2455,
+  "supportPoints": 4808000000,
   "stage": "桜丘FC戦は今日",
   "players": [
     {
@@ -13464,6 +13464,12 @@
       "name": "takayudayo1020",
       "username": "takayudayo1020",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "なーんで",
+      "username": "nande5544",
+      "position": "GK",
       "role": ""
     }
   ]
