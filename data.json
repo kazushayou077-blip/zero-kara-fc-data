@@ -1,7 +1,7 @@
 {
   "day": 16,
   "members": 2454,
-  "supportPoints": 4806000000,
+  "supportPoints": 4807000000,
   "stage": "桜丘FC戦は今日",
   "players": [
     {
@@ -13458,6 +13458,12 @@
       "name": "明夢",
       "username": "a_mu.438",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "takayudayo1020",
+      "username": "takayudayo1020",
+      "position": "CF",
       "role": ""
     }
   ]
