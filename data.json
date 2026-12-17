@@ -1,7 +1,7 @@
 {
  "day": 15,
- "members": 2339,
- "supportPoints": 4449000000,
+ "members": 2353,
+ "supportPoints": 4474000000,
  "stage": "桜丘FC戦まであと1日",
  "players": [
   {
@@ -12942,6 +12942,42 @@
    "name": "あき",
    "username": "aki__xybg",
    "position": "GK",
+   "role": ""
+  },
+  {
+   "name": "大地",
+   "username": "d_k0602",
+   "position": "LMF",
+   "role": ""
+  },
+  {
+   "name": "龍之介",
+   "username": "h_ryu.14",
+   "position": "RMF",
+   "role": ""
+  },
+  {
+   "name": "鶴田  海月",
+   "username": "mizu_k1t",
+   "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "Miwa",
+   "username": "muumiwa0624",
+   "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "岡田空",
+   "username": "soraokada120912",
+   "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "sw_a1sl",
+   "username": "sw_a1sl",
+   "position": "CMF",
    "role": ""
   }
  ]
