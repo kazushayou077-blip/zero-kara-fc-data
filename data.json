@@ -1,7 +1,7 @@
 {
  "day": 15,
- "members": 2287,
- "supportPoints": 4151000000,
+ "members": 2285,
+ "supportPoints": 4198000000,
  "stage": "桜丘FC戦まであと1日",
  "players": [
   {
@@ -12558,6 +12558,12 @@
    "name": "MAX吉田",
    "username": "maxyoshida72",
    "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "髙橋　桜将",
+   "username": "osuke.t214",
+   "position": "CMF",
    "role": ""
   }
  ]
