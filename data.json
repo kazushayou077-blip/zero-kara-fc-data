@@ -1,7 +1,7 @@
 {
   "day": 16,
-  "members": 2448,
-  "supportPoints": 4794000000,
+  "members": 2450,
+  "supportPoints": 4795000000,
   "stage": "桜丘FC戦は今日",
   "players": [
     {
@@ -13398,6 +13398,12 @@
       "name": "yuga",
       "username": "yuga68859",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "あいる",
+      "username": "airu0_807",
+      "position": "CB",
       "role": ""
     }
   ]
