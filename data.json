@@ -1,7 +1,7 @@
 {
  "day": 15,
- "members": 2271,
- "supportPoints": 4107000000,
+ "members": 2272,
+ "supportPoints": 4111000000,
  "stage": "桜丘FC戦まであと1日",
  "players": [
   {
@@ -12486,6 +12486,24 @@
    "name": "shoutarou0313",
    "username": "shoutarou0313",
    "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "榎本颯天",
+   "username": "jiabensatian",
+   "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "raito",
+   "username": "sansoumai",
+   "position": "CMF",
+   "role": ""
+  },
+  {
+   "name": "mita��",
+   "username": "mita74889",
+   "position": "CF",
    "role": ""
   }
  ]
