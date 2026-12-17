@@ -1,6 +1,6 @@
 {
  "day": 15,
- "members": 2279,
+ "members": 2280,
  "supportPoints": 4122000000,
  "stage": "桜丘FC戦まであと1日",
  "players": [
@@ -12528,6 +12528,12 @@
    "name": "進藤　夕糸/Shindo Yuito",
    "username": "yuito.0634",
    "position": "GK",
+   "role": ""
+  },
+  {
+   "name": "REON.H",
+   "username": "reon_h_0326",
+   "position": "LMF",
    "role": ""
   }
  ]
