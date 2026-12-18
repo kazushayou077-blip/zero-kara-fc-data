@@ -1,7 +1,7 @@
 {
  "day": 17,
- "members": 2565,
- "supportPoints": 5268000000,
+ "members": 2567,
+ "supportPoints": 5269000000,
  "stage": "桜丘FC戦は今日",
  "players": [
   {
@@ -14172,6 +14172,18 @@
    "name": "髙須",
    "username": "imfangati1215",
    "position": "CMF",
+   "role": ""
+  },
+  {
+   "name": "よぉマイケル",
+   "username": "msd140613",
+   "position": "LMF",
+   "role": ""
+  },
+  {
+   "name": "Kazuki.21",
+   "username": "kazuki79581",
+   "position": "RMF",
    "role": ""
   }
  ]
