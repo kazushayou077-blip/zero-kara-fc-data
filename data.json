@@ -1,7 +1,7 @@
 {
  "day": 16,
- "members": 2560,
- "supportPoints": 5213000000,
+ "members": 2563,
+ "supportPoints": 5220000000,
  "stage": "桜丘FC戦は今日",
  "players": [
   {
@@ -14094,6 +14094,30 @@
    "name": "yume",
    "username": "yu.me7861",
    "position": "GK",
+   "role": ""
+  },
+  {
+   "name": "atsuto.kami",
+   "username": "atsuto.kami",
+   "position": "GK",
+   "role": ""
+  },
+  {
+   "name": "odani_3",
+   "username": "odani_3",
+   "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "佑樹",
+   "username": "youshu3317",
+   "position": "LMF",
+   "role": ""
+  },
+  {
+   "name": "Kᴀɪᴛᴏ Yᴀᴍᴀᴍᴏᴛᴏ",
+   "username": "kaitoooo_4848",
+   "position": "RMF",
    "role": ""
   }
  ]
