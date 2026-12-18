@@ -1,7 +1,7 @@
 {
  "day": 16,
- "members": 2559,
- "supportPoints": 5213000000,
+ "members": 2560,
+ "supportPoints": 5207000000,
  "stage": "桜丘FC戦は今日",
  "players": [
   {
@@ -14052,6 +14052,36 @@
    "name": "mita��",
    "username": "mita74889",
    "position": "RMF",
+   "role": ""
+  },
+  {
+   "name": "佐々木陽真（ささきはるま）",
+   "username": "harumaaa_.1210",
+   "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "hinatonakatani",
+   "username": "hinatonakatani",
+   "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "sa.yakagudetama0602",
+   "username": "sa.yakagudetama0602",
+   "position": "CMF",
+   "role": ""
+  },
+  {
+   "name": "suto.emi",
+   "username": "suto.emi",
+   "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "yume",
+   "username": "yu.me7861",
+   "position": "GK",
    "role": ""
   }
  ]
