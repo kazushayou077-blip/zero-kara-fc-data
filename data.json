@@ -1,7 +1,7 @@
 {
   "day": 16,
-  "members": 2523,
-  "supportPoints": 4979000000,
+  "members": 2525,
+  "supportPoints": 4987000000,
   "stage": "桜丘FC戦は今日",
   "players": [
     {
@@ -13824,6 +13824,18 @@
       "name": "seiya.NO.30",
       "username": "sei.4709",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "GO46",
+      "username": "s.go.pal.46",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "satomi",
+      "username": "satomi02810",
+      "position": "LMF",
       "role": ""
     }
   ]
