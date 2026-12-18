@@ -1,7 +1,7 @@
 {
  "day": 16,
- "members": 2554,
- "supportPoints": 5195000000,
+ "members": 2559,
+ "supportPoints": 5213000000,
  "stage": "桜丘FC戦は今日",
  "players": [
   {
@@ -14028,6 +14028,30 @@
    "name": "taro_karate_1128",
    "username": "taro_karate_1128",
    "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "Yuta",
+   "username": "yuta20140715",
+   "position": "CMF",
+   "role": ""
+  },
+  {
+   "name": "竹村　奈保子⁑",
+   "username": "nao___ikii",
+   "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "tensaiakkito",
+   "username": "tensaiakito",
+   "position": "LMF",
+   "role": ""
+  },
+  {
+   "name": "mita��",
+   "username": "mita74889",
+   "position": "RMF",
    "role": ""
   }
  ]
