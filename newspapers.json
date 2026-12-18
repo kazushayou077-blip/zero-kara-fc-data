@@ -1,0 +1,18 @@
+{
+  "papers": [
+    {
+      "no": 1,
+      "date": "2026-12-14",
+      "title": "第1号　初勝利特集",
+      "summary": "クラブ史上初の公式戦勝利を報じた創刊号。地区選抜の発表、第1節の結果、次節・桜丘FC戦の予告まで載った保存版。",
+      "image": "https://raw.githubusercontent.com/kazushayou077-blip/zero-kara-fc-data/main/assets/news/no1.jpg"
+    },
+    {
+      "no": 3,
+      "date": "2026-12-18",
+      "title": "第3号　開幕2連勝特集",
+      "summary": "桜丘FCを3-1で下して開幕2連勝。トマトマトの劇的FK、ハーフタイムの逆サイド攻略、岩城豪のダブルハットトリックと首位争いの行方まで載った号。",
+      "image": "https://raw.githubusercontent.com/kazushayou077-blip/zero-kara-fc-data/main/assets/news/no3.png"
+    }
+  ]
+}
