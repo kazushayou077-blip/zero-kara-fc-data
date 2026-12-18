@@ -1,7 +1,7 @@
 {
  "day": 16,
- "members": 2546,
- "supportPoints": 5030000000,
+ "members": 2549,
+ "supportPoints": 5033000000,
  "stage": "桜丘FC戦は今日",
  "players": [
   {
@@ -13950,6 +13950,24 @@
    "name": "th",
    "username": "thhide_1213",
    "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "あやまでよ",
+   "username": "zhifeizhonggen",
+   "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "aixiang448",
+   "username": "aixiang448",
+   "position": "CMF",
+   "role": ""
+  },
+  {
+   "name": "manato.h.19",
+   "username": "manato.h.19",
+   "position": "GK",
    "role": ""
   }
  ]
