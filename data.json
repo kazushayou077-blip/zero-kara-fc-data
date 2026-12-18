@@ -1,7 +1,7 @@
 {
  "day": 16,
- "members": 2564,
- "supportPoints": 5224000000,
+ "members": 2563,
+ "supportPoints": 5231000000,
  "stage": "桜丘FC戦は今日",
  "players": [
   {
@@ -14130,6 +14130,30 @@
    "name": "keisuke.8949",
    "username": "keisuke.8949",
    "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "DAN",
+   "username": "dan122ddaann",
+   "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "jinjin18jin",
+   "username": "jinjin18jin",
+   "position": "CMF",
+   "role": ""
+  },
+  {
+   "name": "kosuke",
+   "username": "kosu_ke0918",
+   "position": "GK",
+   "role": ""
+  },
+  {
+   "name": "rihito0426",
+   "username": "rihito0426",
+   "position": "CF",
    "role": ""
   }
  ]
