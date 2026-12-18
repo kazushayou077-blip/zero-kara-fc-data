@@ -1,7 +1,7 @@
 {
  "day": 16,
- "members": 2529,
- "supportPoints": 4996000000,
+ "members": 2537,
+ "supportPoints": 5003000000,
  "stage": "桜丘FC戦は今日",
  "players": [
   {
@@ -13860,6 +13860,18 @@
    "name": "T a i g a",
    "username": "taiga_11.13",
    "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "Gou",
+   "username": "gou05022025",
+   "position": "CMF",
+   "role": ""
+  },
+  {
+   "name": "ピーマン& 岸",
+   "username": "tappitakahiro",
+   "position": "CF",
    "role": ""
   }
  ]
