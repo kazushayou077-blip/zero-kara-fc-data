@@ -1,7 +1,7 @@
 {
   "day": 17,
-  "members": 2569,
-  "supportPoints": 5273000000,
+  "members": 2570,
+  "supportPoints": 5286000000,
   "stage": "桜丘FC戦は今日",
   "players": [
     {
@@ -14202,6 +14202,12 @@
       "name": "莉奈",
       "username": "rina.5306158",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "i.kai721htfc89",
+      "username": "i.kai721htfc89",
+      "position": "CMF",
       "role": ""
     }
   ]
