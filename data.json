@@ -1,7 +1,7 @@
 {
   "day": 16,
-  "members": 2496,
-  "supportPoints": 4924000000,
+  "members": 2495,
+  "supportPoints": 4926000000,
   "stage": "桜丘FC戦は今日",
   "players": [
     {
@@ -13698,6 +13698,12 @@
       "name": "taeyang__0624",
       "username": "taeyang__0624",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "syuto9623.soccer",
+      "username": "syuto9623.soccer",
+      "position": "RMF",
       "role": ""
     }
   ]
