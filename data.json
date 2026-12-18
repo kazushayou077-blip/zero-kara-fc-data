@@ -1,7 +1,7 @@
 {
  "day": 16,
- "members": 2564,
- "supportPoints": 5234000000,
+ "members": 2565,
+ "supportPoints": 5238000000,
  "stage": "桜丘FC戦は今日",
  "players": [
   {
@@ -14154,6 +14154,12 @@
    "name": "rihito0426",
    "username": "rihito0426",
    "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "謙仁",
+   "username": "k_k.tom",
+   "position": "CB",
    "role": ""
   }
  ]
