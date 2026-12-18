@@ -1,7 +1,7 @@
 {
  "day": 16,
- "members": 2552,
- "supportPoints": 5182000000,
+ "members": 2554,
+ "supportPoints": 5195000000,
  "stage": "桜丘FC戦は今日",
  "players": [
   {
@@ -14016,6 +14016,18 @@
    "name": "keisuke727009",
    "username": "keisuke727009",
    "position": "GK",
+   "role": ""
+  },
+  {
+   "name": "otegami_otodoke",
+   "username": "otegami_otodoke",
+   "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "taro_karate_1128",
+   "username": "taro_karate_1128",
+   "position": "SB",
    "role": ""
   }
  ]
