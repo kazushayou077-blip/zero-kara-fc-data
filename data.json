@@ -1,7 +1,7 @@
 {
   "day": 16,
   "members": 2507,
-  "supportPoints": 4942000000,
+  "supportPoints": 4949000000,
   "stage": "桜丘FC戦は今日",
   "players": [
     {
@@ -13740,6 +13740,12 @@
       "name": "けいじゅ",
       "username": "keiju.0704",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "Nayuta",
+      "username": "nayuta.azm",
+      "position": "CB",
       "role": ""
     }
   ]
