@@ -1,7 +1,7 @@
 {
  "day": 16,
  "members": 2549,
- "supportPoints": 5033000000,
+ "supportPoints": 5060000000,
  "stage": "桜丘FC戦は今日",
  "players": [
   {
@@ -13968,6 +13968,12 @@
    "name": "manato.h.19",
    "username": "manato.h.19",
    "position": "GK",
+   "role": ""
+  },
+  {
+   "name": "kenyu",
+   "username": "kenyu0601",
+   "position": "CF",
    "role": ""
   }
  ]
