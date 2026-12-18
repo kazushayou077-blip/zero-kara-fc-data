@@ -1,7 +1,7 @@
 {
  "day": 16,
- "members": 2563,
- "supportPoints": 5220000000,
+ "members": 2564,
+ "supportPoints": 5224000000,
  "stage": "桜丘FC戦は今日",
  "players": [
   {
@@ -14118,6 +14118,18 @@
    "name": "Kᴀɪᴛᴏ Yᴀᴍᴀᴍᴏᴛᴏ",
    "username": "kaitoooo_4848",
    "position": "RMF",
+   "role": ""
+  },
+  {
+   "name": "Eita",
+   "username": "ei._ta31",
+   "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "keisuke.8949",
+   "username": "keisuke.8949",
+   "position": "CB",
    "role": ""
   }
  ]
