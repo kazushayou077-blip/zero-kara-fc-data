@@ -1,6 +1,6 @@
 {
  "day": 17,
- "members": 2564,
+ "members": 2565,
  "supportPoints": 5268000000,
  "stage": "桜丘FC戦は今日",
  "players": [
@@ -14166,6 +14166,12 @@
    "name": "BHF",
    "username": "kaipei20",
    "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "髙須",
+   "username": "imfangati1215",
+   "position": "CMF",
    "role": ""
   }
  ]
