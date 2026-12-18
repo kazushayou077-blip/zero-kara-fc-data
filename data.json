@@ -1,6 +1,6 @@
 {
  "day": 17,
- "members": 2566,
+ "members": 2567,
  "supportPoints": 5251000000,
  "stage": "桜丘FC戦は今日",
  "players": [
@@ -14160,6 +14160,12 @@
    "name": "謙仁",
    "username": "k_k.tom",
    "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "BHF",
+   "username": "kaipei20",
+   "position": "SB",
    "role": ""
   }
  ]
