@@ -1,7 +1,7 @@
 {
   "day": 16,
-  "members": 2508,
-  "supportPoints": 4953000000,
+  "members": 2513,
+  "supportPoints": 4957000000,
   "stage": "桜丘FC戦は今日",
   "players": [
     {
@@ -13758,6 +13758,18 @@
       "name": "くまたん",
       "username": "ryrs3128118",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "高橋慶人",
+      "username": "keito.takahashi6",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "あんな",
+      "username": "155_.anna",
+      "position": "CF",
       "role": ""
     }
   ]
