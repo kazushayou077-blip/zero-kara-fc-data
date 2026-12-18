@@ -1,7 +1,7 @@
 {
   "day": 16,
-  "members": 2513,
-  "supportPoints": 4957000000,
+  "members": 2515,
+  "supportPoints": 4963000000,
   "stage": "桜丘FC戦は今日",
   "players": [
     {
@@ -13770,6 +13770,18 @@
       "name": "あんな",
       "username": "155_.anna",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "まほりーぬ",
+      "username": "mahoriiiiinu",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "marumaru",
+      "username": "mamaru82671",
+      "position": "GK",
       "role": ""
     }
   ]
