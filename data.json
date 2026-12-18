@@ -1,7 +1,7 @@
 {
  "day": 16,
- "members": 2537,
- "supportPoints": 5003000000,
+ "members": 2538,
+ "supportPoints": 5011000000,
  "stage": "桜丘FC戦は今日",
  "players": [
   {
@@ -13872,6 +13872,30 @@
    "name": "ピーマン& 岸",
    "username": "tappitakahiro",
    "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "ariyoshi925",
+   "username": "ariyoshi925",
+   "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "ちかげです",
+   "username": "chinkangen21",
+   "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "えいじょう",
+   "username": "eitarou_jyoutarou",
+   "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "re_n0914",
+   "username": "i.ren.53",
+   "position": "CMF",
    "role": ""
   }
  ]
