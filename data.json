@@ -1,7 +1,7 @@
 {
  "day": 17,
- "members": 2584,
- "supportPoints": 5327000000,
+ "members": 2585,
+ "supportPoints": 5333000000,
  "stage": "桜丘FC戦は今日",
  "players": [
   {
@@ -14310,6 +14310,12 @@
    "name": "響也",
    "username": "today_.8888",
    "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "yus03100310",
+   "username": "yus03100310",
+   "position": "LMF",
    "role": ""
   }
  ]
