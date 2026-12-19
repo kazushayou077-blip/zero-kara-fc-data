@@ -1,7 +1,7 @@
 {
  "day": 17,
- "members": 2602,
- "supportPoints": 5432000000,
+ "members": 2601,
+ "supportPoints": 5444000000,
  "stage": "港南アスレティック戦まであと5日",
  "players": [
   {
@@ -14466,6 +14466,12 @@
    "name": "たかゆき",
    "username": "tk_.1018",
    "position": "RMF",
+   "role": ""
+  },
+  {
+   "name": "koma1_118",
+   "username": "ixom_17",
+   "position": "CB",
    "role": ""
   }
  ]
