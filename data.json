@@ -1,7 +1,7 @@
 {
  "day": 17,
- "members": 2583,
- "supportPoints": 5324000000,
+ "members": 2584,
+ "supportPoints": 5327000000,
  "stage": "桜丘FC戦は今日",
  "players": [
   {
@@ -14298,6 +14298,18 @@
    "name": "yuzzzzzz",
    "username": "mitubisi653214",
    "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "Lidz90",
+   "username": "tomo90w",
+   "position": "CMF",
+   "role": ""
+  },
+  {
+   "name": "響也",
+   "username": "today_.8888",
+   "position": "CF",
    "role": ""
   }
  ]
