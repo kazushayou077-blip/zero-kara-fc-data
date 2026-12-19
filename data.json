@@ -1,7 +1,7 @@
 {
  "day": 17,
  "members": 2571,
- "supportPoints": 5292000000,
+ "supportPoints": 5296000000,
  "stage": "桜丘FC戦は今日",
  "players": [
   {
@@ -14220,6 +14220,12 @@
    "name": "rikuton175210",
    "username": "rikuton175210",
    "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "梶原空翔",
+   "username": "kuto_kajiwara",
+   "position": "CB",
    "role": ""
   }
  ]
