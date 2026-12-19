@@ -1,7 +1,7 @@
 {
   "day": 17,
-  "members": 2573,
-  "supportPoints": 5304000000,
+  "members": 2572,
+  "supportPoints": 5305000000,
   "stage": "桜丘FC戦は今日",
   "players": [
     {
@@ -14232,6 +14232,18 @@
       "name": "itsuki._.66666666666666",
       "username": "itsuki._.66666666666666",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "あきひろ",
+      "username": "ak_h1r023",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "らいと",
+      "username": "rait_o728",
+      "position": "LMF",
       "role": ""
     }
   ]
