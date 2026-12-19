@@ -1,7 +1,7 @@
 {
  "day": 17,
- "members": 2591,
- "supportPoints": 5377000000,
+ "members": 2592,
+ "supportPoints": 5379000000,
  "stage": "港南アスレティック戦まであと5日",
  "players": [
   {
@@ -14364,6 +14364,12 @@
    "name": "aka@0118",
    "username": "hiro.aki1100",
    "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "蘭飛",
+   "username": "raaanto924",
+   "position": "SB",
    "role": ""
   }
  ]
