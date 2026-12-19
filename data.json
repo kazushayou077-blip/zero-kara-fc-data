@@ -1,7 +1,7 @@
 {
   "day": 17,
-  "members": 2599,
-  "supportPoints": 5485000000,
+  "members": 2601,
+  "supportPoints": 5492000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -14484,6 +14484,24 @@
       "name": "kotaro.nawa.10⚽️",
       "username": "kotakotaro.n",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "いちは",
+      "username": "ichiha931",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ハヤト",
+      "username": "hayato32857",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "kaito0218.08",
+      "username": "kaito0218.08",
+      "position": "CB",
       "role": ""
     }
   ]
