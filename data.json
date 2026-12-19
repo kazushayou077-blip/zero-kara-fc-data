@@ -1,7 +1,7 @@
 {
   "day": 17,
-  "members": 2588,
-  "supportPoints": 5351000000,
+  "members": 2589,
+  "supportPoints": 5371000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -14328,6 +14328,18 @@
       "name": "_taku3nini",
       "username": "_taku3nini",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "さとる",
+      "username": "08sato20",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "torikabuto_o",
+      "username": "torikabuto_o",
+      "position": "SB",
       "role": ""
     }
   ]
