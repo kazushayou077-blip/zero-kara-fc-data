@@ -1,7 +1,7 @@
 {
  "day": 18,
  "members": 2607,
- "supportPoints": 5617000000,
+ "supportPoints": 5623000000,
  "stage": "港南アスレティック戦まであと5日",
  "players": [
   {
@@ -14616,6 +14616,12 @@
    "name": "とき",
    "username": "tok.i00000",
    "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "琥温",
+   "username": "kuon_.0404",
+   "position": "CMF",
    "role": ""
   }
  ]
