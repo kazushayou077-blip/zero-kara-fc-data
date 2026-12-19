@@ -1,6 +1,6 @@
 {
   "day": 17,
-  "members": 2581,
+  "members": 2582,
   "supportPoints": 5321000000,
   "stage": "桜丘FC戦は今日",
   "players": [
@@ -14286,6 +14286,12 @@
       "name": "百田　晴信",
       "username": "harunobu0907",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "キムダン",
+      "username": "mucunnuanshilang",
+      "position": "CB",
       "role": ""
     }
   ]
