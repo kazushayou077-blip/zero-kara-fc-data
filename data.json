@@ -1,7 +1,7 @@
 {
  "day": 17,
- "members": 2574,
- "supportPoints": 5306000000,
+ "members": 2576,
+ "supportPoints": 5311000000,
  "stage": "桜丘FC戦は今日",
  "players": [
   {
@@ -14244,6 +14244,24 @@
    "name": "らいと",
    "username": "rait_o728",
    "position": "LMF",
+   "role": ""
+  },
+  {
+   "name": "2013.0519.1322",
+   "username": "2013.0519.1322",
+   "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "KK",
+   "username": "kirara555555",
+   "position": "RMF",
+   "role": ""
+  },
+  {
+   "name": "たけべ",
+   "username": "takenokknoko",
+   "position": "GK",
    "role": ""
   }
  ]
