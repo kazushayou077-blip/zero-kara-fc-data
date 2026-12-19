@@ -1,7 +1,7 @@
 {
   "day": 17,
-  "members": 2594,
-  "supportPoints": 5389000000,
+  "members": 2595,
+  "supportPoints": 5390000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -14412,6 +14412,12 @@
       "name": "ただし",
       "username": "ajgptatpwajqt254178",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ayu_mu1088",
+      "username": "ayu_mu1088",
+      "position": "CMF",
       "role": ""
     }
   ]
