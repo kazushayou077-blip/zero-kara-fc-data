@@ -1,7 +1,7 @@
 {
   "day": 17,
-  "members": 2606,
-  "supportPoints": 5533000000,
+  "members": 2598,
+  "supportPoints": 5540000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -14526,6 +14526,18 @@
       "name": "ユイティーマン",
       "username": "yuitye_mann",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "otafc12ban",
+      "username": "otafc12ban",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "ゆい",
+      "username": "41.hayasi",
+      "position": "CB",
       "role": ""
     }
   ]
