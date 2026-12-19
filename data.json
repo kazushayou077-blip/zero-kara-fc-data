@@ -1,6 +1,6 @@
 {
   "day": 17,
-  "members": 2588,
+  "members": 2589,
   "supportPoints": 5372000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
@@ -14346,6 +14346,12 @@
       "name": "ta1ch1.62",
       "username": "ta1ch1.62",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "みちと",
+      "username": "3m_rti._0",
+      "position": "CF",
       "role": ""
     }
   ]
