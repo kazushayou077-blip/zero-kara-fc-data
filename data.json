@@ -1,7 +1,7 @@
 {
   "day": 17,
-  "members": 2603,
-  "supportPoints": 5507000000,
+  "members": 2605,
+  "supportPoints": 5512000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -14514,6 +14514,18 @@
       "name": "律希",
       "username": "r81_727",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "かなめ",
+      "username": "kanam_essi",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ユイティーマン",
+      "username": "yuitye_mann",
+      "position": "LMF",
       "role": ""
     }
   ]
