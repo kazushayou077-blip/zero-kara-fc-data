@@ -1,7 +1,7 @@
 {
  "day": 17,
- "members": 2576,
- "supportPoints": 5311000000,
+ "members": 2580,
+ "supportPoints": 5316000000,
  "stage": "桜丘FC戦は今日",
  "players": [
   {
@@ -14262,6 +14262,24 @@
    "name": "たけべ",
    "username": "takenokknoko",
    "position": "GK",
+   "role": ""
+  },
+  {
+   "name": "豚のピーちゃん(空斗)",
+   "username": "butanopiichan",
+   "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "陸斗",
+   "username": "rixx1ku217",
+   "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "shun0830.14",
+   "username": "shun0830.14",
+   "position": "CMF",
    "role": ""
   }
  ]
