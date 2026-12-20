@@ -1,7 +1,7 @@
 {
   "day": 18,
-  "members": 2619,
-  "supportPoints": 5684000000,
+  "members": 2621,
+  "supportPoints": 5690000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -14748,6 +14748,12 @@
       "name": "i.naru7",
       "username": "i.naru7",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "Yuma",
+      "username": "youkosasaisasai",
+      "position": "SB",
       "role": ""
     }
   ]
