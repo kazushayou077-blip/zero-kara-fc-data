@@ -1,7 +1,7 @@
 {
  "day": 18,
- "members": 2625,
- "supportPoints": 5704000000,
+ "members": 2628,
+ "supportPoints": 5712000000,
  "stage": "港南アスレティック戦まであと5日",
  "players": [
   {
@@ -14796,6 +14796,18 @@
    "name": "konmaru123",
    "username": "konmaru123",
    "position": "LMF",
+   "role": ""
+  },
+  {
+   "name": "もり",
+   "username": "c7e3s",
+   "position": "RMF",
+   "role": ""
+  },
+  {
+   "name": "kaikun15223",
+   "username": "kaikun15223",
+   "position": "GK",
    "role": ""
   }
  ]
