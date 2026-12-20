@@ -1,7 +1,7 @@
 {
   "day": 18,
-  "members": 2621,
-  "supportPoints": 5690000000,
+  "members": 2622,
+  "supportPoints": 5695000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -14754,6 +14754,18 @@
       "name": "Yuma",
       "username": "youkosasaisasai",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "三村海瑠",
+      "username": "kylemimura",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "2yaaaaaaa_",
+      "username": "2yaaaaaaa_",
+      "position": "CF",
       "role": ""
     }
   ]
