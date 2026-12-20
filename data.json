@@ -1,7 +1,7 @@
 {
   "day": 19,
-  "members": 2679,
-  "supportPoints": 6061000000,
+  "members": 2680,
+  "supportPoints": 6062000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -15629,6 +15629,12 @@
       "name": "r.y_8744",
       "username": "r.y_8744",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "fcg_love",
+      "username": "fcg_love",
+      "position": "CMF",
       "role": ""
     }
   ]
