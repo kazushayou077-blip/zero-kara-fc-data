@@ -1,7 +1,7 @@
 {
   "day": 18,
-  "members": 2614,
-  "supportPoints": 5672000000,
+  "members": 2617,
+  "supportPoints": 5677000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -14712,6 +14712,24 @@
       "name": "えだまめ",
       "username": "pride.of.tricolore.marinos",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "鉄羅",
+      "username": "daisuke_oorer_",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "2shum17",
+      "username": "s2h1nn7a",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "Kya22",
+      "username": "kya34597",
+      "position": "CF",
       "role": ""
     }
   ]
