@@ -1,7 +1,7 @@
 {
   "day": 19,
   "members": 2679,
-  "supportPoints": 6077000000,
+  "supportPoints": 6084000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -15671,6 +15671,12 @@
       "name": "shota49061",
       "username": "shota49061",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "神谷 正史",
+      "username": "masashi8553",
+      "position": "CMF",
       "role": ""
     }
   ]
