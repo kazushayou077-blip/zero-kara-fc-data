@@ -1,7 +1,7 @@
 {
   "day": 18,
   "members": 2679,
-  "supportPoints": 6050000000,
+  "supportPoints": 6053000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -15599,6 +15599,18 @@
       "name": "海吏",
       "username": "kairihigasi",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "h.itsuki0531",
+      "username": "h.itsuki0531",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "ゆ○り",
+      "username": "yuri734041",
+      "position": "CF",
       "role": ""
     }
   ]
