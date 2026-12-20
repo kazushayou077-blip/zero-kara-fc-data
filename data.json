@@ -1,7 +1,7 @@
 {
   "day": 19,
-  "members": 2682,
-  "supportPoints": 6094000000,
+  "members": 2684,
+  "supportPoints": 6098000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -15707,6 +15707,18 @@
       "name": "ainouke0656",
       "username": "ainouke0656",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "佐藤れお",
+      "username": "reoresato1215",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "hiroki06260",
+      "username": "hiroki06260",
+      "position": "CF",
       "role": ""
     }
   ]
