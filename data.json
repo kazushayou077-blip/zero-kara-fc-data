@@ -1,7 +1,7 @@
 {
   "day": 18,
   "members": 2679,
-  "supportPoints": 6045000000,
+  "supportPoints": 6050000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -15587,6 +15587,18 @@
       "name": "228miyasoa",
       "username": "228miyasoa",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "森山秀一",
+      "username": "moriyama38m",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "海吏",
+      "username": "kairihigasi",
+      "position": "SB",
       "role": ""
     }
   ]
