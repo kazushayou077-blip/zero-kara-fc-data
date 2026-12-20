@@ -1,7 +1,7 @@
 {
   "day": 19,
-  "members": 2681,
-  "supportPoints": 6092000000,
+  "members": 2682,
+  "supportPoints": 6094000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -15701,6 +15701,12 @@
       "name": "yuuchiyan8628",
       "username": "yuuchiyan8628",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "ainouke0656",
+      "username": "ainouke0656",
+      "position": "CMF",
       "role": ""
     }
   ]
