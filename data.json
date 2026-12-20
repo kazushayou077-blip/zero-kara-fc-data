@@ -1,7 +1,7 @@
 {
  "day": 18,
- "members": 2648,
- "supportPoints": 5877000000,
+ "members": 2651,
+ "supportPoints": 5898000000,
  "stage": "港南アスレティック戦まであと5日",
  "players": [
   {
@@ -15029,6 +15029,36 @@
   {
    "name": "見るだけ",
    "username": "tais.ei03150",
+   "position": "CMF",
+   "role": ""
+  },
+  {
+   "name": "hrt83gram",
+   "username": "hrt83gram",
+   "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "k.ryotaaaaa",
+   "username": "k.ryotaaaaa",
+   "position": "GK",
+   "role": ""
+  },
+  {
+   "name": "mitu._.ai",
+   "username": "mitu._.ai",
+   "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "れんせい",
+   "username": "rensei66",
+   "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "ショレ",
+   "username": "scholzredshrt",
    "position": "CMF",
    "role": ""
   }
