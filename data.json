@@ -1,7 +1,7 @@
 {
   "day": 18,
-  "members": 2610,
-  "supportPoints": 5659000000,
+  "members": 2609,
+  "supportPoints": 5660000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -14670,6 +14670,12 @@
       "name": "たい",
       "username": "1n3ol.__",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "𝑴𝒐𝒎𝒐𝒌𝒂",
+      "username": "m_kys14578",
+      "position": "CB",
       "role": ""
     }
   ]
