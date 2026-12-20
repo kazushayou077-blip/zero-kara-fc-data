@@ -1,7 +1,7 @@
 {
   "day": 18,
-  "members": 2631,
-  "supportPoints": 5720000000,
+  "members": 2632,
+  "supportPoints": 5722000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -14838,6 +14838,18 @@
       "name": "ひびびのびたろう",
       "username": "hibibinobitarou",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "taiemi619",
+      "username": "taiemi619",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "おぱんちゅうさぎ二号",
+      "username": "ao1_0314",
+      "position": "SB",
       "role": ""
     }
   ]
