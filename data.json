@@ -1,7 +1,7 @@
 {
   "day": 18,
-  "members": 2612,
-  "supportPoints": 5668000000,
+  "members": 2614,
+  "supportPoints": 5672000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -14700,6 +14700,18 @@
       "name": "kuronekoo0425",
       "username": "kuronekoo0425",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "hiruta",
+      "username": "hiruta.1020",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "えだまめ",
+      "username": "pride.of.tricolore.marinos",
+      "position": "SB",
       "role": ""
     }
   ]
