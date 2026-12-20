@@ -1,7 +1,7 @@
 {
   "day": 18,
   "members": 2678,
-  "supportPoints": 6056000000,
+  "supportPoints": 6059000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -15617,6 +15617,12 @@
       "name": "takeko11_29",
       "username": "takeko11_29",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "yuto376",
+      "username": "yuuto4271",
+      "position": "CB",
       "role": ""
     }
   ]
