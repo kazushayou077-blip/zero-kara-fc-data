@@ -1,6 +1,6 @@
 {
   "day": 18,
-  "members": 2631,
+  "members": 2632,
   "supportPoints": 5720000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
@@ -14831,6 +14831,12 @@
     {
       "name": "yuito11298",
       "username": "yuito11298",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "ひびびのびたろう",
+      "username": "hibibinobitarou",
       "position": "CF",
       "role": ""
     }
