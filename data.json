@@ -1,7 +1,7 @@
 {
   "day": 18,
-  "members": 2677,
-  "supportPoints": 6040000000,
+  "members": 2678,
+  "supportPoints": 6043000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -15569,6 +15569,12 @@
       "name": "nemo.ou50",
       "username": "nemo.ou50",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "野邑蒼介",
+      "username": "sous.k0201",
+      "position": "LMF",
       "role": ""
     }
   ]
