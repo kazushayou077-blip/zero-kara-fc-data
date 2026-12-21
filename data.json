@@ -1,7 +1,7 @@
 {
   "day": 19,
-  "members": 2728,
-  "supportPoints": 6279000000,
+  "members": 2730,
+  "supportPoints": 6299000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -16061,6 +16061,30 @@
       "name": "k.z.",
       "username": "k.z.1203",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "ren13.33_",
+      "username": "ren13.33_",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "ryuto",
+      "username": "ryuto4073",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "てるあき",
+      "username": "teruaki4762",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "penguin.1817429",
+      "username": "penguin.1817429",
+      "position": "CMF",
       "role": ""
     }
   ]
