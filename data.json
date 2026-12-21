@@ -1,7 +1,7 @@
 {
   "day": 19,
-  "members": 2715,
-  "supportPoints": 6174000000,
+  "members": 2718,
+  "supportPoints": 6177000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -15965,6 +15965,24 @@
       "name": "RIKUTO22",
       "username": "rikuto22158",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "saku04110517",
+      "username": "saku04110517",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "tomiko",
+      "username": "rich.tomi0830",
+      "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "genton_suuu",
+      "username": "genton_suuu",
+      "position": "LMF",
       "role": ""
     }
   ]
