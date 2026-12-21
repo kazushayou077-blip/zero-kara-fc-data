@@ -1,7 +1,7 @@
 {
   "day": 19,
-  "members": 2688,
-  "supportPoints": 6115000000,
+  "members": 2689,
+  "supportPoints": 6116000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -15779,6 +15779,12 @@
       "name": "ano.tora_",
       "username": "ano.tora_",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "matud1018",
+      "username": "matud1018",
+      "position": "LMF",
       "role": ""
     }
   ]
