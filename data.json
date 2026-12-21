@@ -1,7 +1,7 @@
 {
   "day": 19,
-  "members": 2704,
-  "supportPoints": 6149000000,
+  "members": 2706,
+  "supportPoints": 6152000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -15887,6 +15887,18 @@
       "name": "Tan Jun Yang",
       "username": "jaywhy_jy1108",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "怜生",
+      "username": "r30.xo",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "たつき",
+      "username": "tatsukingu0921",
+      "position": "CB",
       "role": ""
     }
   ]
