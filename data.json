@@ -1,7 +1,7 @@
 {
   "day": 19,
   "members": 2689,
-  "supportPoints": 6118000000,
+  "supportPoints": 6120000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -15791,6 +15791,12 @@
       "name": "__likq",
       "username": "__likq",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "亀田 安澄",
+      "username": "k.asu_5",
+      "position": "CB",
       "role": ""
     }
   ]
