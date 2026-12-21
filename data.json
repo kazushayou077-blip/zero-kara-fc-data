@@ -1,7 +1,7 @@
 {
  "day": 19,
  "members": 2721,
- "supportPoints": 6209000000,
+ "supportPoints": 6227000000,
  "stage": "港南アスレティック戦まであと5日",
  "players": [
   {
@@ -16025,6 +16025,12 @@
    "name": "zumi_235",
    "username": "zumi_235",
    "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "_xllsz_",
+   "username": "_xllsz_",
+   "position": "CB",
    "role": ""
   }
  ]
