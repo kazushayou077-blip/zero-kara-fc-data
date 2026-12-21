@@ -1,7 +1,7 @@
 {
   "day": 19,
-  "members": 2730,
-  "supportPoints": 6315000000,
+  "members": 2732,
+  "supportPoints": 6319000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -16103,6 +16103,18 @@
       "name": "rumi☆taguchi",
       "username": "rumisato0724",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "えいすけ",
+      "username": "eisuke2",
+      "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "yume809012345678910",
+      "username": "yume809012345678910",
+      "position": "CMF",
       "role": ""
     }
   ]
