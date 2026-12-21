@@ -1,7 +1,7 @@
 {
   "day": 19,
   "members": 2730,
-  "supportPoints": 6307000000,
+  "supportPoints": 6315000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -16097,6 +16097,12 @@
       "name": "𝓜𝓲𝔃𝓾𝓴𝓲",
       "username": "mizuki99152",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "rumi☆taguchi",
+      "username": "rumisato0724",
+      "position": "CB",
       "role": ""
     }
   ]
