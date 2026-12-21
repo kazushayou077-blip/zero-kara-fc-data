@@ -1,7 +1,7 @@
 {
   "day": 20,
-  "members": 2730,
-  "supportPoints": 6384000000,
+  "members": 2732,
+  "supportPoints": 6386000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -16175,6 +16175,12 @@
       "name": "TATSUKI",
       "username": "ttk0706",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "kurutowa89",
+      "username": "kurutowa89",
+      "position": "SB",
       "role": ""
     }
   ]
