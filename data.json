@@ -1,6 +1,6 @@
 {
   "day": 19,
-  "members": 2729,
+  "members": 2730,
   "supportPoints": 6376000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
@@ -16157,6 +16157,12 @@
       "name": "hoso_syun1115",
       "username": "hoso_syun1115",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "rimasepa",
+      "username": "rimasepa",
+      "position": "CF",
       "role": ""
     }
   ]
