@@ -1,7 +1,7 @@
 {
   "day": 19,
   "members": 2688,
-  "supportPoints": 6112000000,
+  "supportPoints": 6113000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -15773,6 +15773,12 @@
       "name": "yvngtakato",
       "username": "yvngtakato",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "ano.tora_",
+      "username": "ano.tora_",
+      "position": "CF",
       "role": ""
     }
   ]
