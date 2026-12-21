@@ -1,7 +1,7 @@
 {
   "day": 19,
-  "members": 2698,
-  "supportPoints": 6135000000,
+  "members": 2701,
+  "supportPoints": 6138000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -15844,6 +15844,24 @@
     {
       "name": "山本 舜",
       "username": "ikueishun11",
+      "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "kou05taro14",
+      "username": "kou05taro14",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "あやま",
+      "username": "zhonggenlongzhijie6",
+      "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "しょうや",
+      "username": "shouya751",
       "position": "CF",
       "role": ""
     }
