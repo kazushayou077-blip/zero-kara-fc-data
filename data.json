@@ -1,7 +1,7 @@
 {
   "day": 19,
   "members": 2686,
-  "supportPoints": 6105000000,
+  "supportPoints": 6106000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -15737,6 +15737,12 @@
       "name": "ニコ 仁",
       "username": "hi02282024",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "takuma",
+      "username": "takum_a0615",
+      "position": "CMF",
       "role": ""
     }
   ]
