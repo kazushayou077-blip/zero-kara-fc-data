@@ -1,7 +1,7 @@
 {
   "day": 19,
-  "members": 2691,
-  "supportPoints": 6125000000,
+  "members": 2692,
+  "supportPoints": 6126000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -15809,6 +15809,12 @@
       "name": "shuma.vamo2489",
       "username": "shuma.vamo2489",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "拓哉",
+      "username": "taku07ya01",
+      "position": "CF",
       "role": ""
     }
   ]
