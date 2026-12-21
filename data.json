@@ -1,7 +1,7 @@
 {
   "day": 19,
-  "members": 2701,
-  "supportPoints": 6138000000,
+  "members": 2703,
+  "supportPoints": 6140000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -15863,6 +15863,18 @@
       "name": "しょうや",
       "username": "shouya751",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "しゅんき",
+      "username": "shunki0209",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "ゆーだい",
+      "username": "yu_dai_____sub",
+      "position": "SB",
       "role": ""
     }
   ]
