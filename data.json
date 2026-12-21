@@ -1,7 +1,7 @@
 {
   "day": 19,
-  "members": 2714,
-  "supportPoints": 6167000000,
+  "members": 2715,
+  "supportPoints": 6170000000,
   "stage": "港南アスレティック戦まであと5日",
   "players": [
     {
@@ -15947,6 +15947,18 @@
       "name": "ぴょんきち",
       "username": "pyonkichia",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "keito.hando",
+      "username": "keito.hando",
+      "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "えいしょう",
+      "username": "eish_.8.8",
+      "position": "CF",
       "role": ""
     }
   ]
