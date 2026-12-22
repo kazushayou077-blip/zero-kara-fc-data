@@ -1,7 +1,7 @@
 {
   "day": 20,
-  "members": 2744,
-  "supportPoints": 6447000000,
+  "members": 2746,
+  "supportPoints": 6448000000,
   "stage": "港南アスレティック戦まであと2日",
   "players": [
     {
@@ -16301,6 +16301,18 @@
       "name": "佐藤あつし",
       "username": "natekoki12345",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "kei.ura214",
+      "username": "kei.ura214",
+      "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "lovelybusters421",
+      "username": "lovelybusters421",
+      "position": "SB",
       "role": ""
     }
   ]
