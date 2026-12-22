@@ -1,7 +1,7 @@
 {
   "day": 20,
-  "members": 2740,
-  "supportPoints": 6437000000,
+  "members": 2741,
+  "supportPoints": 6443000000,
   "stage": "港南アスレティック戦まであと2日",
   "players": [
     {
@@ -16259,6 +16259,18 @@
       "name": "吉田あおと",
       "username": "aotoyoshida1219",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "KANTAGRAMs",
+      "username": "kantagrams2014",
+      "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "manato110410",
+      "username": "manato110410",
+      "position": "RMF",
       "role": ""
     }
   ]
