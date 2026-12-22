@@ -1,7 +1,7 @@
 {
   "day": 21,
-  "members": 2750,
-  "supportPoints": 6626000000,
+  "members": 2751,
+  "supportPoints": 6627000000,
   "stage": "港南アスレティック戦まであと2日",
   "players": [
     {
@@ -16427,6 +16427,12 @@
       "name": "rikou",
       "username": "0490ir",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "藤田妙子",
+      "username": "taeko571210",
+      "position": "GK",
       "role": ""
     }
   ]
