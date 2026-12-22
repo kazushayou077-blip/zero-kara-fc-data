@@ -1,6 +1,6 @@
 {
   "day": 21,
-  "members": 2748,
+  "members": 2749,
   "supportPoints": 6625000000,
   "stage": "港南アスレティック戦まであと2日",
   "players": [
@@ -16415,6 +16415,12 @@
       "name": "hiroto.enda",
       "username": "hiroto.enda",
       "position": "CB",
+      "role": ""
+    },
+    {
+      "name": "安永しおん",
+      "username": "shyon.yasu",
+      "position": "SB",
       "role": ""
     }
   ]
