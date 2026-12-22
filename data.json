@@ -1,7 +1,7 @@
 {
  "day": 21,
- "members": 2751,
- "supportPoints": 6628000000,
+ "members": 2752,
+ "supportPoints": 6632000000,
  "stage": "港南アスレティック戦まであと2日",
  "players": [
   {
@@ -16439,6 +16439,12 @@
    "name": "川野結愛",
    "username": "osi_mazzel",
    "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "o.___m.n.t__",
+   "username": "o.___m.n.t__",
+   "position": "CB",
    "role": ""
   }
  ]
