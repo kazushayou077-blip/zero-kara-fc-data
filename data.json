@@ -1,7 +1,7 @@
 {
  "day": 21,
- "members": 2752,
- "supportPoints": 6635000000,
+ "members": 2753,
+ "supportPoints": 6639000000,
  "stage": "港南アスレティック戦まであと2日",
  "players": [
   {
@@ -16451,6 +16451,24 @@
    "name": "haruto69909",
    "username": "haruto69909",
    "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "itsumonemui",
+   "username": "mukumi.hieshou",
+   "position": "CMF",
+   "role": ""
+  },
+  {
+   "name": "AMOREharuto",
+   "username": "haruto.m.14",
+   "position": "LMF",
+   "role": ""
+  },
+  {
+   "name": "心愛",
+   "username": "l0xxq__",
+   "position": "CF",
    "role": ""
   }
  ]
