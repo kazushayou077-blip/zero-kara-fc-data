@@ -1,7 +1,7 @@
 {
   "day": 20,
-  "members": 2745,
-  "supportPoints": 6529000000,
+  "members": 2746,
+  "supportPoints": 6532000000,
   "stage": "港南アスレティック戦まであと2日",
   "players": [
     {
@@ -16325,6 +16325,12 @@
       "name": "saitoren317",
       "username": "saitoren317",
       "position": "CF",
+      "role": ""
+    },
+    {
+      "name": "fumi aoki",
+      "username": "fumi.ao8",
+      "position": "LMF",
       "role": ""
     }
   ]
