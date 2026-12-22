@@ -1,6 +1,6 @@
 {
   "day": 20,
-  "members": 2746,
+  "members": 2747,
   "supportPoints": 6610000000,
   "stage": "港南アスレティック戦まであと2日",
   "players": [
@@ -16391,6 +16391,12 @@
       "name": "yuushinn12",
       "username": "yuushinn12",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "Miho",
+      "username": "miho_ken_okara",
+      "position": "LMF",
       "role": ""
     }
   ]
