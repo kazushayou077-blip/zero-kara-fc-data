@@ -1,7 +1,7 @@
 {
   "day": 20,
-  "members": 2748,
-  "supportPoints": 6493000000,
+  "members": 2746,
+  "supportPoints": 6506000000,
   "stage": "港南アスレティック戦まであと2日",
   "players": [
     {
@@ -16313,6 +16313,12 @@
       "name": "lovelybusters421",
       "username": "lovelybusters421",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "guanglaiyura5",
+      "username": "guanglaiyura5",
+      "position": "CMF",
       "role": ""
     }
   ]
