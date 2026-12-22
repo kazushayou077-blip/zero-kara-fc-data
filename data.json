@@ -1,7 +1,7 @@
 {
-  "day": 20,
+  "day": 21,
   "members": 2748,
-  "supportPoints": 6618000000,
+  "supportPoints": 6620000000,
   "stage": "港南アスレティック戦まであと2日",
   "players": [
     {
@@ -16397,6 +16397,12 @@
       "name": "Miho",
       "username": "miho_ken_okara",
       "position": "LMF",
+      "role": ""
+    },
+    {
+      "name": "mraixp",
+      "username": "mraixp",
+      "position": "RMF",
       "role": ""
     }
   ]
