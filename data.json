@@ -1,7 +1,7 @@
 {
   "day": 21,
-  "members": 2749,
-  "supportPoints": 6625000000,
+  "members": 2750,
+  "supportPoints": 6626000000,
   "stage": "港南アスレティック戦まであと2日",
   "players": [
     {
@@ -16421,6 +16421,12 @@
       "name": "安永しおん",
       "username": "shyon.yasu",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "rikou",
+      "username": "0490ir",
+      "position": "CMF",
       "role": ""
     }
   ]
