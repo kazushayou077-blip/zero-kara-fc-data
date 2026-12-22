@@ -1,7 +1,7 @@
 {
   "day": 20,
   "members": 2745,
-  "supportPoints": 6519000000,
+  "supportPoints": 6526000000,
   "stage": "港南アスレティック戦まであと2日",
   "players": [
     {
@@ -16319,6 +16319,12 @@
       "name": "guanglaiyura5",
       "username": "guanglaiyura5",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "saitoren317",
+      "username": "saitoren317",
+      "position": "CF",
       "role": ""
     }
   ]
