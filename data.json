@@ -1,7 +1,7 @@
 {
   "day": 21,
-  "members": 2761,
-  "supportPoints": 6723000000,
+  "members": 2762,
+  "supportPoints": 6722000000,
   "stage": "港南アスレティック戦まであと1日",
   "players": [
     {
@@ -16682,6 +16682,12 @@
       "name": "kouya._.0710",
       "username": "kouya._.0710",
       "position": "SB",
+      "role": ""
+    },
+    {
+      "name": "Natsuki Yamashita",
+      "username": "natsu.201472",
+      "position": "CF",
       "role": ""
     }
   ]
