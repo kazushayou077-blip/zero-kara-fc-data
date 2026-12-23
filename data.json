@@ -1,7 +1,7 @@
 {
   "day": 21,
-  "members": 2760,
-  "supportPoints": 6790000000,
+  "members": 2761,
+  "supportPoints": 6784000000,
   "stage": "港南アスレティック戦まであと1日",
   "players": [
     {
@@ -5431,7 +5431,8 @@
       "name": "ta240.3",
       "username": "ta240.3",
       "position": "CB",
-      "role": ""
+      "role": "",
+      "boro": 2
     },
     {
       "name": "ginta",
@@ -15677,7 +15678,8 @@
       "name": "yuto376",
       "username": "yuuto4271",
       "position": "CB",
-      "role": ""
+      "role": "",
+      "boro": 7
     },
     {
       "name": "r.y_8744",
@@ -15874,7 +15876,8 @@
       "name": "yuto50692",
       "username": "yuto50692",
       "position": "SB",
-      "role": ""
+      "role": "",
+      "boro": 6
     },
     {
       "name": "shuma.vamo2489",
@@ -15912,7 +15915,8 @@
       "name": "shiki",
       "username": "utan6193",
       "position": "CMF",
-      "role": ""
+      "role": "",
+      "boro": 5
     },
     {
       "name": "山本 舜",
@@ -15930,7 +15934,8 @@
       "name": "あやま",
       "username": "zhonggenlongzhijie6",
       "position": "RMF",
-      "role": ""
+      "role": "",
+      "boro": 8
     },
     {
       "name": "しょうや",
@@ -15976,7 +15981,8 @@
       "name": "たつき",
       "username": "tatsukingu0921",
       "position": "CB",
-      "role": ""
+      "role": "",
+      "boro": 3
     },
     {
       "name": "wataace",
@@ -16275,7 +16281,8 @@
       "name": "TATSUKI",
       "username": "ttk0706",
       "position": "CB",
-      "role": ""
+      "role": "",
+      "boro": 4
     },
     {
       "name": "kurutowa89",
@@ -16700,7 +16707,8 @@
       "name": "kaedeinaba1004",
       "username": "kaedeinaba1004",
       "position": "SB",
-      "role": ""
+      "role": "",
+      "boro": 1
     }
   ]
 }
