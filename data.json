@@ -1,7 +1,7 @@
 {
  "day": 21,
- "members": 2753,
- "supportPoints": 6658000000,
+ "members": 2754,
+ "supportPoints": 6659000000,
  "stage": "港南アスレティック戦まであと2日",
  "players": [
   {
@@ -16487,6 +16487,12 @@
    "name": "._.",
    "username": "na._.ski2",
    "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "ゆうわ",
+   "username": "yuwa.0425",
+   "position": "SB",
    "role": ""
   }
  ]
