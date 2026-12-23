@@ -1,7 +1,7 @@
 {
   "day": 21,
   "members": 2753,
-  "supportPoints": 6639000000,
+  "supportPoints": 6657000000,
   "stage": "港南アスレティック戦まであと2日",
   "players": [
     {
@@ -16475,6 +16475,12 @@
       "name": "Kaidai37",
       "username": "kaidai37",
       "position": "RMF",
+      "role": ""
+    },
+    {
+      "name": "宮本一孝",
+      "username": "kingkazu11.rocket22",
+      "position": "GK",
       "role": ""
     }
   ]
