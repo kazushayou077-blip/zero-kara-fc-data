@@ -1,7 +1,7 @@
 {
  "day": 22,
- "members": 2784,
- "supportPoints": 6904000000,
+ "members": 2786,
+ "supportPoints": 6908000000,
  "stage": "港南アスレティック戦まであと1日",
  "players": [
   {
@@ -16969,6 +16969,12 @@
    "name": "r1lxi_ob18",
    "username": "r1lxi_ob18",
    "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "rioto.32",
+   "username": "rioto.32",
+   "position": "SB",
    "role": ""
   }
  ]
