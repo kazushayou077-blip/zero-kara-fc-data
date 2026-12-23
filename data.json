@@ -1,7 +1,7 @@
 {
  "day": 22,
  "members": 2779,
- "supportPoints": 6878000000,
+ "supportPoints": 6879000000,
  "stage": "港南アスレティック戦まであと1日",
  "players": [
   {
@@ -16927,6 +16927,12 @@
    "name": "o6elozo",
    "username": "o6elozo",
    "position": "RMF",
+   "role": ""
+  },
+  {
+   "name": "choki._shun20",
+   "username": "choki._shun20",
+   "position": "CF",
    "role": ""
   }
  ]
