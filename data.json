@@ -1,7 +1,7 @@
 {
  "day": 21,
- "members": 2762,
- "supportPoints": 6808000000,
+ "members": 2772,
+ "supportPoints": 6824000000,
  "stage": "港南アスレティック戦まであと1日",
  "players": [
   {
@@ -16720,6 +16720,54 @@
    "name": "ryuto8466",
    "username": "ryuto8466",
    "position": "LMF",
+   "role": ""
+  },
+  {
+   "name": "じょうまです",
+   "username": "11.2.39joma",
+   "position": "RMF",
+   "role": ""
+  },
+  {
+   "name": "大平丈糸",
+   "username": "dapingzhangmi",
+   "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "HARUTO",
+   "username": "haruto.f18",
+   "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "Mikuto",
+   "username": "mmmmmmmmmm122355",
+   "position": "SB",
+   "role": ""
+  },
+  {
+   "name": "r12_28in",
+   "username": "r12_28in",
+   "position": "CMF",
+   "role": ""
+  },
+  {
+   "name": "ringo.8810",
+   "username": "ringo.8810",
+   "position": "CF",
+   "role": ""
+  },
+  {
+   "name": "souma_no.10",
+   "username": "souma_no.10",
+   "position": "CB",
+   "role": ""
+  },
+  {
+   "name": "わたる",
+   "username": "wat.ta5",
+   "position": "SB",
    "role": ""
   }
  ]
