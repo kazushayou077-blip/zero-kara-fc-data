@@ -1,7 +1,7 @@
 {
   "day": 21,
-  "members": 2762,
-  "supportPoints": 6720000000,
+  "members": 2761,
+  "supportPoints": 6723000000,
   "stage": "港南アスレティック戦まであと1日",
   "players": [
     {
@@ -16676,6 +16676,12 @@
       "name": "駒田夢海",
       "username": "muua_komada",
       "position": "CMF",
+      "role": ""
+    },
+    {
+      "name": "kouya._.0710",
+      "username": "kouya._.0710",
+      "position": "SB",
       "role": ""
     }
   ]
