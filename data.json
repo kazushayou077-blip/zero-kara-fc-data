@@ -1,7 +1,7 @@
 {
   "day": 23,
   "members": 2848,
-  "supportPoints": 2211000000,
+  "supportPoints": 2214000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -17468,6 +17468,13 @@
       "position": "CMF",
       "role": "",
       "boro": 199
+    },
+    {
+      "name": "haruki_hase71",
+      "username": "haruki_hase71",
+      "position": "CF",
+      "role": "",
+      "boro": 200
     }
   ]
 }
