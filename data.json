@@ -1,7 +1,7 @@
 {
  "day": 23,
  "members": 2834,
- "supportPoints": 2186000000,
+ "supportPoints": 2187000000,
  "stage": "港南アスレティック戦は今日",
  "players": [
   {
@@ -17384,6 +17384,20 @@
    "position": "SB",
    "role": "",
    "boro": 187
+  },
+  {
+   "name": "waku.tachi",
+   "username": "waku.tachi",
+   "position": "CMF",
+   "role": "",
+   "boro": 188
+  },
+  {
+   "name": "m.shu1210",
+   "username": "m.shu1210",
+   "position": "CF",
+   "role": "",
+   "boro": 189
   }
  ]
 }
