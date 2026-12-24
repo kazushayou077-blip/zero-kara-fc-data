@@ -1,7 +1,7 @@
 {
  "day": 22,
  "members": 2790,
- "supportPoints": 6912000000,
+ "supportPoints": 6913000000,
  "stage": "港南アスレティック戦は今日",
  "players": [
   {
@@ -16993,6 +16993,12 @@
    "name": "Teppei",
    "username": "teppeisama0918",
    "position": "RMF",
+   "role": ""
+  },
+  {
+   "name": "0114_SiWoo",
+   "username": "siwoo7437",
+   "position": "CF",
    "role": ""
   }
  ]
