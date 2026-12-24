@@ -1,6 +1,6 @@
 {
  "day": 23,
- "members": 2833,
+ "members": 2834,
  "supportPoints": 2184000000,
  "stage": "港南アスレティック戦は今日",
  "players": [
@@ -17363,6 +17363,13 @@
    "position": "CF",
    "role": "",
    "boro": 184
+  },
+  {
+   "name": "麻田ファン田村虹輔",
+   "username": "kosumo.yokozuna",
+   "position": "GK",
+   "role": "",
+   "boro": 185
   }
  ]
 }
