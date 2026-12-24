@@ -1,7 +1,7 @@
 {
  "day": 22,
- "members": 2806,
- "supportPoints": 2002000000,
+ "members": 2808,
+ "supportPoints": 2030000000,
  "stage": "港南アスレティック戦は今日",
  "players": [
   {
@@ -17195,6 +17195,34 @@
    "position": "CMF",
    "role": "",
    "boro": 160
+  },
+  {
+   "name": "RYURYU#88",
+   "username": "ry_k.0",
+   "position": "CF",
+   "role": "",
+   "boro": 161
+  },
+  {
+   "name": "6ka_ker",
+   "username": "kakeru5012",
+   "position": "GK",
+   "role": "",
+   "boro": 162
+  },
+  {
+   "name": "みおり🤩",
+   "username": "mioriroim92",
+   "position": "CF",
+   "role": "",
+   "boro": 163
+  },
+  {
+   "name": "the18th_dark_knight",
+   "username": "the18th_dark_knight",
+   "position": "CB",
+   "role": "",
+   "boro": 164
   }
  ]
 }
