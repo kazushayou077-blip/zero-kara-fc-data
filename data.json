@@ -1,7 +1,7 @@
 {
  "day": 22,
- "members": 2817,
- "supportPoints": 2091000000,
+ "members": 2823,
+ "supportPoints": 2107000000,
  "stage": "港南アスレティック戦は今日",
  "players": [
   {
@@ -17237,6 +17237,27 @@
    "position": "CMF",
    "role": "",
    "boro": 166
+  },
+  {
+   "name": "釣りしたい航太朗",
+   "username": "_kotar21",
+   "position": "LMF",
+   "role": "",
+   "boro": 167
+  },
+  {
+   "name": "あつき",
+   "username": "atsuki2128",
+   "position": "RMF",
+   "role": "",
+   "boro": 168
+  },
+  {
+   "name": "dai1202ya",
+   "username": "dai1202ya",
+   "position": "CF",
+   "role": "",
+   "boro": 169
   }
  ]
 }
