@@ -1,7 +1,7 @@
 {
  "day": 22,
- "members": 2831,
- "supportPoints": 2136000000,
+ "members": 2834,
+ "supportPoints": 2139000000,
  "stage": "港南アスレティック戦は今日",
  "players": [
   {
@@ -17293,6 +17293,27 @@
    "position": "CB",
    "role": "",
    "boro": 174
+  },
+  {
+   "name": "ら い",
+   "username": "4lxty_lyd",
+   "position": "SB",
+   "role": "",
+   "boro": 175
+  },
+  {
+   "name": "いぶき",
+   "username": "ibutsuchi34",
+   "position": "CMF",
+   "role": "",
+   "boro": 176
+  },
+  {
+   "name": "wolf.1449710",
+   "username": "wolf.1449710",
+   "position": "GK",
+   "role": "",
+   "boro": 177
   }
  ]
 }
