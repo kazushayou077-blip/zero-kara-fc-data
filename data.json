@@ -1,7 +1,7 @@
 {
   "day": 23,
-  "members": 2843,
-  "supportPoints": 2199000000,
+  "members": 2845,
+  "supportPoints": 2203000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -17440,6 +17440,20 @@
       "position": "CF",
       "role": "",
       "boro": 195
+    },
+    {
+      "name": "yuhi",
+      "username": "okayuhi614",
+      "position": "GK",
+      "role": "",
+      "boro": 196
+    },
+    {
+      "name": "gouzamami",
+      "username": "gouzamami",
+      "position": "CB",
+      "role": "",
+      "boro": 197
     }
   ]
 }
