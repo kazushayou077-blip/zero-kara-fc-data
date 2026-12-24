@@ -1,7 +1,7 @@
 {
   "day": 22,
-  "members": 2797,
-  "supportPoints": 1945000000,
+  "members": 2798,
+  "supportPoints": 1947000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -17076,6 +17076,20 @@
       "position": "CF",
       "role": "",
       "boro": 143
+    },
+    {
+      "name": "rkt86",
+      "username": "riku06012026",
+      "position": "LMF",
+      "role": "",
+      "boro": 144
+    },
+    {
+      "name": "kazut2013",
+      "username": "kazut2013",
+      "position": "RMF",
+      "role": "",
+      "boro": 145
     }
   ]
 }
