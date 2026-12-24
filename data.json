@@ -1,7 +1,7 @@
 {
   "day": 23,
-  "members": 2837,
-  "supportPoints": 2191000000,
+  "members": 2841,
+  "supportPoints": 2193000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -17405,6 +17405,27 @@
       "position": "LMF",
       "role": "",
       "boro": 190
+    },
+    {
+      "name": "@Soma",
+      "username": "lishicouzhen",
+      "position": "RMF",
+      "role": "",
+      "boro": 191
+    },
+    {
+      "name": "ayumm2528",
+      "username": "ayumm2528",
+      "position": "CB",
+      "role": "",
+      "boro": 192
+    },
+    {
+      "name": "sho",
+      "username": "shouch5under",
+      "position": "SB",
+      "role": "",
+      "boro": 193
     }
   ]
 }
