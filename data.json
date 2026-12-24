@@ -1,7 +1,7 @@
 {
   "day": 22,
   "members": 2796,
-  "supportPoints": 1937000000,
+  "supportPoints": 1938000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -17023,6 +17023,12 @@
       "name": "こはる",
       "username": "khr_1016x",
       "position": "GK",
+      "role": ""
+    },
+    {
+      "name": "yvni.ta",
+      "username": "yvni.ta",
+      "position": "CF",
       "role": ""
     }
   ]
