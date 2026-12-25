@@ -1,7 +1,7 @@
 {
   "day": 23,
-  "members": 2908,
-  "supportPoints": 2365000000,
+  "members": 2910,
+  "supportPoints": 2381000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -17748,6 +17748,13 @@
       "position": "SB",
       "role": "",
       "boro": 239
+    },
+    {
+      "name": "kanata.18.19",
+      "username": "kanata.18.19",
+      "position": "CMF",
+      "role": "",
+      "boro": 240
     }
   ]
 }
