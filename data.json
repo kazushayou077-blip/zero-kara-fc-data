@@ -1,7 +1,7 @@
 {
   "day": 24,
-  "members": 2929,
-  "supportPoints": 2564000000,
+  "members": 2930,
+  "supportPoints": 2565000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18008,6 +18008,13 @@
       "position": "GK",
       "role": "",
       "boro": 277
+    },
+    {
+      "name": "ryuki32834",
+      "username": "ryuki32834",
+      "position": "CB",
+      "role": "",
+      "boro": 278
     }
   ]
 }
