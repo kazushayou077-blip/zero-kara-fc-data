@@ -1,7 +1,7 @@
 {
   "day": 23,
-  "members": 2929,
-  "supportPoints": 2522000000,
+  "members": 2931,
+  "supportPoints": 2529000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -17944,6 +17944,20 @@
       "position": "SB",
       "role": "",
       "boro": 267
+    },
+    {
+      "name": "hyuga0522_16",
+      "username": "hyuga0522_16",
+      "position": "CMF",
+      "role": "",
+      "boro": 268
+    },
+    {
+      "name": "kota",
+      "username": "kota007718",
+      "position": "CF",
+      "role": "",
+      "boro": 269
     }
   ]
 }
