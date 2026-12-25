@@ -1,7 +1,7 @@
 {
   "day": 24,
-  "members": 2935,
-  "supportPoints": 2571000000,
+  "members": 2936,
+  "supportPoints": 2574000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18029,6 +18029,20 @@
       "position": "CMF",
       "role": "",
       "boro": 280
+    },
+    {
+      "name": "otter.3603715",
+      "username": "otter.3603715",
+      "position": "CF",
+      "role": "",
+      "boro": 281
+    },
+    {
+      "name": "hirosooo",
+      "username": "hirosooo",
+      "position": "LMF",
+      "role": "",
+      "boro": 282
     }
   ]
 }
