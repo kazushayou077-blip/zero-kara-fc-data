@@ -1,7 +1,7 @@
 {
   "day": 23,
   "members": 2894,
-  "supportPoints": 2332000000,
+  "supportPoints": 2335000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -17678,6 +17678,13 @@
       "position": "CMF",
       "role": "",
       "boro": 229
+    },
+    {
+      "name": "奏亮",
+      "username": "so_su8866",
+      "position": "CF",
+      "role": "",
+      "boro": 230
     }
   ]
 }
