@@ -1,7 +1,7 @@
 {
   "day": 23,
-  "members": 2859,
-  "supportPoints": 2252000000,
+  "members": 2860,
+  "supportPoints": 2254000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -17545,6 +17545,13 @@
       "position": "SB",
       "role": "",
       "boro": 210
+    },
+    {
+      "name": "Yuta,ro",
+      "username": "yu.ta.ro250608",
+      "position": "CMF",
+      "role": "",
+      "boro": 211
     }
   ]
 }
