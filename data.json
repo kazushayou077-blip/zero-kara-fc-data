@@ -1,7 +1,7 @@
 {
   "day": 23,
-  "members": 2896,
-  "supportPoints": 2339000000,
+  "members": 2898,
+  "supportPoints": 2346000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -17692,6 +17692,13 @@
       "position": "CB",
       "role": "",
       "boro": 231
+    },
+    {
+      "name": "Gousuke",
+      "username": "gou61053",
+      "position": "SB",
+      "role": "",
+      "boro": 232
     }
   ]
 }
