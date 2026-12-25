@@ -1,7 +1,7 @@
 {
   "day": 23,
-  "members": 2923,
-  "supportPoints": 2496000000,
+  "members": 2925,
+  "supportPoints": 2501000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -17888,6 +17888,20 @@
       "position": "LMF",
       "role": "",
       "boro": 259
+    },
+    {
+      "name": "67kaitoooooooo",
+      "username": "67kaitoooooooo",
+      "position": "RMF",
+      "role": "",
+      "boro": 260
+    },
+    {
+      "name": "HARUMA330",
+      "username": "h3_3rm0.cs",
+      "position": "CB",
+      "role": "",
+      "boro": 261
     }
   ]
 }
