@@ -1,6 +1,6 @@
 {
   "day": 24,
-  "members": 2928,
+  "members": 2929,
   "supportPoints": 2563000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
@@ -18001,6 +18001,13 @@
       "position": "CF",
       "role": "",
       "boro": 276
+    },
+    {
+      "name": "Teruki082",
+      "username": "teruki082",
+      "position": "GK",
+      "role": "",
+      "boro": 277
     }
   ]
 }
