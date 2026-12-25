@@ -1,7 +1,7 @@
 {
   "day": 23,
-  "members": 2915,
-  "supportPoints": 2420000000,
+  "members": 2919,
+  "supportPoints": 2438000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -17797,6 +17797,27 @@
       "position": "GK",
       "role": "",
       "boro": 246
+    },
+    {
+      "name": "ouiou._.233",
+      "username": "ouiou._.233",
+      "position": "LMF",
+      "role": "",
+      "boro": 247
+    },
+    {
+      "name": "りょーが",
+      "username": "ryoga_ae0620",
+      "position": "RMF",
+      "role": "",
+      "boro": 248
+    },
+    {
+      "name": "tatsuki0717",
+      "username": "tatsukitatsuki741",
+      "position": "CF",
+      "role": "",
+      "boro": 249
     }
   ]
 }
