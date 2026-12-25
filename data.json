@@ -1,7 +1,7 @@
 {
   "day": 23,
   "members": 2928,
-  "supportPoints": 2512000000,
+  "supportPoints": 2517000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -17930,6 +17930,13 @@
       "position": "GK",
       "role": "",
       "boro": 265
+    },
+    {
+      "name": "tsukky.1225",
+      "username": "tsukky.1225",
+      "position": "CB",
+      "role": "",
+      "boro": 266
     }
   ]
 }
