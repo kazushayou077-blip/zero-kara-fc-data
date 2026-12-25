@@ -1,7 +1,7 @@
 {
   "day": 24,
   "members": 2930,
-  "supportPoints": 2552000000,
+  "supportPoints": 2555000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -17979,6 +17979,13 @@
       "position": "CB",
       "role": "",
       "boro": 272
+    },
+    {
+      "name": "まきを🌱",
+      "username": "lgm_makiwo0625",
+      "position": "SB",
+      "role": "",
+      "boro": 273
     }
   ]
 }
