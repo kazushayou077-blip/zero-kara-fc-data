@@ -1,7 +1,7 @@
 {
   "day": 23,
-  "members": 2865,
-  "supportPoints": 2263000000,
+  "members": 2869,
+  "supportPoints": 2272000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -17573,6 +17573,34 @@
       "position": "CF",
       "role": "",
       "boro": 214
+    },
+    {
+      "name": "daiei130",
+      "username": "daiei130",
+      "position": "CB",
+      "role": "",
+      "boro": 215
+    },
+    {
+      "name": "そか",
+      "username": "inokikong",
+      "position": "SB",
+      "role": "",
+      "boro": 216
+    },
+    {
+      "name": "jinjing48514",
+      "username": "jinjing48514",
+      "position": "CMF",
+      "role": "",
+      "boro": 217
+    },
+    {
+      "name": "ハル・ジョーダン",
+      "username": "haruma12088",
+      "position": "GK",
+      "role": "",
+      "boro": 218
     }
   ]
 }
