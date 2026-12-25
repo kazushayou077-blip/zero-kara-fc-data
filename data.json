@@ -1,7 +1,7 @@
 {
   "day": 24,
-  "members": 2939,
-  "supportPoints": 2584000000,
+  "members": 2940,
+  "supportPoints": 2590000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18071,6 +18071,20 @@
       "position": "SB",
       "role": "",
       "boro": 286
+    },
+    {
+      "name": "ska_.i7",
+      "username": "ska_.i7",
+      "position": "CMF",
+      "role": "",
+      "boro": 287
+    },
+    {
+      "name": "na_ga.37",
+      "username": "na_ga.37",
+      "position": "GK",
+      "role": "",
+      "boro": 288
     }
   ]
 }
