@@ -1,7 +1,7 @@
 {
   "day": 23,
-  "members": 2918,
-  "supportPoints": 2484000000,
+  "members": 2922,
+  "supportPoints": 2489000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -17846,6 +17846,41 @@
       "position": "CF",
       "role": "",
       "boro": 253
+    },
+    {
+      "name": "masato",
+      "username": "masa_to862",
+      "position": "CB",
+      "role": "",
+      "boro": 254
+    },
+    {
+      "name": "yakumo_take06.23",
+      "username": "yakumo_take06.23",
+      "position": "SB",
+      "role": "",
+      "boro": 255
+    },
+    {
+      "name": "琥珀",
+      "username": "kohaku20110923",
+      "position": "CMF",
+      "role": "",
+      "boro": 256
+    },
+    {
+      "name": "あずきバー佐々木",
+      "username": "azukibazuomu",
+      "position": "GK",
+      "role": "",
+      "boro": 257
+    },
+    {
+      "name": "asahi0709elsere",
+      "username": "asahi0709elsere",
+      "position": "CF",
+      "role": "",
+      "boro": 258
     }
   ]
 }
