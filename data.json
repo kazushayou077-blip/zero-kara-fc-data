@@ -1,7 +1,7 @@
 {
   "day": 23,
-  "members": 2925,
-  "supportPoints": 2501000000,
+  "members": 2926,
+  "supportPoints": 2506000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -17902,6 +17902,13 @@
       "position": "CB",
       "role": "",
       "boro": 261
+    },
+    {
+      "name": "山下　剛生",
+      "username": "gou.y.41",
+      "position": "SB",
+      "role": "",
+      "boro": 262
     }
   ]
 }
