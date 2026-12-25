@@ -1,7 +1,7 @@
 {
   "day": 23,
-  "members": 2910,
-  "supportPoints": 2381000000,
+  "members": 2911,
+  "supportPoints": 2392000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -17755,6 +17755,20 @@
       "position": "CMF",
       "role": "",
       "boro": 240
+    },
+    {
+      "name": "Haruna Tanihata(Kato)",
+      "username": "hanaka20",
+      "position": "CF",
+      "role": "",
+      "boro": 241
+    },
+    {
+      "name": "shoace04",
+      "username": "shoace04",
+      "position": "CF",
+      "role": "",
+      "boro": 242
     }
   ]
 }
