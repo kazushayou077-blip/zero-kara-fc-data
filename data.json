@@ -1,7 +1,7 @@
 {
   "day": 24,
-  "members": 2973,
-  "supportPoints": 2892000000,
+  "members": 2974,
+  "supportPoints": 2896000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18477,6 +18477,20 @@
       "position": "CMF",
       "role": "",
       "boro": 344
+    },
+    {
+      "name": "muuto97",
+      "username": "muuto97",
+      "position": "CF",
+      "role": "",
+      "boro": 345
+    },
+    {
+      "name": "4ill_dogxyyyy",
+      "username": "4ill_dogxyyyy",
+      "position": "GK",
+      "role": "",
+      "boro": 346
     }
   ]
 }
