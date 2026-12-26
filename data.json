@@ -1,7 +1,7 @@
 {
   "day": 24,
-  "members": 2951,
-  "supportPoints": 2639000000,
+  "members": 2954,
+  "supportPoints": 2640000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18218,6 +18218,13 @@
       "position": "GK",
       "role": "",
       "boro": 307
+    },
+    {
+      "name": "ritty2010",
+      "username": "ritty2010",
+      "position": "CB",
+      "role": "",
+      "boro": 308
     }
   ]
 }
