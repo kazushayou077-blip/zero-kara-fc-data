@@ -1,7 +1,7 @@
 {
   "day": 24,
-  "members": 2945,
-  "supportPoints": 2619000000,
+  "members": 2947,
+  "supportPoints": 2623000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18148,6 +18148,27 @@
       "position": "CMF",
       "role": "",
       "boro": 297
+    },
+    {
+      "name": "ちんぞう",
+      "username": "chinzou140",
+      "position": "SB",
+      "role": "",
+      "boro": 298
+    },
+    {
+      "name": "locotaro.n_n",
+      "username": "locotaro.n_n",
+      "position": "GK",
+      "role": "",
+      "boro": 299
+    },
+    {
+      "name": "右左下上ななむ⤴︎",
+      "username": "nonmokupipipi",
+      "position": "CF",
+      "role": "",
+      "boro": 300
     }
   ]
 }
