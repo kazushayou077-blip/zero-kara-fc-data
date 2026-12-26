@@ -1,7 +1,7 @@
 {
   "day": 24,
   "members": 2972,
-  "supportPoints": 2847000000,
+  "supportPoints": 2853000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18449,6 +18449,13 @@
       "position": "LMF",
       "role": "",
       "boro": 340
+    },
+    {
+      "name": "atsu.05282011",
+      "username": "atsu.05282011",
+      "position": "RMF",
+      "role": "",
+      "boro": 341
     }
   ]
 }
