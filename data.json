@@ -1,7 +1,7 @@
 {
   "day": 25,
-  "members": 2978,
-  "supportPoints": 2932000000,
+  "members": 2979,
+  "supportPoints": 2935000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18596,6 +18596,13 @@
       "position": "CF",
       "role": "",
       "boro": 361
+    },
+    {
+      "name": "しりゅう",
+      "username": "shiryu.okayama",
+      "position": "LMF",
+      "role": "",
+      "boro": 362
     }
   ]
 }
