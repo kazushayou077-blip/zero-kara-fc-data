@@ -1,7 +1,7 @@
 {
   "day": 24,
-  "members": 2947,
-  "supportPoints": 2628000000,
+  "members": 2948,
+  "supportPoints": 2629000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18176,6 +18176,13 @@
       "position": "CB",
       "role": "",
       "boro": 301
+    },
+    {
+      "name": "あすと",
+      "username": "asuto.1213",
+      "position": "SB",
+      "role": "",
+      "boro": 302
     }
   ]
 }
