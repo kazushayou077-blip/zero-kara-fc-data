@@ -1,7 +1,7 @@
 {
   "day": 24,
-  "members": 2961,
-  "supportPoints": 2688000000,
+  "members": 2964,
+  "supportPoints": 2695000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18337,6 +18337,20 @@
       "position": "CB",
       "role": "",
       "boro": 324
+    },
+    {
+      "name": "佐野歩",
+      "username": "zuoyebu1",
+      "position": "SB",
+      "role": "",
+      "boro": 325
+    },
+    {
+      "name": "ｺﾜｷ",
+      "username": "hk96.77",
+      "position": "CMF",
+      "role": "",
+      "boro": 326
     }
   ]
 }
