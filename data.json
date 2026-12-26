@@ -1,7 +1,7 @@
 {
   "day": 25,
-  "members": 2981,
-  "supportPoints": 2947000000,
+  "members": 2984,
+  "supportPoints": 2956000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18631,6 +18631,13 @@
       "position": "SB",
       "role": "",
       "boro": 366
+    },
+    {
+      "name": "瑠羽",
+      "username": "ruwa.2013_32",
+      "position": "CMF",
+      "role": "",
+      "boro": 367
     }
   ]
 }
