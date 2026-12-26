@@ -1,7 +1,7 @@
 {
   "day": 24,
-  "members": 2940,
-  "supportPoints": 2590000000,
+  "members": 2941,
+  "supportPoints": 2593000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18085,6 +18085,20 @@
       "position": "GK",
       "role": "",
       "boro": 288
+    },
+    {
+      "name": "touri3377",
+      "username": "touri3377",
+      "position": "CF",
+      "role": "",
+      "boro": 289
+    },
+    {
+      "name": "sh0md3",
+      "username": "sh0md3",
+      "position": "CB",
+      "role": "",
+      "boro": 290
     }
   ]
 }
