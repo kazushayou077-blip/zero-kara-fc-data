@@ -1,7 +1,7 @@
 {
   "day": 24,
-  "members": 2967,
-  "supportPoints": 2814000000,
+  "members": 2968,
+  "supportPoints": 2825000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18428,6 +18428,13 @@
       "position": "CMF",
       "role": "",
       "boro": 337
+    },
+    {
+      "name": "kousei",
+      "username": "m___k___.27",
+      "position": "GK",
+      "role": "",
+      "boro": 338
     }
   ]
 }
