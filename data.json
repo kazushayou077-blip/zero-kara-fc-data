@@ -1,7 +1,7 @@
 {
   "day": 24,
-  "members": 2964,
-  "supportPoints": 2695000000,
+  "members": 2965,
+  "supportPoints": 2698000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18351,6 +18351,34 @@
       "position": "CMF",
       "role": "",
       "boro": 326
+    },
+    {
+      "name": "入江涼介",
+      "username": "i_ryo7.15",
+      "position": "GK",
+      "role": "",
+      "boro": 327
+    },
+    {
+      "name": "gaak__630",
+      "username": "gaak__630",
+      "position": "LMF",
+      "role": "",
+      "boro": 328
+    },
+    {
+      "name": "tatatatjpat85866",
+      "username": "tatatatjpat85866",
+      "position": "RMF",
+      "role": "",
+      "boro": 329
+    },
+    {
+      "name": "なおと",
+      "username": "tanuki.117",
+      "position": "CF",
+      "role": "",
+      "boro": 330
     }
   ]
 }
