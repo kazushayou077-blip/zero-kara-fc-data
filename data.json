@@ -1,7 +1,7 @@
 {
   "day": 24,
-  "members": 2963,
-  "supportPoints": 2784000000,
+  "members": 2965,
+  "supportPoints": 2799000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18400,6 +18400,20 @@
       "position": "CMF",
       "role": "",
       "boro": 333
+    },
+    {
+      "name": "7majambon",
+      "username": "7majambon",
+      "position": "CF",
+      "role": "",
+      "boro": 334
+    },
+    {
+      "name": "にしお",
+      "username": "nishio6477",
+      "position": "CB",
+      "role": "",
+      "boro": 335
     }
   ]
 }
