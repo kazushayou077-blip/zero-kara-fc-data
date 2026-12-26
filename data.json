@@ -1,7 +1,7 @@
 {
   "day": 24,
   "members": 2965,
-  "supportPoints": 2698000000,
+  "supportPoints": 2700000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18379,6 +18379,13 @@
       "position": "CF",
       "role": "",
       "boro": 330
+    },
+    {
+      "name": "taaakuu1235",
+      "username": "taaakuu1235",
+      "position": "CB",
+      "role": "",
+      "boro": 331
     }
   ]
 }
