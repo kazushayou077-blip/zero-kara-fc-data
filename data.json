@@ -1,7 +1,7 @@
 {
   "day": 24,
-  "members": 2942,
-  "supportPoints": 2612000000,
+  "members": 2945,
+  "supportPoints": 2619000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18120,6 +18120,34 @@
       "position": "LMF",
       "role": "",
       "boro": 293
+    },
+    {
+      "name": "ゆいか",
+      "username": "yuika9573",
+      "position": "RMF",
+      "role": "",
+      "boro": 294
+    },
+    {
+      "name": "fuya",
+      "username": "fuya_082313",
+      "position": "CF",
+      "role": "",
+      "boro": 295
+    },
+    {
+      "name": "かねまるううう",
+      "username": "texas_balls",
+      "position": "CB",
+      "role": "",
+      "boro": 296
+    },
+    {
+      "name": "きさと",
+      "username": "kisato967",
+      "position": "CMF",
+      "role": "",
+      "boro": 297
     }
   ]
 }
