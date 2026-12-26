@@ -1,7 +1,7 @@
 {
   "day": 25,
-  "members": 2987,
-  "supportPoints": 2976000000,
+  "members": 2990,
+  "supportPoints": 2984000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18666,6 +18666,27 @@
       "position": "SB",
       "role": "",
       "boro": 371
+    },
+    {
+      "name": "soccer_photo.21",
+      "username": "soccer_photo.21",
+      "position": "CMF",
+      "role": "",
+      "boro": 372
+    },
+    {
+      "name": "Haruto323サブ",
+      "username": "osaru323323",
+      "position": "LMF",
+      "role": "",
+      "boro": 373
+    },
+    {
+      "name": "おそう",
+      "username": "osou._.sama",
+      "position": "RMF",
+      "role": "",
+      "boro": 374
     }
   ]
 }
