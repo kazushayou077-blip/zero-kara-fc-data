@@ -1,7 +1,7 @@
 {
   "day": 24,
-  "members": 2970,
-  "supportPoints": 2831000000,
+  "members": 2972,
+  "supportPoints": 2847000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18435,6 +18435,20 @@
       "position": "GK",
       "role": "",
       "boro": 338
+    },
+    {
+      "name": "ボビー",
+      "username": "bobi33029",
+      "position": "CF",
+      "role": "",
+      "boro": 339
+    },
+    {
+      "name": "r___fzg",
+      "username": "r___fzg",
+      "position": "LMF",
+      "role": "",
+      "boro": 340
     }
   ]
 }
