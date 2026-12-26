@@ -1,7 +1,7 @@
 {
   "day": 24,
   "members": 2947,
-  "supportPoints": 2626000000,
+  "supportPoints": 2628000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18169,6 +18169,13 @@
       "position": "CF",
       "role": "",
       "boro": 300
+    },
+    {
+      "name": "eita.3034",
+      "username": "eita.3034",
+      "position": "CB",
+      "role": "",
+      "boro": 301
     }
   ]
 }
