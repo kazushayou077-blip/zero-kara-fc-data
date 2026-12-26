@@ -1,7 +1,7 @@
 {
   "day": 24,
   "members": 2941,
-  "supportPoints": 2603000000,
+  "supportPoints": 2606000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18106,6 +18106,20 @@
       "position": "SB",
       "role": "",
       "boro": 291
+    },
+    {
+      "name": "takutaaku3",
+      "username": "takutaaku3",
+      "position": "CMF",
+      "role": "",
+      "boro": 292
+    },
+    {
+      "name": "shokikawakami81",
+      "username": "shokikawakami81",
+      "position": "LMF",
+      "role": "",
+      "boro": 293
     }
   ]
 }
