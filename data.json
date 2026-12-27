@@ -1,7 +1,7 @@
 {
   "day": 25,
-  "members": 2999,
-  "supportPoints": 3027000000,
+  "members": 3001,
+  "supportPoints": 3032000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18764,6 +18764,20 @@
       "position": "LMF",
       "role": "",
       "boro": 385
+    },
+    {
+      "name": "龍空",
+      "username": "ryuku0016",
+      "position": "RMF",
+      "role": "",
+      "boro": 386
+    },
+    {
+      "name": "きょうたろう",
+      "username": "kyotaro3110",
+      "position": "GK",
+      "role": "",
+      "boro": 387
     }
   ]
 }
