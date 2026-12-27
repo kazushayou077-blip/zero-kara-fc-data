@@ -1,7 +1,7 @@
 {
   "day": 25,
-  "members": 3009,
-  "supportPoints": 3141000000,
+  "members": 3011,
+  "supportPoints": 3150000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18862,6 +18862,27 @@
       "position": "CB",
       "role": "",
       "boro": 399
+    },
+    {
+      "name": "yayo.msu",
+      "username": "yayom0311",
+      "position": "SB",
+      "role": "",
+      "boro": 400
+    },
+    {
+      "name": "rikkikunn",
+      "username": "rikkikunn",
+      "position": "CMF",
+      "role": "",
+      "boro": 401
+    },
+    {
+      "name": "KANDEL HEMANTA⚽👑",
+      "username": "hemanta20121020",
+      "position": "CF",
+      "role": "",
+      "boro": 402
     }
   ]
 }
