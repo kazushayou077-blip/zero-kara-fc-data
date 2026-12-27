@@ -1,7 +1,7 @@
 {
   "day": 25,
-  "members": 2998,
-  "supportPoints": 3019000000,
+  "members": 2999,
+  "supportPoints": 3027000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18750,6 +18750,20 @@
       "position": "CMF",
       "role": "",
       "boro": 383
+    },
+    {
+      "name": "zenji",
+      "username": "zen0529ji",
+      "position": "CF",
+      "role": "",
+      "boro": 384
+    },
+    {
+      "name": "望翔",
+      "username": "kentoa611626",
+      "position": "LMF",
+      "role": "",
+      "boro": 385
     }
   ]
 }
