@@ -1,7 +1,7 @@
 {
   "day": 25,
   "members": 3027,
-  "supportPoints": 3407000000,
+  "supportPoints": 3415000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19030,6 +19030,13 @@
       "position": "SB",
       "role": "",
       "boro": 423
+    },
+    {
+      "name": "taiki.k",
+      "username": "taiki.k7",
+      "position": "CMF",
+      "role": "",
+      "boro": 424
     }
   ]
 }
