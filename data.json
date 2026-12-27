@@ -1,7 +1,7 @@
 {
   "day": 25,
-  "members": 3026,
-  "supportPoints": 3392000000,
+  "members": 3027,
+  "supportPoints": 3407000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19016,6 +19016,20 @@
       "position": "LMF",
       "role": "",
       "boro": 421
+    },
+    {
+      "name": "youdagauzai",
+      "username": "youdagauzai",
+      "position": "CB",
+      "role": "",
+      "boro": 422
+    },
+    {
+      "name": "ゆづき",
+      "username": "yudu._.0508",
+      "position": "SB",
+      "role": "",
+      "boro": 423
     }
   ]
 }
