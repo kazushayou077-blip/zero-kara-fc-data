@@ -1,7 +1,7 @@
 {
   "day": 25,
   "members": 3012,
-  "supportPoints": 3163000000,
+  "supportPoints": 3171000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18890,6 +18890,20 @@
       "position": "CF",
       "role": "",
       "boro": 403
+    },
+    {
+      "name": "Taisei",
+      "username": "tai.taikun",
+      "position": "CB",
+      "role": "",
+      "boro": 404
+    },
+    {
+      "name": "しゅーへー",
+      "username": "shuhei1831",
+      "position": "SB",
+      "role": "",
+      "boro": 405
     }
   ]
 }
