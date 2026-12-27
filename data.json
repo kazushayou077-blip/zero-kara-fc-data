@@ -1,7 +1,7 @@
 {
   "day": 25,
   "members": 3017,
-  "supportPoints": 3222000000,
+  "supportPoints": 3229000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18946,6 +18946,13 @@
       "position": "CB",
       "role": "",
       "boro": 411
+    },
+    {
+      "name": "shuki_0115",
+      "username": "shuki_0115",
+      "position": "SB",
+      "role": "",
+      "boro": 412
     }
   ]
 }
