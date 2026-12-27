@@ -1,7 +1,7 @@
 {
   "day": 25,
-  "members": 3005,
-  "supportPoints": 3113000000,
+  "members": 3006,
+  "supportPoints": 3122000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18820,6 +18820,20 @@
       "position": "SB",
       "role": "",
       "boro": 393
+    },
+    {
+      "name": "Byakuya",
+      "username": "byakuya_ahh.19191919",
+      "position": "CMF",
+      "role": "",
+      "boro": 394
+    },
+    {
+      "name": "yasuto",
+      "username": "yo3.89",
+      "position": "CF",
+      "role": "",
+      "boro": 395
     }
   ]
 }
