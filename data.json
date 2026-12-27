@@ -1,7 +1,7 @@
 {
   "day": 25,
   "members": 3016,
-  "supportPoints": 3253000000,
+  "supportPoints": 3256000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18960,6 +18960,13 @@
       "position": "CMF",
       "role": "",
       "boro": 413
+    },
+    {
+      "name": "Kumi凜内藤",
+      "username": "rin3878n",
+      "position": "CF",
+      "role": "",
+      "boro": 414
     }
   ]
 }
