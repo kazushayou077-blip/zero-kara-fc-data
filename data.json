@@ -1,7 +1,7 @@
 {
   "day": 25,
-  "members": 2992,
-  "supportPoints": 2988000000,
+  "members": 2993,
+  "supportPoints": 2991000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18708,6 +18708,13 @@
       "position": "SB",
       "role": "",
       "boro": 377
+    },
+    {
+      "name": "misawasawawa0218",
+      "username": "misawasawawa0218",
+      "position": "CMF",
+      "role": "",
+      "boro": 378
     }
   ]
 }
