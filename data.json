@@ -1,7 +1,7 @@
 {
   "day": 26,
   "members": 3034,
-  "supportPoints": 3464000000,
+  "supportPoints": 3470000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19135,6 +19135,20 @@
       "position": "CB",
       "role": "",
       "boro": 438
+    },
+    {
+      "name": "elk.6341397",
+      "username": "elk.6341397",
+      "position": "SB",
+      "role": "",
+      "boro": 439
+    },
+    {
+      "name": "とうた",
+      "username": "tota.1209.3.1.14",
+      "position": "CMF",
+      "role": "",
+      "boro": 440
     }
   ]
 }
