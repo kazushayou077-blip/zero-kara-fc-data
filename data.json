@@ -1,7 +1,7 @@
 {
   "day": 25,
-  "members": 3006,
-  "supportPoints": 3126000000,
+  "members": 3009,
+  "supportPoints": 3133000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18841,6 +18841,20 @@
       "position": "LMF",
       "role": "",
       "boro": 396
+    },
+    {
+      "name": "so.12shi",
+      "username": "so.12shi",
+      "position": "RMF",
+      "role": "",
+      "boro": 397
+    },
+    {
+      "name": "toa33dayo",
+      "username": "toa33dayo",
+      "position": "GK",
+      "role": "",
+      "boro": 398
     }
   ]
 }
