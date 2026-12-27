@@ -1,7 +1,7 @@
 {
   "day": 25,
-  "members": 3027,
-  "supportPoints": 3433000000,
+  "members": 3029,
+  "supportPoints": 3440000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19058,6 +19058,13 @@
       "position": "CB",
       "role": "",
       "boro": 427
+    },
+    {
+      "name": "執行　晋ノ介",
+      "username": "shi_n2380",
+      "position": "SB",
+      "role": "",
+      "boro": 428
     }
   ]
 }
