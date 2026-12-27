@@ -1,7 +1,7 @@
 {
   "day": 25,
-  "members": 3021,
-  "supportPoints": 3328000000,
+  "members": 3024,
+  "supportPoints": 3348000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18988,6 +18988,20 @@
       "position": "CMF",
       "role": "",
       "boro": 417
+    },
+    {
+      "name": "T.Jyo",
+      "username": "jyoji_1133",
+      "position": "GK",
+      "role": "",
+      "boro": 418
+    },
+    {
+      "name": "noamaru_ringo",
+      "username": "noamaru_ringo",
+      "position": "CF",
+      "role": "",
+      "boro": 419
     }
   ]
 }
