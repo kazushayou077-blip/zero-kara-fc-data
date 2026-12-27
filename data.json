@@ -1,6 +1,6 @@
 {
   "day": 26,
-  "members": 3029,
+  "members": 3030,
   "supportPoints": 3451000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
@@ -19107,6 +19107,13 @@
       "position": "SB",
       "role": "",
       "boro": 434
+    },
+    {
+      "name": "央士郎",
+      "username": "os_hi0213",
+      "position": "CMF",
+      "role": "",
+      "boro": 435
     }
   ]
 }
