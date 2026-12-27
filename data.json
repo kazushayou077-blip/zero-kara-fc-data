@@ -1,7 +1,7 @@
 {
   "day": 25,
   "members": 3031,
-  "supportPoints": 3446000000,
+  "supportPoints": 3448000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19072,6 +19072,20 @@
       "position": "CMF",
       "role": "",
       "boro": 429
+    },
+    {
+      "name": "りく🧤⚽️",
+      "username": "o.riku113",
+      "position": "CF",
+      "role": "",
+      "boro": 430
+    },
+    {
+      "name": "11hu952",
+      "username": "11hu952",
+      "position": "LMF",
+      "role": "",
+      "boro": 431
     }
   ]
 }
