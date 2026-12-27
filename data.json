@@ -1,7 +1,7 @@
 {
   "day": 26,
   "members": 3031,
-  "supportPoints": 3450000000,
+  "supportPoints": 3451000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19093,6 +19093,20 @@
       "position": "RMF",
       "role": "",
       "boro": 432
+    },
+    {
+      "name": "076953",
+      "username": "hyuga.k.0922",
+      "position": "CB",
+      "role": "",
+      "boro": 433
+    },
+    {
+      "name": "折原",
+      "username": "keeen.1027",
+      "position": "SB",
+      "role": "",
+      "boro": 434
     }
   ]
 }
