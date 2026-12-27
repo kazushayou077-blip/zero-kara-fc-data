@@ -1,7 +1,7 @@
 {
   "day": 25,
-  "members": 2993,
-  "supportPoints": 2998000000,
+  "members": 2995,
+  "supportPoints": 3004000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18722,6 +18722,20 @@
       "position": "GK",
       "role": "",
       "boro": 379
+    },
+    {
+      "name": "nosuke33",
+      "username": "33nosuke18",
+      "position": "CF",
+      "role": "",
+      "boro": 380
+    },
+    {
+      "name": "KOSE",
+      "username": "kose.227",
+      "position": "CB",
+      "role": "",
+      "boro": 381
     }
   ]
 }
