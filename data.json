@@ -1,7 +1,7 @@
 {
   "day": 25,
-  "members": 3003,
-  "supportPoints": 3098000000,
+  "members": 3004,
+  "supportPoints": 3104000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18792,6 +18792,20 @@
       "position": "SB",
       "role": "",
       "boro": 389
+    },
+    {
+      "name": "れ。",
+      "username": "re._.12816",
+      "position": "CMF",
+      "role": "",
+      "boro": 390
+    },
+    {
+      "name": "so_oma7",
+      "username": "so_oma831",
+      "position": "CF",
+      "role": "",
+      "boro": 391
     }
   ]
 }
