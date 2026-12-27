@@ -1,7 +1,7 @@
 {
   "day": 26,
-  "members": 3031,
-  "supportPoints": 3462000000,
+  "members": 3034,
+  "supportPoints": 3464000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19121,6 +19121,20 @@
       "position": "CF",
       "role": "",
       "boro": 436
+    },
+    {
+      "name": "eiki_y0905",
+      "username": "eiki_y0905",
+      "position": "GK",
+      "role": "",
+      "boro": 437
+    },
+    {
+      "name": "0rito",
+      "username": "0ritono20",
+      "position": "CB",
+      "role": "",
+      "boro": 438
     }
   ]
 }
