@@ -1,7 +1,7 @@
 {
   "day": 26,
   "members": 3030,
-  "supportPoints": 3451000000,
+  "supportPoints": 3453000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19114,6 +19114,13 @@
       "position": "CMF",
       "role": "",
       "boro": 435
+    },
+    {
+      "name": "m4st.049",
+      "username": "m4st.049",
+      "position": "CF",
+      "role": "",
+      "boro": 436
     }
   ]
 }
