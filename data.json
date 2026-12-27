@@ -1,7 +1,7 @@
 {
   "day": 25,
-  "members": 3018,
-  "supportPoints": 3296000000,
+  "members": 3021,
+  "supportPoints": 3319000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -18974,6 +18974,20 @@
       "position": "CB",
       "role": "",
       "boro": 415
+    },
+    {
+      "name": "iioorii13219",
+      "username": "iioorii13219",
+      "position": "SB",
+      "role": "",
+      "boro": 416
+    },
+    {
+      "name": "mkaoekdia73",
+      "username": "mkaoekdia73",
+      "position": "CMF",
+      "role": "",
+      "boro": 417
     }
   ]
 }
