@@ -1,7 +1,7 @@
 {
   "day": 25,
-  "members": 3030,
-  "supportPoints": 3443000000,
+  "members": 3031,
+  "supportPoints": 3446000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19065,6 +19065,13 @@
       "position": "SB",
       "role": "",
       "boro": 428
+    },
+    {
+      "name": "kazuto._.o",
+      "username": "kazuto._.o",
+      "position": "CMF",
+      "role": "",
+      "boro": 429
     }
   ]
 }
