@@ -1,7 +1,7 @@
 {
   "day": 26,
-  "members": 3051,
-  "supportPoints": 3564000000,
+  "members": 3052,
+  "supportPoints": 3579000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19430,6 +19430,20 @@
       "position": "CB",
       "role": "",
       "boro": 546
+    },
+    {
+      "name": "phil_47god404",
+      "username": "phil_47god404",
+      "position": "SB",
+      "role": "",
+      "boro": 547
+    },
+    {
+      "name": "anjingshina",
+      "username": "anjingshina",
+      "position": "CMF",
+      "role": "",
+      "boro": 548
     }
   ]
 }
