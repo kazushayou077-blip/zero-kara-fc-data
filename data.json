@@ -1,7 +1,7 @@
 {
   "day": 26,
-  "members": 3058,
-  "supportPoints": 3677000000,
+  "members": 3059,
+  "supportPoints": 3684000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19493,6 +19493,13 @@
       "position": "RMF",
       "role": "",
       "boro": 555
+    },
+    {
+      "name": "ぴしの",
+      "username": "isora0727",
+      "position": "GK",
+      "role": "",
+      "boro": 556
     }
   ]
 }
