@@ -1,7 +1,7 @@
 {
   "day": 26,
-  "members": 3052,
-  "supportPoints": 3582000000,
+  "members": 3054,
+  "supportPoints": 3599000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19444,6 +19444,20 @@
       "position": "CMF",
       "role": "",
       "boro": 548
+    },
+    {
+      "name": "ao.momo0511",
+      "username": "ao.momo0511",
+      "position": "CF",
+      "role": "",
+      "boro": 549
+    },
+    {
+      "name": "omiyataku",
+      "username": "omiyataku",
+      "position": "CB",
+      "role": "",
+      "boro": 550
     }
   ]
 }
