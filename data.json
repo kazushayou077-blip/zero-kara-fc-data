@@ -1,7 +1,7 @@
 {
   "day": 26,
-  "members": 3051,
-  "supportPoints": 3544000000,
+  "members": 3052,
+  "supportPoints": 3546000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19303,6 +19303,20 @@
       "position": "SB",
       "role": "",
       "boro": 462
+    },
+    {
+      "name": "r.uito44",
+      "username": "r.uito44",
+      "position": "CMF",
+      "role": "",
+      "boro": 463
+    },
+    {
+      "name": "淳之介",
+      "username": "jun1_8no",
+      "position": "CF",
+      "role": "",
+      "boro": 464
     }
   ]
 }
