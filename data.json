@@ -1,7 +1,7 @@
 {
   "day": 27,
-  "members": 3059,
-  "supportPoints": 3776000000,
+  "members": 3060,
+  "supportPoints": 3777000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19563,6 +19563,13 @@
       "position": "GK",
       "role": "",
       "boro": 565
+    },
+    {
+      "name": "831_r11",
+      "username": "831_r11",
+      "position": "LMF",
+      "role": "",
+      "boro": 566
     }
   ]
 }
