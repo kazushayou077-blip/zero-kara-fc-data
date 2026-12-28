@@ -1,7 +1,7 @@
 {
   "day": 26,
-  "members": 3036,
-  "supportPoints": 3486000000,
+  "members": 3040,
+  "supportPoints": 3492000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19170,6 +19170,34 @@
       "position": "RMF",
       "role": "",
       "boro": 443
+    },
+    {
+      "name": "池田尚紘",
+      "username": "ikeda_naohiro_2103",
+      "position": "CF",
+      "role": "",
+      "boro": 444
+    },
+    {
+      "name": "hxto.__777",
+      "username": "hxto.__777",
+      "position": "CB",
+      "role": "",
+      "boro": 445
+    },
+    {
+      "name": "ぎんぴ",
+      "username": "raigin777",
+      "position": "SB",
+      "role": "",
+      "boro": 446
+    },
+    {
+      "name": "ask__0823",
+      "username": "ask__0823",
+      "position": "CMF",
+      "role": "",
+      "boro": 447
     }
   ]
 }
