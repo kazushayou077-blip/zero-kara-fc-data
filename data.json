@@ -1,7 +1,7 @@
 {
   "day": 26,
-  "members": 3067,
-  "supportPoints": 3746000000,
+  "members": 3063,
+  "supportPoints": 3748000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19549,6 +19549,13 @@
       "position": "SB",
       "role": "",
       "boro": 563
+    },
+    {
+      "name": "福富  陽咲",
+      "username": "fufuhinata",
+      "position": "CMF",
+      "role": "",
+      "boro": 564
     }
   ]
 }
