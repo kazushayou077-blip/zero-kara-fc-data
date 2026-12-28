@@ -1,7 +1,7 @@
 {
   "day": 26,
   "members": 3057,
-  "supportPoints": 3648000000,
+  "supportPoints": 3665000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19465,6 +19465,20 @@
       "position": "SB",
       "role": "",
       "boro": 551
+    },
+    {
+      "name": "rioooon_1031",
+      "username": "rioooon_1031",
+      "position": "CMF",
+      "role": "",
+      "boro": 552
+    },
+    {
+      "name": "ryu",
+      "username": "ryu74478",
+      "position": "CF",
+      "role": "",
+      "boro": 553
     }
   ]
 }
