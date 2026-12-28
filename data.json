@@ -1,7 +1,7 @@
 {
   "day": 26,
-  "members": 3034,
-  "supportPoints": 3484000000,
+  "members": 3036,
+  "supportPoints": 3486000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19163,6 +19163,13 @@
       "position": "LMF",
       "role": "",
       "boro": 442
+    },
+    {
+      "name": "しょじろう",
+      "username": "syomy622",
+      "position": "RMF",
+      "role": "",
+      "boro": 443
     }
   ]
 }
