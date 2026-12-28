@@ -1,6 +1,6 @@
 {
   "day": 27,
-  "members": 3059,
+  "members": 3060,
   "supportPoints": 3772000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
@@ -19556,6 +19556,13 @@
       "position": "CMF",
       "role": "",
       "boro": 564
+    },
+    {
+      "name": "sosuke サッカー少年",
+      "username": "so_soccer34",
+      "position": "GK",
+      "role": "",
+      "boro": 565
     }
   ]
 }
