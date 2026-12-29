@@ -1,6 +1,6 @@
 {
   "day": 28,
-  "members": 3122,
+  "members": 3123,
   "supportPoints": 4041000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
@@ -20053,6 +20053,20 @@
       "position": "RMF",
       "role": "",
       "boro": 635
+    },
+    {
+      "name": "rento7265",
+      "username": "rento7265",
+      "position": "GK",
+      "role": "",
+      "boro": 636
+    },
+    {
+      "name": "ren",
+      "username": "re_n.0914",
+      "position": "CB",
+      "role": "",
+      "boro": 637
     }
   ]
 }
