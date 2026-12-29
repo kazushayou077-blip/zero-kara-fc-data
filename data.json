@@ -1,7 +1,7 @@
 {
   "day": 27,
-  "members": 3104,
-  "supportPoints": 3961000000,
+  "members": 3106,
+  "supportPoints": 3964000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19899,6 +19899,27 @@
       "position": "CF",
       "role": "",
       "boro": 613
+    },
+    {
+      "name": "ko.uki9534",
+      "username": "ko.uki9534",
+      "position": "CB",
+      "role": "",
+      "boro": 614
+    },
+    {
+      "name": "央揮",
+      "username": "ouki_122414",
+      "position": "SB",
+      "role": "",
+      "boro": 615
+    },
+    {
+      "name": "𝓴𝓪𝓷𝓪𝓽𝓸",
+      "username": "0_officia",
+      "position": "CMF",
+      "role": "",
+      "boro": 616
     }
   ]
 }
