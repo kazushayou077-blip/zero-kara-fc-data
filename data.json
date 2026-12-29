@@ -1,7 +1,7 @@
 {
   "day": 27,
-  "members": 3075,
-  "supportPoints": 3842000000,
+  "members": 3074,
+  "supportPoints": 3845000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19703,6 +19703,13 @@
       "position": "CB",
       "role": "",
       "boro": 585
+    },
+    {
+      "name": "raiki2930",
+      "username": "raiki2930",
+      "position": "SB",
+      "role": "",
+      "boro": 586
     }
   ]
 }
