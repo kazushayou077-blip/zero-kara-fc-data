@@ -1,7 +1,7 @@
 {
   "day": 27,
-  "members": 3074,
-  "supportPoints": 3840000000,
+  "members": 3075,
+  "supportPoints": 3842000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19696,6 +19696,13 @@
       "position": "GK",
       "role": "",
       "boro": 584
+    },
+    {
+      "name": "たけるー",
+      "username": "_tak.eruuuu_",
+      "position": "CB",
+      "role": "",
+      "boro": 585
     }
   ]
 }
