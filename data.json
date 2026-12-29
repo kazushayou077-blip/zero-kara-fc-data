@@ -1,7 +1,7 @@
 {
   "day": 27,
-  "members": 3111,
-  "supportPoints": 3994000000,
+  "members": 3112,
+  "supportPoints": 3998000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19941,6 +19941,13 @@
       "position": "CB",
       "role": "",
       "boro": 619
+    },
+    {
+      "name": "曽雌勝也",
+      "username": "so_t_was_deserved_",
+      "position": "SB",
+      "role": "",
+      "boro": 620
     }
   ]
 }
