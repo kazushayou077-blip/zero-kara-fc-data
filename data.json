@@ -1,7 +1,7 @@
 {
   "day": 27,
-  "members": 3089,
-  "supportPoints": 3922000000,
+  "members": 3092,
+  "supportPoints": 3932000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19808,6 +19808,27 @@
       "position": "LMF",
       "role": "",
       "boro": 600
+    },
+    {
+      "name": "yuma  muramatsu",
+      "username": "yuma08062012",
+      "position": "RMF",
+      "role": "",
+      "boro": 601
+    },
+    {
+      "name": "こーたろう",
+      "username": "kotaro_.730",
+      "position": "CF",
+      "role": "",
+      "boro": 602
+    },
+    {
+      "name": "ayato5108",
+      "username": "ayato5108",
+      "position": "CB",
+      "role": "",
+      "boro": 603
     }
   ]
 }
