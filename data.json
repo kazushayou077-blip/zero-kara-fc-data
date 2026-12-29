@@ -1,7 +1,7 @@
 {
   "day": 28,
-  "members": 3117,
-  "supportPoints": 4023000000,
+  "members": 3119,
+  "supportPoints": 4025000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -20004,6 +20004,27 @@
       "position": "CMF",
       "role": "",
       "boro": 628
+    },
+    {
+      "name": "haruki._.75",
+      "username": "haruki._.75",
+      "position": "CF",
+      "role": "",
+      "boro": 629
+    },
+    {
+      "name": "keito_59",
+      "username": "keito_59",
+      "position": "CB",
+      "role": "",
+      "boro": 630
+    },
+    {
+      "name": "sosuke7.8",
+      "username": "sosuke7.8",
+      "position": "SB",
+      "role": "",
+      "boro": 631
     }
   ]
 }
