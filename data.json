@@ -1,7 +1,7 @@
 {
   "day": 27,
-  "members": 3073,
-  "supportPoints": 3888000000,
+  "members": 3083,
+  "supportPoints": 3913000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19731,6 +19731,55 @@
       "position": "LMF",
       "role": "",
       "boro": 589
+    },
+    {
+      "name": "Minato M",
+      "username": "mi.nt4405",
+      "position": "RMF",
+      "role": "",
+      "boro": 590
+    },
+    {
+      "name": "sota6767676767",
+      "username": "sota6767676767",
+      "position": "CB",
+      "role": "",
+      "boro": 591
+    },
+    {
+      "name": "しーちゃん",
+      "username": "shi.ho4040",
+      "position": "SB",
+      "role": "",
+      "boro": 592
+    },
+    {
+      "name": "たかつ",
+      "username": "kiyuwachiyan",
+      "position": "CMF",
+      "role": "",
+      "boro": 593
+    },
+    {
+      "name": "uta_i_19",
+      "username": "uta_i_19",
+      "position": "CF",
+      "role": "",
+      "boro": 594
+    },
+    {
+      "name": "kant_a9136",
+      "username": "kant_a9136",
+      "position": "GK",
+      "role": "",
+      "boro": 595
+    },
+    {
+      "name": "syun.ta0206",
+      "username": "syun.ta0206",
+      "position": "CB",
+      "role": "",
+      "boro": 596
     }
   ]
 }
