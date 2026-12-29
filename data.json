@@ -1,7 +1,7 @@
 {
   "day": 27,
-  "members": 3072,
-  "supportPoints": 3838000000,
+  "members": 3074,
+  "supportPoints": 3840000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19682,6 +19682,20 @@
       "position": "CMF",
       "role": "",
       "boro": 582
+    },
+    {
+      "name": "キーパーマジ大好き",
+      "username": "hdu3vdiebekx",
+      "position": "CF",
+      "role": "",
+      "boro": 583
+    },
+    {
+      "name": "hiromu020451",
+      "username": "hiromu020451",
+      "position": "GK",
+      "role": "",
+      "boro": 584
     }
   ]
 }
