@@ -1,7 +1,7 @@
 {
   "day": 27,
-  "members": 3071,
-  "supportPoints": 3835000000,
+  "members": 3072,
+  "supportPoints": 3837000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19675,6 +19675,13 @@
       "position": "SB",
       "role": "",
       "boro": 581
+    },
+    {
+      "name": "三澤るい",
+      "username": "sadafahaja67",
+      "position": "CMF",
+      "role": "",
+      "boro": 582
     }
   ]
 }
