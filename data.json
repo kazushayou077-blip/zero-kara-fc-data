@@ -1,7 +1,7 @@
 {
   "day": 27,
-  "members": 3097,
-  "supportPoints": 3949000000,
+  "members": 3104,
+  "supportPoints": 3961000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19864,6 +19864,41 @@
       "position": "CB",
       "role": "",
       "boro": 608
+    },
+    {
+      "name": "ko_ki2223910",
+      "username": "ko_ki2223910",
+      "position": "SB",
+      "role": "",
+      "boro": 609
+    },
+    {
+      "name": "ori_haru_09",
+      "username": "ori_haru_09",
+      "position": "CMF",
+      "role": "",
+      "boro": 610
+    },
+    {
+      "name": "yy",
+      "username": "buwachiyan",
+      "position": "LMF",
+      "role": "",
+      "boro": 611
+    },
+    {
+      "name": "kazuki120899",
+      "username": "kazuki120899",
+      "position": "RMF",
+      "role": "",
+      "boro": 612
+    },
+    {
+      "name": "りんと",
+      "username": "rinto_06.18",
+      "position": "CF",
+      "role": "",
+      "boro": 613
     }
   ]
 }
