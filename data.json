@@ -1,7 +1,7 @@
 {
   "day": 27,
-  "members": 3069,
-  "supportPoints": 3830000000,
+  "members": 3070,
+  "supportPoints": 3832000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19668,6 +19668,13 @@
       "position": "CB",
       "role": "",
       "boro": 580
+    },
+    {
+      "name": "sout.a658",
+      "username": "sout.a658",
+      "position": "SB",
+      "role": "",
+      "boro": 581
     }
   ]
 }
