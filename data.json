@@ -1,7 +1,7 @@
 {
   "day": 27,
   "members": 3067,
-  "supportPoints": 3823000000,
+  "supportPoints": 3824000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -19654,6 +19654,13 @@
       "position": "CF",
       "role": "",
       "boro": 578
+    },
+    {
+      "name": "るかだしの",
+      "username": "shinodaluka",
+      "position": "RMF",
+      "role": "",
+      "boro": 579
     }
   ]
 }
