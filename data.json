@@ -1,6 +1,6 @@
 {
   "day": 27,
-  "members": 3063,
+  "members": 3064,
   "supportPoints": 3792000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
@@ -19577,6 +19577,13 @@
       "position": "RMF",
       "role": "",
       "boro": 567
+    },
+    {
+      "name": "ryusei6061",
+      "username": "ryusei6061",
+      "position": "CF",
+      "role": "",
+      "boro": 568
     }
   ]
 }
