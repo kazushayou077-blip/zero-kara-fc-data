@@ -1,7 +1,7 @@
 {
   "day": 28,
-  "members": 3140,
-  "supportPoints": 4076000000,
+  "members": 3143,
+  "supportPoints": 4112000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -20172,6 +20172,20 @@
       "position": "CF",
       "role": "",
       "boro": 652
+    },
+    {
+      "name": "fuma サブ",
+      "username": "f.m_719.sub",
+      "position": "GK",
+      "role": "",
+      "boro": 653
+    },
+    {
+      "name": "ayumu4004",
+      "username": "ayumu4004",
+      "position": "CB",
+      "role": "",
+      "boro": 654
     }
   ]
 }
