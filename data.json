@@ -1,7 +1,7 @@
 {
   "day": 28,
-  "members": 3145,
-  "supportPoints": 4143000000,
+  "members": 3146,
+  "supportPoints": 4145000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -20235,6 +20235,27 @@
       "position": "SB",
       "role": "",
       "boro": 661
+    },
+    {
+      "name": "kan_jkan_i",
+      "username": "kan_jkan_i",
+      "position": "CMF",
+      "role": "",
+      "boro": 662
+    },
+    {
+      "name": "在音",
+      "username": "qxe_l0nv",
+      "position": "CF",
+      "role": "",
+      "boro": 663
+    },
+    {
+      "name": "arata.1980",
+      "username": "arata.1980",
+      "position": "GK",
+      "role": "",
+      "boro": 664
     }
   ]
 }
