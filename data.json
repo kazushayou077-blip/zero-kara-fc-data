@@ -1,7 +1,7 @@
 {
   "day": 28,
-  "members": 3162,
-  "supportPoints": 4267000000,
+  "members": 3164,
+  "supportPoints": 4279000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -20396,6 +20396,27 @@
       "position": "SB",
       "role": "",
       "boro": 684
+    },
+    {
+      "name": "ino",
+      "username": "58ino",
+      "position": "CMF",
+      "role": "",
+      "boro": 685
+    },
+    {
+      "name": "rintaro.soccerlove",
+      "username": "rintaro.soccerlove",
+      "position": "GK",
+      "role": "",
+      "boro": 686
+    },
+    {
+      "name": "takutama0819",
+      "username": "takutama0819",
+      "position": "CF",
+      "role": "",
+      "boro": 687
     }
   ]
 }
