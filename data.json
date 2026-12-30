@@ -1,7 +1,7 @@
 {
   "day": 28,
   "members": 3158,
-  "supportPoints": 4206000000,
+  "supportPoints": 4217000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -20368,6 +20368,13 @@
       "position": "LMF",
       "role": "",
       "boro": 680
+    },
+    {
+      "name": "yuito_9.47",
+      "username": "yuito_9.47",
+      "position": "RMF",
+      "role": "",
+      "boro": 681
     }
   ]
 }
