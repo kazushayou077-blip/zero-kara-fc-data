@@ -1,7 +1,7 @@
 {
   "day": 28,
-  "members": 3164,
-  "supportPoints": 4299000000,
+  "members": 3165,
+  "supportPoints": 4304000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -20431,6 +20431,20 @@
       "position": "SB",
       "role": "",
       "boro": 689
+    },
+    {
+      "name": "rinto25220202",
+      "username": "rinto25220202",
+      "position": "CMF",
+      "role": "",
+      "boro": 690
+    },
+    {
+      "name": "seki0112",
+      "username": "seki0112",
+      "position": "LMF",
+      "role": "",
+      "boro": 691
     }
   ]
 }
