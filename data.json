@@ -1,7 +1,7 @@
 {
   "day": 28,
   "members": 3150,
-  "supportPoints": 4184000000,
+  "supportPoints": 4186000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -20305,6 +20305,13 @@
       "position": "CB",
       "role": "",
       "boro": 671
+    },
+    {
+      "name": "雪舞",
+      "username": "ynkeg.01",
+      "position": "SB",
+      "role": "",
+      "boro": 672
     }
   ]
 }
