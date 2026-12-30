@@ -1,7 +1,7 @@
 {
-  "day": 28,
-  "members": 3159,
-  "supportPoints": 4354000000,
+  "day": 29,
+  "members": 3158,
+  "supportPoints": 4356000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -20522,6 +20522,13 @@
       "position": "CF",
       "role": "",
       "boro": 702
+    },
+    {
+      "name": "Cait Sith Yamano",
+      "username": "cait_sith_yamano",
+      "position": "LMF",
+      "role": "",
+      "boro": 703
     }
   ]
 }
