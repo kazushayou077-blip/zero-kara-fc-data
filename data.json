@@ -1,7 +1,7 @@
 {
   "day": 28,
-  "members": 3156,
-  "supportPoints": 4202000000,
+  "members": 3158,
+  "supportPoints": 4206000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -20354,6 +20354,20 @@
       "position": "CMF",
       "role": "",
       "boro": 678
+    },
+    {
+      "name": "琉  生",
+      "username": "ruzxcv7",
+      "position": "CF",
+      "role": "",
+      "boro": 679
+    },
+    {
+      "name": "匠真",
+      "username": "sho_0128_ma",
+      "position": "LMF",
+      "role": "",
+      "boro": 680
     }
   ]
 }
