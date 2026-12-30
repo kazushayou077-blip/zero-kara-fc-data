@@ -1,7 +1,7 @@
 {
   "day": 28,
-  "members": 3159,
-  "supportPoints": 4261000000,
+  "members": 3162,
+  "supportPoints": 4267000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -20382,6 +20382,20 @@
       "position": "CF",
       "role": "",
       "boro": 682
+    },
+    {
+      "name": "ぎん丸🛏️🐈‍⬛",
+      "username": "ginwan4649",
+      "position": "CB",
+      "role": "",
+      "boro": 683
+    },
+    {
+      "name": "ニャンコ大好き‼️",
+      "username": "koala.51751940",
+      "position": "SB",
+      "role": "",
+      "boro": 684
     }
   ]
 }
