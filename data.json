@@ -1,7 +1,7 @@
 {
   "day": 28,
-  "members": 3158,
-  "supportPoints": 4345000000,
+  "members": 3159,
+  "supportPoints": 4346000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -20501,6 +20501,20 @@
       "position": "CB",
       "role": "",
       "boro": 699
+    },
+    {
+      "name": "純平",
+      "username": "kj__pi7v",
+      "position": "SB",
+      "role": "",
+      "boro": 700
+    },
+    {
+      "name": "うきょう",
+      "username": "ukyo.m_227",
+      "position": "CMF",
+      "role": "",
+      "boro": 701
     }
   ]
 }
