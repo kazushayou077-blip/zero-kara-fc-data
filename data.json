@@ -1,7 +1,7 @@
 {
   "day": 28,
-  "members": 3149,
-  "supportPoints": 4180000000,
+  "members": 3150,
+  "supportPoints": 4182000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -20298,6 +20298,13 @@
       "position": "RMF",
       "role": "",
       "boro": 670
+    },
+    {
+      "name": "rukia.0926",
+      "username": "rukia.0926",
+      "position": "CB",
+      "role": "",
+      "boro": 671
     }
   ]
 }
