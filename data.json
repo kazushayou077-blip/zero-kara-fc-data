@@ -1,7 +1,7 @@
 {
   "day": 29,
   "members": 3158,
-  "supportPoints": 4356000000,
+  "supportPoints": 4358000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -20529,6 +20529,20 @@
       "position": "LMF",
       "role": "",
       "boro": 703
+    },
+    {
+      "name": "よし",
+      "username": "yoshitonto.2254",
+      "position": "RMF",
+      "role": "",
+      "boro": 704
+    },
+    {
+      "name": "riku",
+      "username": "yriku2011",
+      "position": "GK",
+      "role": "",
+      "boro": 705
     }
   ]
 }
