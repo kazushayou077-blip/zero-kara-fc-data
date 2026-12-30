@@ -1,7 +1,7 @@
 {
   "day": 28,
-  "members": 3162,
-  "supportPoints": 4332000000,
+  "members": 3157,
+  "supportPoints": 4338000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -20473,6 +20473,13 @@
       "position": "SB",
       "role": "",
       "boro": 695
+    },
+    {
+      "name": "earthくん",
+      "username": "hi_diary01",
+      "position": "CMF",
+      "role": "",
+      "boro": 696
     }
   ]
 }
