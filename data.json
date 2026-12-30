@@ -1,7 +1,7 @@
 {
   "day": 28,
-  "members": 3129,
-  "supportPoints": 4055000000,
+  "members": 3132,
+  "supportPoints": 4061000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -20109,6 +20109,20 @@
       "position": "SB",
       "role": "",
       "boro": 643
+    },
+    {
+      "name": "shua★",
+      "username": "shua_pom",
+      "position": "CMF",
+      "role": "",
+      "boro": 644
+    },
+    {
+      "name": "hid1223e",
+      "username": "hid1223e",
+      "position": "GK",
+      "role": "",
+      "boro": 645
     }
   ]
 }
