@@ -1,7 +1,7 @@
 {
   "day": 28,
-  "members": 3150,
-  "supportPoints": 4187000000,
+  "members": 3152,
+  "supportPoints": 4189000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -20319,6 +20319,13 @@
       "position": "CMF",
       "role": "",
       "boro": 673
+    },
+    {
+      "name": "yoshiki.stm",
+      "username": "yoshiki.stm",
+      "position": "CF",
+      "role": "",
+      "boro": 674
     }
   ]
 }
