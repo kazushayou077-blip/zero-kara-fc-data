@@ -1,7 +1,7 @@
 {
   "day": 28,
   "members": 3146,
-  "supportPoints": 4145000000,
+  "supportPoints": 4152000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -20256,6 +20256,13 @@
       "position": "GK",
       "role": "",
       "boro": 664
+    },
+    {
+      "name": "きゃた",
+      "username": "khikatak",
+      "position": "CB",
+      "role": "",
+      "boro": 665
     }
   ]
 }
