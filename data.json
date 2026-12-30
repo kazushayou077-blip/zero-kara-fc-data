@@ -1,7 +1,7 @@
 {
   "day": 29,
   "members": 3159,
-  "supportPoints": 4360000000,
+  "supportPoints": 4361000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -20571,6 +20571,13 @@
       "position": "CF",
       "role": "",
       "boro": 709
+    },
+    {
+      "name": "soma_a_angeu",
+      "username": "soma_a_angeu",
+      "position": "CB",
+      "role": "",
+      "boro": 710
     }
   ]
 }
