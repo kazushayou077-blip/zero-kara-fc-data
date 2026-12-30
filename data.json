@@ -1,7 +1,7 @@
 {
   "day": 28,
-  "members": 3155,
-  "supportPoints": 4201000000,
+  "members": 3156,
+  "supportPoints": 4202000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -20340,6 +20340,20 @@
       "position": "CB",
       "role": "",
       "boro": 676
+    },
+    {
+      "name": "Sou",
+      "username": "sou_saito",
+      "position": "SB",
+      "role": "",
+      "boro": 677
+    },
+    {
+      "name": "あゆと",
+      "username": "ayu0z_z",
+      "position": "CMF",
+      "role": "",
+      "boro": 678
     }
   ]
 }
