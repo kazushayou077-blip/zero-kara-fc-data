@@ -1,7 +1,7 @@
 {
   "day": 28,
   "members": 3143,
-  "supportPoints": 4115000000,
+  "supportPoints": 4119000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -20193,6 +20193,27 @@
       "position": "SB",
       "role": "",
       "boro": 655
+    },
+    {
+      "name": "masato.o8",
+      "username": "masato.o8",
+      "position": "CMF",
+      "role": "",
+      "boro": 656
+    },
+    {
+      "name": "kentokki5",
+      "username": "kentokki5",
+      "position": "CF",
+      "role": "",
+      "boro": 657
+    },
+    {
+      "name": "REN",
+      "username": "rnt_218",
+      "position": "LMF",
+      "role": "",
+      "boro": 658
     }
   ]
 }
