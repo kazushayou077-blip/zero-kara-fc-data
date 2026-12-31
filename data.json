@@ -1,6 +1,6 @@
 {
   "day": 29,
-  "members": 3157,
+  "members": 3158,
   "supportPoints": 4395000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
@@ -20732,6 +20732,13 @@
       "position": "CF",
       "role": "",
       "boro": 732
+    },
+    {
+      "name": "tsa_so19",
+      "username": "tsa_so19",
+      "position": "CB",
+      "role": "",
+      "boro": 733
     }
   ]
 }
