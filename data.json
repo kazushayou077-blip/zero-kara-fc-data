@@ -1,6 +1,6 @@
 {
   "day": 29,
-  "members": 3162,
+  "members": 3163,
   "supportPoints": 4380000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
@@ -20620,6 +20620,13 @@
       "position": "GK",
       "role": "",
       "boro": 716
+    },
+    {
+      "name": "サッカーボーイ",
+      "username": "32_ro_om",
+      "position": "CB",
+      "role": "",
+      "boro": 717
     }
   ]
 }
