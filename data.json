@@ -20718,6 +20718,13 @@
       "position": "SB",
       "role": "",
       "boro": 730
+    },
+    {
+      "name": "cb_um_e",
+      "username": "cb_um_e",
+      "position": "CMF",
+      "role": "",
+      "boro": 731
     }
   ]
 }
