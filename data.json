@@ -20760,6 +20760,20 @@
       "position": "GK",
       "role": "",
       "boro": 736
+    },
+    {
+      "name": "th_hero_11",
+      "username": "th_hero_11",
+      "position": "CF",
+      "role": "",
+      "boro": 737
+    },
+    {
+      "name": "take_ru.02",
+      "username": "take_ru.02",
+      "position": "LMF",
+      "role": "",
+      "boro": 738
     }
   ]
 }
