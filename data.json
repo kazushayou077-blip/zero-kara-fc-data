@@ -1,6 +1,6 @@
 {
   "day": 30,
-  "members": 3142,
+  "members": 3140,
   "supportPoints": 4408000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
@@ -20788,6 +20788,13 @@
       "position": "CB",
       "role": "",
       "boro": 740
+    },
+    {
+      "name": "kazu",
+      "username": "kazuko__room",
+      "position": "SB",
+      "role": "",
+      "boro": 741
     }
   ]
 }
