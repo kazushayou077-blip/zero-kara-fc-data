@@ -1,6 +1,6 @@
 {
   "day": 31,
-  "members": 3137,
+  "members": 3138,
   "supportPoints": 4408000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
@@ -20795,6 +20795,13 @@
       "position": "SB",
       "role": "",
       "boro": 741
+    },
+    {
+      "name": "_lif.e.c",
+      "username": "_lif.e.c",
+      "position": "CMF",
+      "role": "",
+      "boro": 742
     }
   ]
 }
