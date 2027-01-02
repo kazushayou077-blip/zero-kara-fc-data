@@ -1,7 +1,7 @@
 {
   "day": 31,
-  "members": 3135,
-  "supportPoints": 4422000000,
+  "members": 3136,
+  "supportPoints": 4424000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
     {
@@ -20935,6 +20935,13 @@
       "position": "RMF",
       "role": "",
       "boro": 761
+    },
+    {
+      "name": "taguriku",
+      "username": "taguriku",
+      "position": "CF",
+      "role": "",
+      "boro": 762
     }
   ]
 }
