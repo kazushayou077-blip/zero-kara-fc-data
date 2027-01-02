@@ -1,6 +1,6 @@
 {
   "day": 31,
-  "members": 3137,
+  "members": 3138,
   "supportPoints": 4413000000,
   "stage": "港南アスレティック戦は今日",
   "players": [
@@ -20907,6 +20907,13 @@
       "position": "SB",
       "role": "",
       "boro": 757
+    },
+    {
+      "name": "kamineko90",
+      "username": "kamineko90",
+      "position": "CMF",
+      "role": "",
+      "boro": 758
     }
   ]
 }
